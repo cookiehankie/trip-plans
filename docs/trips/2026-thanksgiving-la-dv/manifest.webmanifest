@@ -1,0 +1,22 @@
+{
+  "name": "洛杉矶与死亡谷纯电自驾路线",
+  "short_name": "LA·死亡谷",
+  "description": "洛杉矶与死亡谷 5 日纯电环线：同行伙伴飞抵 LAX，北加纯电自驾南下汇合，5 天走完洛杉矶 GTA 5 景点、KOJIMA 割烹与死亡谷大环线。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#122437",
+  "icons": [
+    {
+      "src": "../../template/vendor/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../../template/vendor/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
