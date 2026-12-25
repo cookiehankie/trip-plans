@@ -20,17 +20,18 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.26',
     weekday: '周六 · 第 2 天',
-    title: '拱门国家公园（Moab 往返 · 🚫 步道禁带狗）',
-    body: '全天专心玩拱门国家公园，离镇仅 10 分钟车程，10:00 从容出门有整整 4-4.5 小时把核心区逛透，不用急着赶死马点（死马点改在明天与同条 UT-313 公路上的峡谷地一起去）。',
+    title: '拱门国家公园 · 核心区 + 精致拱门下午徒步（🚫 步道禁带狗）',
+    body: '全天专心玩拱门：10:00 带好车上午饭简餐出发（中午不回镇浪费 1 小时），上午轻逛 Park Avenue / Balanced Rock / Windows / Double Arch；只要游客中心确认路面干爽不结冰，14:00 起步徒步 Delicate Arch（3 mi / +480 ft），拍完下午顺光 16:30 天黑前下撤（结冰则改 Lower Viewpoint 远观）。',
     steps: [
-      ['10:00 - 14:30', '<b>【🚫 步道与观景台禁带狗 · 全天主力 4-4.5h】</b>10:00 从 Moab 出发进<b>拱门国家公园（Arches NP）</b>，先在游客中心（08:30-16:30）看步道实拍雪况并灌满水；重点给足时间看 <b>The Windows（35-45m）与 Double Arch（30-40m）</b>，沿 18 英里柏油主路顺停 <b>Park Avenue（15-20m）、Balanced Rock（15-25m）、Sand Dune Arch（25-35m）</b>，最北端 Skyline Arch 与 Delicate Arch Lower Viewpoint 视体力选停，不走结冰陡坡。', true],
-      ['14:40 · 回 Moab 镇上吃饭', '回 Moab 镇上吃顿舒服的热午饭/早晚饭休息（园内无餐饮，也不必赶场）。'],
-      ['15:30 - 16:45 (可选)', '<b>【🐾 全线可带狗 · 可选透气】</b>如果下午还想带狗出门透透气，可免费沿 <b>UT-128 上科罗拉多河公路</b>开 20-30 分钟看河谷红岩（左侧河水右侧峭壁），赶在 17:03 日落前折返 Moab（后段无路灯）。'],
+      ['10:00 - 10:30', '<b>【🚫 步道与观景台禁带狗 · 出发查雪冰】</b>10:00 带齐三明治简餐、每人 2L 饮水、防风外套、墨镜防晒与头灯/手电出发，进<b>拱门国家公园（Arches NP）</b>游客中心（08:30-16:30）看 <b>Delicate Arch 步道实拍结冰照片</b>并灌满水。', true],
+      ['10:40 - 13:15', '<b>上午核心短步道 + 车上简餐</b>：依次停 <b>Park Avenue（15m）→ Balanced Rock（15m）→ The Windows + Turret Arch（45m）→ Double Arch（30m）</b>；12:45-13:15 在车上吃自带简餐休息。时间充裕可加 <b>Sand Dune Arch（13:15-13:50）</b>，上午偏慢则直接跳过保精致拱门。'],
+      ['14:00 - 16:30', '<b>【路面干爽主线 · 下午顺光不摸黑】</b>开至 Wolfe Ranch 起步走 <b>Delicate Arch Trail（往返约 3-3.2 mi / 爬升约 480 ft / 预留 2.5h）</b>：在裸岩段紧跟路边小石堆（cairns）防走偏，约 15:00 抵达拍顺光，<b>16:30 左右趁 17:03 日落前下撤回车</b>（不硬等日落摸黑下裸岩）。<b>结冰/轻度备选</b>：若末段约 183m 窄岩架结冰且未穿抓地鞋/冰爪，果断改停 <b>Lower Viewpoint</b> 平走 100 码远观，下午早回镇或带狗开一段 <b>UT-128 河谷（🐾）</b>。', true],
+      ['17:15 - 17:45', '返回 <b>Moab 镇中心</b>吃顿好的热晚饭休息（全天步行约 8-10 km，含园内驾驶约 1.5-2h）。'],
     ],
-    drive: '主线往返约 50 英里（25-45 分钟车程）· 加 UT-128 约 95 英里',
+    drive: '约 50-58 英里 · 含园内驾驶约 1.5-2 小时（入口到精致拱门起点单程约 30-35m）',
     stay: 'Moab 镇中心住宿 · 第 2 晚',
     charge: '拱门门票 $30/车（或国家公园年卡，Arches 不收 2026 非居民附加费）',
-    risk: '拱门步道口均无饮水（每人至少带 2 升水）；若 12/26 拱门遇雪临时清路，可与 12/27 灵活对调'
+    risk: 'Delicate Arch 末段约 183m 窄岩架冬季可能结冰，平底鞋无冰爪遇冰果断放弃改远观；步道路标靠小石堆（cairns），务必天黑前下山并随身带头灯/手电'
   },
   {
     date: '12.27',
@@ -282,23 +283,23 @@ window.TRIP_DATA = {
     stops: [
       {
         name: '拱门国家公园 · Arches NP',
-        kicker: '12.26 · 10:00-14:30 · 🚫 步道禁带狗',
+        kicker: '12.26 · 10:00-17:00 · 🚫 步道禁带狗',
         region: 'moab',
         guideId: 'arches-np',
-        desc: '12/26 全天专心逛拱门，距 Moab 仅 10 分钟车程：18 英里柏油主路重点看 The Windows 与 Double Arch，顺停 Park Avenue、平衡石与 Sand Dune Arch。',
+        desc: '12/26 全天专心玩拱门：上午轻逛 Park Avenue / Balanced Rock / Windows / Double Arch，车上吃简餐不回镇，只要路面干爽不结冰，14:00 起步徒步标志性的 Delicate Arch 拍下午顺光。',
         rating: '★★★★★',
-        duration: '10:00-14:30 (4-4.5h)',
-        weather: '干冷 3-8°C，偶有薄雪',
+        duration: '10:00-17:00 (约 6-7h)',
+        weather: '多晴干冷 2-7°C，背阴偶有薄冰',
         photo: 'assets/arches-winter.jpg',
         caption: '拱门国家公园 · 冬季红岩与远处雪山',
         mapQuery: 'Arches National Park Visitor Center, Moab, UT',
         copyAddress: 'Arches National Park, Moab, UT 84532',
         brief: [
           ['宠物权限', '🚫 不可带狗（仅限公路与停车场，全部步道和观景台均禁止宠物）。'],
-          ['主力停靠顺序', '游客中心（08:30-16:30）看步道雪况并灌水 → Park Avenue（15-20m）→ Balanced Rock（15-25m）→ 重点逛 The Windows（35-45m）+ Double Arch（30-40m）→ Sand Dune Arch（25-35m）。'],
-          ['节奏宽裕', '全天只排拱门不赶场，14:30 回镇吃热饭；下午想带狗透气可免费开一段 UT-128 河谷（🐾）。']
+          ['上午轻逛 + 车上简餐', '10:15 游客中心看步道结冰实拍并灌水 → Park Ave（15m）→ Balanced Rock（15m）→ Windows + Turret（45m）→ Double Arch（30m），12:45 车上吃简餐，时间宽裕加 Sand Dune Arch。'],
+          ['下午主力 Delicate Arch（结冰改远观）', '14:00 从 Wolfe Ranch 起步爬 3 mi / +480 ft，跟小石堆防走偏，15:00 拍顺光、16:30 天黑前下撤回车；若末段 183m 窄岩架结冰且无冰爪，改 Lower Viewpoint 远观。']
         ],
-        footLeft: 'Day 2 · Moab 往返',
+        footLeft: 'Day 2 · Moab 全天主力',
         footRight: '🚫 步道与观景台禁带狗'
       },
       {
@@ -457,7 +458,7 @@ window.TRIP_DATA = {
           '马蹄湾 Horseshoe Bend 与蘑菇石林（不绕 Page，仅留作布莱斯封路备选）',
           '峡谷地 Shafer Trail / White Rim 悬崖土路（冬季易结冰打滑，绝不开下去）',
           '锡安 Angels Landing / Scout Lookout / The Narrows（高危结冰涉水 + 🚫 禁带狗）',
-          '拱门 Delicate Arch 长坡步道（末段窄岩架易结冰 + 🚫 禁带狗）',
+          '拱门 Devils Garden 深段 Double O Arch（冬季陡坡与窄岩脊易滑，额外耗时耗力；Delicate Arch 路面干爽则下午走）',
           '布莱斯 Navajo Loop 下谷步道（Wall Street 段冬季常封 + 极滑 + 🚫 禁带狗）',
           'Belly of the Dragon 与布莱斯南段 Natural Bridge（土路/绕路性价比低）',
           '下雪时的 Scenic Byway 12（Boulder Mountain 海拔 9,600 ft 易积雪封路）'
@@ -569,7 +570,7 @@ window.TRIP_DATA = {
       'Las Vegas (LAS)': '起终点 · 首尾休整',
       'St. George': '去程休整点（过州界时钟快 1 小时，Salina 务必加满油）',
       'Moab': '连住 3 晚基地 · 12/26 拱门、12/27 峡谷地 + 顺路死马点',
-      'Arches NP': '12/26 · 🚫 步道与观景台禁带狗 · 10:00 出发专心逛 4-4.5h',
+      'Arches NP': '12/26 · 🚫 步道与观景台禁带狗 · 上午轻逛核心区 + 14:00 徒步 Delicate Arch',
       'Canyonlands NP': '12/27 · 🚫 步道与观景台禁带狗 · Island in the Sky 高台观景',
       'Dead Horse Point': '12/27 同路顺路 · 🐾 户外与步道可带狗 · 17:03 日落',
       'Kanab': '连住 3 晚基地 · 12/29 锡安往返、12/30 布莱斯往返',
@@ -580,7 +581,7 @@ window.TRIP_DATA = {
     routeLegs: {
       v1: [
         ['Las Vegas (LAS)', 'Moab', '约 7.5-8.5h · 472 mi', '12/25 北上去 Moab（时区 +1h · Salina 必加满油）', 'Las+Vegas,+NV/St.+George,+UT/Salina,+UT/Moab,+UT'],
-        ['Moab', 'Arches NP', '往返 25-45m · 50 mi', '12/26 全天 🚫 拱门国家公园', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/Balanced+Rock,+Arches+National+Park,+UT'],
+        ['Moab', 'Arches NP', '含园内 1.5-2h · 58 mi', '12/26 全天 🚫 拱门核心区 + 14:00 徒步 Delicate Arch', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/The+Windows+Trailhead,+UT/Delicate+Arch+Trailhead,+UT'],
         ['Moab', 'Canyonlands NP', '往返 2h · 115 mi', '12/27 🚫 峡谷地 Island in the Sky + 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 11:00 前退房走 I-70/Salina/US-89 直达（不绕哥布林谷）', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
         ['Kanab', 'Zion NP (Pa\'rus)', '往返 2.25-2.75h · 85 mi', '12/29 锡安往返：东线隧道 + 🐾 Pa\'rus 步道', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
@@ -621,10 +622,10 @@ window.TRIP_DATA = {
     titleHtml: '出发前检查清单',
     sub: '点击卡片可以打钩，勾选状态保存在当前浏览器里。',
     items: [
-      { id: 'shoes-spikes', title: '准备防水防滑徒步鞋 + 简易冰爪鞋套', desc: '不用重装登山靴，防水鞋 + $20 橡胶冰爪应付布莱斯与 Mesa Arch 背阴薄冰（布莱斯门外 Ruby\'s Inn 可租）。', html: '准备<b>防水防滑徒步鞋</b>（耐脏）+ <b>简易冰爪鞋套（Yaktrax/Microspikes）</b>应付布莱斯观景台与峡谷地 Mesa Arch 背阴薄冰；忘带的话，布莱斯门外 <b>Ruby\'s Inn</b> 可租冰爪、游客中心也有卖。' },
+      { id: 'shoes-spikes', title: '准备抓地防水鞋 + 简易冰爪 + 头灯墨镜', desc: '防滑鞋与 $20 橡胶冰爪应付布莱斯、Mesa Arch 和精致拱门背阴薄冰；带头灯/手电和防晒墨镜。', html: '准备<b>抓地力好的防水徒步鞋</b> + <b>简易冰爪鞋套（Yaktrax/Microspikes）</b>应付布莱斯、Mesa Arch 与 Delicate Arch 末段背阴薄冰（忘带可在布莱斯门外 <b>Ruby\'s Inn</b> 租）；随身带<b>头灯/手电、墨镜与防晒霜</b>。' },
       { id: 'np-pass', title: '核对 2026 NPS 居民/非居民年卡并带实体卡现金', desc: '美国居民买 $80 年卡可免整车人在 Bryce/Zion 的 $100/人非居民附加费（Arches/Canyonlands 不收附加费）。', html: '2026 年起 NPS 年卡分美国居民 <b>$80</b>（凭美国驾照/州ID/绿卡/美国护照）和非居民 <b>$250</b>；车上有 1 位美国居民买 $80 年卡即可免整车四园门票及 Bryce/Zion 非居民 $100/人附加费。另带<b>实体信用卡和少量现金</b>应付州立公园门票和 Springdale 停车。' },
-      { id: 'offline-apps', title: '下载离线地图 + UDOT Traffic + NPS App', desc: '峡谷地、红峡谷、布莱斯和锡安很多地方没信号，每天出发前查 UDOT 与 NPS 实时路况。', html: 'Google Maps 提前下好 <b>Southern Utah + Moab + Page</b> 离线地图，装好 <b>UDOT Traffic</b>（查雪况与摄像头）和 <b>NPS App</b>（查拱门/峡谷地/锡安/布莱斯实时通告）。' },
-      { id: 'xmas-food', title: '备好随车干粮、充足饮用水与加油节点', desc: 'Salina 往东 104 英里无加油站；拱门与峡谷地园内无餐饮无加油站，车上常备干粮和饮用水。', html: '出发前买好路上干粮和饮用水（每人至少 2 升/天）：I-70 <b>Salina 到 Green River 有 104 英里无沿线补给</b>，拱门步道口无饮水、峡谷地园内无餐饮（仅游客中心 9:00-16:00 有水），提前备齐最省心。' }
+      { id: 'offline-apps', title: '下载离线地图 + UDOT Traffic + NPS App', desc: '拱门、峡谷地、布莱斯和锡安很多地方没信号，每天出发前查 UDOT 与 NPS 实时路况。', html: 'Google Maps 提前下好 <b>Southern Utah + Moab + Page</b> 离线地图，装好 <b>UDOT Traffic</b>（查雪况与摄像头）和 <b>NPS App</b>（查拱门/峡谷地/锡安/布莱斯实时通告）。' },
+      { id: 'xmas-food', title: '备好随车午饭干粮、充足饮用水与加油节点', desc: 'Salina 往东 104 英里无加油站；拱门与峡谷地园内无餐饮，自带三明治可省下中午回镇 1 小时。', html: '出发前买好路上干粮和饮用水（每人至少 2 升/天）：I-70 <b>Salina 到 Green River 有 104 英里无沿线补给</b>，12/26 拱门与 12/27 峡谷地园内均无餐饮，自带三明治简餐可省下中午往返 Moab 的时间。' }
     ],
     sourceBarLabel: '实时查路况与公园规则',
     sources: [
@@ -645,7 +646,7 @@ window.TRIP_DATA = {
     vaultHint: '仅列公园与公共枢纽，点一下复制或导航',
     vaultItems: [
       { label: 'Moab 镇中心主街', value: 'Main St, Moab, UT 84532', sub: '距拱门南门 10 分钟 · 餐饮、超市与加油站集中区', navQuery: 'Downtown Moab, Main St, Moab, UT' },
-      { label: '拱门国家公园游客中心', value: 'Arches National Park Visitor Center, Moab, UT', sub: '12/26 · 🚫 步道与观景台禁带狗 · 先看步道雪况', navQuery: 'Arches National Park Visitor Center, Moab, UT' },
+      { label: '拱门国家公园游客中心', value: 'Arches National Park Visitor Center, Moab, UT', sub: '12/26 · 🚫 步道与观景台禁带狗 · 先查 Delicate Arch 结冰实拍', navQuery: 'Arches National Park Visitor Center, Moab, UT' },
       { label: '峡谷地 Island in the Sky 游客中心', value: 'Island in the Sky Visitor Center, Moab, UT', sub: '12/27 · 🚫 步道与观景台禁带狗 · 9:00-16:00 唯一补水点', navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT' },
       { label: 'Kanab 镇中心', value: 'Center St, Kanab, UT 84741', sub: '12/29 锡安与 12/30 布莱斯中转基地', navQuery: 'Downtown Kanab, Center St, Kanab, UT' },
       { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '12/29 · 🐾 旁侧 Pa\'rus 可带狗 · 车位满可停 Springdale', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' },
@@ -655,7 +656,7 @@ window.TRIP_DATA = {
     progressHint: '完成一项点一下打钩',
     progressSteps: [
       { id: 'u2', name: 'Las Vegas → Salina 加油 → Moab', target: '12/25 · 472 mi' },
-      { id: 'u3', name: '拱门国家公园（🚫 · Moab 往返）', target: '12/26 · Moab' },
+      { id: 'u3', name: '拱门核心区 + 精致拱门下午徒步（🚫）', target: '12/26 · Moab' },
       { id: 'u4', name: '峡谷地（🚫）+ 同路死马点日落（🐾）', target: '12/27 · Moab' },
       { id: 'u5', name: 'Moab → I-70/US-89 直达 Kanab', target: '12/28 · 319 mi' },
       { id: 'u6', name: '锡安国家公园（🐾 Pa\'rus · Kanab 往返）', target: '12/29 · Kanab' },
@@ -706,10 +707,20 @@ window.TRIP_DATA = {
         guideId: 'arches-np'
       },
       {
-        match: '回 Moab 镇上吃',
+        match: 'The Windows + Turret Arch',
+        nav: 'The Windows Trailhead, Arches National Park, UT',
+        guideId: 'arches-np'
+      },
+      {
+        match: 'Delicate Arch Trail',
+        nav: 'Delicate Arch Trailhead, Wolfe Ranch, Arches National Park, UT',
+        guideId: 'arches-np'
+      },
+      {
+        match: '返回 <b>Moab 镇中心</b>',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
-          ['轻松回镇吃饭', '全天专心玩拱门不赶场，Moab 主街餐馆集中（Moab Brewery、Pasta Jay\'s 等），吃完可按兴致决定是否去 UT-128 河谷透气。']
+          ['镇上吃顿好的', '走完拱门全天约 8-10 km，回 Moab 主街（Moab Brewery、Pasta Jay\'s 等）吃热晚饭好好休息。']
         ]
       },
       {
@@ -861,23 +872,23 @@ window.TRIP_DATA = {
       id: 'arches-np',
       title: '拱门国家公园',
       subtitle: 'Arches National Park',
-      kicker: '12/26 全天主力 · 🚫 步道与观景台禁带狗 · 18 英里柏油主路',
+      kicker: '12/26 全天主力 · 🚫 步道与观景台禁带狗 · 上午轻逛 + 下午精致拱门',
       photo: 'assets/arches-winter.jpg',
       caption: '拱门国家公园 · 冬季红砂岩与远处 La Sal 雪山',
       navQuery: 'Arches National Park Visitor Center, Moab, UT',
       copyAddress: 'Arches National Park, Moab, UT 84532',
-      summary: '全世界天然砂岩拱门最密集的公园，距 Moab 仅 10 分钟车程。12/26 全天专心安排拱门，10:00 出发可以非常从容地沿 18 英里柏油主路逛完核心拱门群，不用赶场。',
-      teaser: '平路打卡顺序、冬季水与雪况提醒、盐床成因',
+      summary: '全世界天然砂岩拱门最密集的公园。12/26 留了完整一天给拱门：上午沿 18 英里柏油主路轻逛核心拱门，车上吃简餐不回镇，路面干爽时 14:00 起步徒步标志性的 Delicate Arch，拍下午顺光并在天黑前下撤。',
+      teaser: 'Delicate Arch 下午徒步时间轴、结冰止损线与小石堆寻路',
       factsStrip: [
         ['宠物权限', '🚫 不可带狗（仅公路/车场）'],
         ['游客中心', '12/25 闭馆 · 12/26 8:30-16:30'],
-        ['门票与时长', '$30或年卡 · 10:00-14:30 (4-4.5h)']
+        ['门票与时长', '$30或年卡 · 10:00-17:00 (约 6-7h)']
       ],
       quickTips: [
         ['🚫 宠物权限', '全园所有步道与观景台均禁止带狗（即使柏油短道也不允许，仅限柏油公路和停车场内）。'],
-        ['入园先看雪况并备水', '游客中心 12/26 08:30-16:30 开放。先停游客中心看当天步道实拍雪况照片再决定走哪条，同时灌满水（园内步道口均无饮用水，每人至少带 2 升水）。'],
-        ['主力停靠顺序', '从南门依次停：Park Avenue（15-20m）→ Balanced Rock（15-25m，0.3 mi 平环线）→ 重点停一次车逛 The Windows（35-45m）+ Double Arch（30-40m）→ Sand Dune Arch（25-35m，沙地平路钻岩缝）；最北端 Skyline Arch 与 Delicate Arch Lower Viewpoint 视体力选停。'],
-        ['精致拱门避坑', 'Delicate Arch 步道（往返 3 mi/+538 ft）末段窄岩架冬季常结冰、雪后易盖住路标，本次不走；若 12/26 遇雪清路，可与 12/27 峡谷地灵活对调。']
+        ['上午时间轴与车上简餐', '10:00 带齐三明治简餐和每人 2L 饮水出发（中午不回 Moab 省 1 小时），10:15 先停游客中心看 Delicate Arch 步道实拍雪冰照片并灌水 → Park Avenue（15m）→ Balanced Rock（15m）→ The Windows + Turret Arch（45m）→ Double Arch（30m）→ 12:45 车上吃简餐；时间充裕可加 Sand Dune Arch（13:15-13:50），上午偏慢直接删掉保精致拱门。'],
+        ['Delicate Arch 下午主线（14:00-16:30）', '从入口开到 Wolfe Ranch 起点单程约 30-35 分钟。步道往返约 3-3.2 英里（4.8-5.15 km）、爬升约 480 ft（146 m，AllTrails 约 164-193 m），预留 2.5 小时：14:00 起步、15:00 抵达拍下午顺光、16:30 趁 17:03 日落前下撤回车（不硬等日落摸黑下裸岩，但仍备头灯/手电、墨镜防晒和防风外套）。裸岩段紧跟路边小石堆（cairns）防止走偏。'],
+        ['结冰止损线与取舍', '抵达拱门前最后约 200 码（183 m）是贴崖窄岩架，冬季常结冰；若路面结冰且穿平底防滑较弱的鞋又没带冰爪，果断放弃上山，改停 Delicate Arch Lower Viewpoint 平走 100 码远观。Devils Garden 的 Landscape Arch（1.9 mi 往返）仅作可选、优先级低于精致拱门；Double O Arch 冬季陡坡窄脊直接跳过。']
       ],
       sections: [
         {
@@ -887,15 +898,15 @@ window.TRIP_DATA = {
         },
         {
           tag: '路线',
-          heading: '为什么 The Windows 和 Double Arch 性价比最高？',
-          body: 'The Windows Section 是园内拱门最集中的区域：同一个停车场出发，一边是平缓环线串起 North Window、South Window 和 Turret Arch，马路对面平走 10 分钟就是两座巨型石拱共用底座的 Double Arch，全程没陡坡。'
+          heading: '为什么把 Delicate Arch 排在 14:00 而不是等到 17:03 日落？',
+          body: '精致拱门上午背光、下午顺光最出片，且 14:00-15:00 是 Moab 冬季一天中最暖的时段。14:00 起步、15:00 拍照、16:30 回到停车场，既享受柔和顺光，又彻底避开天黑后在整块倾斜裸岩上摸黑找小石堆下山的风险（次日还有死马点看日落）。'
         }
       ],
       funFacts: [
         {
-          tag: '地理',
-          title: '官方计入名录的拱门，洞口必须宽过 3 英尺',
-          body: '园内目前已登记超过 2,000 座拱门，而且一直在缓慢风化：2008 年 Wall Arch 在夜里自然坍塌。'
+          tag: '地标',
+          title: '犹他州车牌上的拱门就是 Delicate Arch',
+          body: 'Delicate Arch 高约 52 英尺、跨度 32 英尺，独立立在像露天剧场一样的砂岩碗边缘，转过最后一道岩架弯角时才会突然出现在眼前。'
         },
         {
           tag: '电影',
