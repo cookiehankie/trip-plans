@@ -36,18 +36,19 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.27',
     weekday: '周日 · 第 3 天',
-    title: '峡谷地国家公园 · Island in the Sky（🚫 禁带狗）+ 同路死马点日落（🐾 可带狗）',
-    body: '按原定目的地走 UT-313 去峡谷地 Island in the Sky，全程柏油主路串起 Mesa Arch、Green River 与 Grand View Point 等百英里大峡谷观景台；回程同一条 UT-313 岔路仅 15 分钟就能顺路去死马点（🐾 可带狗）看 17:03 日落。',
+    title: '峡谷地 Island in the Sky（含 Upheaval Dome · 🚫 禁带狗）+ 死马点日落（🐾 可带狗）',
+    body: '全天先给峡谷地约 4.5 小时（10:40-15:05）：依次看 Shafer Trail Viewpoint、Mesa Arch、加一条差异化短徒步 Upheaval Dome（起点野餐区吃自带午饭）、Green River 与 Grand View Point（+ 短走边沿步道）；15:05 准时撤离，开 45-55 分钟到死马点（🐾 可带狗）轻松留 75 分钟看 17:04 日落。',
     steps: [
-      ['10:00 - 10:40', '在 Moab 买好随车午饭干粮和饮水（峡谷地园内无餐饮、无加油站），10:00 出发走 US-191 N → UT-313 W 开 40 分钟到达<b>峡谷地国家公园（Canyonlands NP · Island in the Sky）</b>。'],
-      ['10:40 - 14:30', '<b>【🚫 步道与观景台禁带狗 · 今日主力 3.5-4h】</b>先停游客中心（09:00-16:00，园内唯一饮水补给）查雪况，依次看 <b>Shafer Canyon Overlook（绝不开下结冰 Shafer 土路）→ Mesa Arch（0.5 mi 短环线，留意背阴薄冰）→ Green River Overlook（平走 5m）→ Grand View Point Overlook（终点百英里峡谷全景，冰滑不走 1.8 mi 长边道）→ Buck Canyon Overlook</b>。', true],
-      ['15:15 - 17:00 (顺路加分)', '<b>【🐾 户外与步道可带狗 · 同路顺路仅 15m】</b>回程 UT-313 岔路拐进<b>死马点州立公园（Dead Horse Point State Park）</b>，主观景台距车场仅 60 米，牵狗看科罗拉多河 2,000 英尺大回弯和 17:03 日落（若累了或阴天也可跳过直接回镇）。', true],
-      ['17:35 · 回镇晚饭补油', '回 Moab 吃晚饭、加满油并买好明天路上的零食干粮，准备明天从容转场 Kanab。'],
+      ['10:00 - 10:55', 'Moab 早餐后带好随车午饭干粮与每人 2L 饮水（峡谷地园内无餐饮、无加油站），走 US-191 N → UT-313 W 开 40 分钟到<b>峡谷地国家公园（Canyonlands NP · Island in the Sky）</b>游客中心（09:00-16:00，园内唯一补水点）查雪冰实况、上厕所（🚫 全园步道与观景台禁带狗）。'],
+      ['11:00 - 13:35', '<b>【🚫 步道与观景台禁带狗 · 上午观景 + 地质短徒步 + 起点野餐】</b>依次停 <b>Shafer Trail Viewpoint（10-15m，游客中心往里 0.9 mi 俯瞰悬崖发卡弯，绝不开下去）→ Mesa Arch（0.6 mi 环线，35m，无需 05:30 赶日出）→ Upheaval Dome 第一观景台（0.6 mi / +100 ft，35-50m 看巨型环形地质坑，留意背阴石阶薄冰）</b>，随后 13:10-13:35 在 Upheaval Dome 起点野餐区吃自带简餐休息。', true],
+      ['13:50 - 15:05', '开车看 <b>Green River Overlook（15m）→ Grand View Point（35-40m，主观景台看百英里全景 + 沿平缓边沿步道短走一段；Buck Canyon 仅顺路选停）</b>。<b>务必 15:05-15:15 准时动身</b>（从峡谷地深处开回 UT-313 进死马点主观景台需 45-55 分钟 / 26.7 mi）。'],
+      ['15:55 - 17:10 (同路日落)', '<b>【🐾 户外与步道可带狗 · 现场约 75m】</b>拐进<b>死马点州立公园（Dead Horse Point State Park，$20/车）</b>，走 60 米平路到主观景台看科罗拉多河 2,000 英尺大回弯、沿崖顶散步并等 <b>17:04 日落</b>（若累了或阴天也可跳过直接回镇）。', true],
+      ['17:10 - 18:00 · 回镇补给', '返回 Moab 吃晚饭、加满油并买好明天路上的零食干粮，准备明天从容转场 Kanab。'],
     ],
-    drive: '仅峡谷地往返约 92 英里（1.75-2h）；加顺路死马点约 115 英里（2-2.25h）',
+    drive: '含死马点约 117 英里 · 全天坐车约 3-3.5 小时（仅峡谷地约 101 英里）',
     stay: 'Moab 镇中心住宿 · 第 3 晚',
     charge: '峡谷地 $30/车（用年卡免票，不收非居民附加费）；死马点 $20/车（州立公园）',
-    risk: '台地海拔约 1,800 米风大偏冷，带帽子防风外套；绝不开下 Shafer Trail 或 White Rim 土路；台地下雪结冰则改走低海拔 UT-128 河谷（🐾）'
+    risk: '台地海拔约 1,800 米风大偏冷，带防风层、帽子手套；Upheaval Dome 背阴石阶与 Mesa Arch 留意薄冰；绝不开下 Shafer Trail 土路；台地封路则改低海拔 UT-128 河谷（🐾）'
   },
   {
     date: '12.28',
@@ -263,7 +264,7 @@ window.TRIP_DATA = {
     titleHtml: '天气、鞋服与<br><em>各公园带狗权限</em>',
     paragraphs: [
       '12 月底犹他偏干冷，海拔温差大：Moab 与 Kanab 白天约 3°C-10°C（早晚零下），峡谷地与死马点台地约 1,800 米风大偏冷，布莱斯海拔 2,400-2,770 米早晚可达 -10°C、正午 2°C-6°C 且路面易结冰。不用买专业重装登山靴，防水防滑徒步鞋 + 简易橡胶冰爪鞋套（Yaktrax / Microspikes）就够走完所有平路观景台。',
-      '全线按每天 10:00 从容出发排程，7 天约 1,400 英里（纯开车约 23 小时），12/28 纯转场不绕远路、12/31 早下午即到 Vegas 午休，节奏宽松不赶夜路。'
+      '全线按每天 10:00 从容出发排程，7 天约 1,410 英里（纯开车约 24 小时），12/28 纯转场不绕远路、12/31 早下午即到 Vegas 午休，节奏宽松不赶夜路。'
     ],
     cards: [
       { icon: '🐾', num: '01 / 🐾 可带狗区域', title: '指定步道与顺路州立公园', body: '死马点（户外/步道，12/27 与峡谷地同路）、锡安 Pa\'rus Trail 柏油步道、红峡谷、布莱斯 Sunset↔Sunrise 柏油边道、珊瑚粉红沙丘（户外/沙丘，12/31 顺路）、Moab UT-128 河谷公路。', chip: '牵绳 ≤ 6 ft (1.8m)' },
@@ -304,42 +305,42 @@ window.TRIP_DATA = {
       },
       {
         name: '峡谷地国家公园 · Canyonlands (Island in the Sky)',
-        kicker: '12.27 · 10:00-14:30 · 🚫 步道禁带狗',
+        kicker: '12.27 · 10:00-15:05 · 🚫 步道禁带狗',
         region: 'moab',
         guideId: 'canyonlands-np',
-        desc: '12/27 主力目的地，距 Moab 约 40 分钟：站在 1,800 米天空之岛高台，沿柏油主路串起 Mesa Arch、Green River 与 Grand View Point 百英里大峡谷全景。',
+        desc: '12/27 主力目的地，给足约 4.5 小时：站在 1,800 米天空之岛高台，串起 Shafer 盘山公路、Mesa Arch、差异化地质徒步 Upheaval Dome（起点野餐午饭）、Green River 与 Grand View Point。',
         rating: '★★★★★',
-        duration: '10:40-14:30 (3.5-4h)',
-        weather: '高台风冷 0-6°C，偶有薄冰',
+        duration: '10:40-15:05 (约 4h25m)',
+        weather: '高台风冷 -1°C 到 7°C，背阴偶有薄冰',
         photo: 'assets/canyonlands-winter.jpg',
         caption: '峡谷地 Island in the Sky · Mesa Arch 与远方 La Sal 雪山',
         mapQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT',
         copyAddress: 'Grand View Point Rd, Moab, UT 84532',
         brief: [
           ['宠物权限', '🚫 不可带狗（全部步道、观景台与荒野区禁宠，仅限柏油公路与车场）。'],
-          ['轻松观景顺序', '游客中心（09:00-16:00，园内唯一饮水处）→ Shafer Canyon Overlook → Mesa Arch（0.5 mi 短环线，防背阴薄冰）→ Green River Overlook → Grand View Point Overlook（终点平路全景）。'],
-          ['冬季避坑与补给', '园内无餐饮无加油站，自带午饭和 2L 水；绝不开下结冰的 Shafer Trail / White Rim 悬崖土路。']
+          ['观景 + 两条短徒步', '游客中心（09:00-16:00 唯一补水）→ Shafer Trail Viewpoint（0.9 mi 看发卡弯）→ Mesa Arch（0.6 mi，无需赶日出）→ Upheaval Dome 第一观景台（0.6 mi 地质坑 + 起点野餐午饭）→ Green River → Grand View Point（+ 短走边沿步道）。'],
+          ['冬季取舍与撤离时间', '跳过重复度高的 White Rim、需攀爬的 Aztec Butte 及易滑裸岩 Whale Rock；15:05 准时撤离（去死马点观景台需 45-55m）。']
         ],
         footLeft: 'Day 3 · Moab 往返',
         footRight: '🚫 步道与观景台禁带狗'
       },
       {
-        name: '死马点州立公园 · Dead Horse Point（12/27 同路顺路）',
-        kicker: '12.27 · 15:15-17:00 · 🐾 户外可带狗',
+        name: '死马点州立公园 · Dead Horse Point（12/27 同路日落）',
+        kicker: '12.27 · 15:55-17:10 · 🐾 户外可带狗',
         region: 'moab',
         guideId: 'dead-horse-point',
-        desc: '就在去峡谷地的同一条 UT-313 公路岔口（距峡谷地游客中心仅 15 分钟），户外与步道允许牵绳带狗，主观景台距车场仅 60 米，顺路看 17:03 科罗拉多河日落最省路。',
+        desc: '与峡谷地同走 UT-313：从峡谷地深处 Grand View Point 开回 UT-313 进死马点主观景台约 45-55 分钟（26.7 mi），户外与步道可带狗，主观景台距车场仅 60 米，现场留 75 分钟看 17:04 日落正好。',
         rating: '★★★★★',
-        duration: '现场 75-90m (17:03 日落)',
-        weather: '台地风冷 1-6°C，日落降温快',
+        duration: '现场约 75m (17:04 日落)',
+        weather: '台地风冷 2-5°C，日落降温快',
         photo: 'assets/dead-horse-point.jpg',
         caption: '死马点州立公园 · 科罗拉多河 2,000 英尺大回弯',
         mapQuery: 'Dead Horse Point State Park, Moab, UT',
         copyAddress: 'Dead Horse Point State Park, UT-313, Moab, UT 84532',
         brief: [
           ['🐾 户外与步道可带狗', '步道和悬崖观景台均允许牵 6 英尺绳带狗（游客中心建筑内除外）。'],
-          ['与峡谷地同路零绕路', 'UT-313 只跑一趟：下午逛完峡谷地回程顺路拐进死马点，走 60 米柏油平路到护栏观景台看日落光线；累了或阴天也可跳过直接回镇。'],
-          ['门票信息', '门票 $20/车（2 天有效，州立公园不通用国家公园年卡）；台地风冷备好防风帽和手套。']
+          ['与峡谷地时间衔接', '从峡谷地游客中心到死马点约 20m，但从最深处 Grand View Point 开过来需要 45-55 分钟；务必 15:05 前离开 Grand View，15:55 到场轻松留 75 分钟看 17:04 日落。'],
+          ['门票与阴天取舍', '门票 $20/车（2 天有效，州立公园不通用国家公园年卡）；台地风冷备防风外套与帽子，累了或阴天也可直接回 Moab。']
         ],
         footLeft: 'Day 3 · UT-313 同路日落',
         footRight: '🐾 户外与步道可带狗'
@@ -428,7 +429,7 @@ window.TRIP_DATA = {
     titleHtml: '切换查看视角',
     intro: '默认显示“犹他公路 7 天”，也可切到“完整 10 天（含 Vegas 首尾）”或“下雪/天气对调备选”。',
     defaultPlan: 'v1',
-    summaryNote: '每天按 10:00 出发排程 · 犹他 7 天约 1,406 英里（纯开车约 23h），节奏轻松无夜路',
+    summaryNote: '每天按 10:00 出发排程 · 犹他 7 天约 1,410 英里（纯开车约 24h），节奏轻松无夜路',
     warningLabel: '主要注意点',
     considerationsEyebrow: '实用提醒与天气对调',
     considerationsTitle: '宠物权限与天气互换规则',
@@ -442,21 +443,21 @@ window.TRIP_DATA = {
         cardKicker: '默认视图 / 10:00 出发环线',
         cardTitle: '犹他公路 7 天',
         cardLines: [
-          '<b>Moab 段</b> 12/26 拱门 · 12/27 峡谷地（+ 同路死马点日落）',
+          '<b>Moab 段</b> 12/26 拱门 · 12/27 峡谷地（含 Upheaval Dome + 死马点日落）',
           '<b>转场与 Kanab</b> 12/28 主干道直达（不绕哥布林谷）· 12/29 锡安 · 12/30 布莱斯',
           '<b>带狗标注</b> 全线标明 🐾 可带狗 / 🚫 不可带狗'
         ],
         cardAction: '当前选中 ↗',
         eyebrow: '04 / 每日行程 · 犹他公路 7 天',
         titleHtml: '犹他四大国家公园 7 天环线',
-        miles: '犹他环线约 1,406 英里',
-        hours: '纯开车约 23h（含转场休整约 28-29h）',
-        warning: '12/25（472 mi）Salina 务必加满油；12/26 拱门与 12/27 峡谷地步道均禁带狗（死马点 🐾 可带狗顺路看日落）；12/29 锡安圣诞周车位 09:00 易满，满位停 Springdale',
+        miles: '犹他环线约 1,410 英里',
+        hours: '纯开车约 24h（含转场休整约 29-30h）',
+        warning: '12/25（472 mi）Salina 务必加满油；12/26 拱门与 12/27 峡谷地步道均禁带狗（死马点 🐾 可带狗看日落，15:05 前离开 Grand View）；12/29 锡安圣诞周车位 09:00 易满，满位停 Springdale',
         days: UTAH_CORE_DAYS,
         dropped: [
           '哥布林谷 Goblin Valley（12/28 改为纯转场直达 Kanab，省 73 英里与夜路压力）',
           '马蹄湾 Horseshoe Bend 与蘑菇石林（不绕 Page，仅留作布莱斯封路备选）',
-          '峡谷地 Shafer Trail / White Rim 悬崖土路（冬季易结冰打滑，绝不开下去）',
+          '峡谷地 Shafer Trail / White Rim 悬崖土路，以及 Aztec Butte / White Rim Overlook / 结冰 Whale Rock（冬季易滑、攀爬或重复，优先留给 Upheaval Dome）',
           '锡安 Angels Landing / Scout Lookout / The Narrows（高危结冰涉水 + 🚫 禁带狗）',
           '拱门 Devils Garden 深段 Double O Arch（冬季陡坡与窄岩脊易滑，额外耗时耗力；Delicate Arch 路面干爽则下午走）',
           '布莱斯 Navajo Loop 下谷步道（Wall Street 段冬季常封 + 极滑 + 🚫 禁带狗）',
@@ -485,7 +486,7 @@ window.TRIP_DATA = {
         cardAction: '切换到全程 ↗',
         eyebrow: '04 / 每日行程 · 完整 10 天',
         titleHtml: '完整 10 天（含 Vegas 首尾）',
-        miles: '犹他环线约 1,406 英里（另加各自首尾往返）',
+        miles: '犹他环线约 1,410 英里（另加各自首尾往返）',
         hours: '含首尾抵达与 Vegas 休整',
         warning: '跨年夜 Strip 傍晚起封路限行，12/31 下午早到停好车并留午休；1/2 机场还车请预留至少 2.5 小时',
         days: FULL_10D_DAYS,
@@ -571,8 +572,8 @@ window.TRIP_DATA = {
       'St. George': '去程休整点（过州界时钟快 1 小时，Salina 务必加满油）',
       'Moab': '连住 3 晚基地 · 12/26 拱门、12/27 峡谷地 + 顺路死马点',
       'Arches NP': '12/26 · 🚫 步道与观景台禁带狗 · 上午轻逛核心区 + 14:00 徒步 Delicate Arch',
-      'Canyonlands NP': '12/27 · 🚫 步道与观景台禁带狗 · Island in the Sky 高台观景',
-      'Dead Horse Point': '12/27 同路顺路 · 🐾 户外与步道可带狗 · 17:03 日落',
+      'Canyonlands NP': '12/27 · 🚫 步道与观景台禁带狗 · Island in the Sky + Upheaval Dome 短徒步',
+      'Dead Horse Point': '12/27 同路日落 · 🐾 户外与步道可带狗 · 15:55-17:10 (17:04 日落)',
       'Kanab': '连住 3 晚基地 · 12/29 锡安往返、12/30 布莱斯往返',
       'Zion NP (Pa\'rus)': '12/29 · 🐾 仅 Pa\'rus 柏油道可带狗（🚫 接驳车与主峡谷其余步道禁带狗）',
       'Bryce Canyon NP': '12/30 · 🐾 Sunset↔Sunrise 柏油 Rim 与 Bryce Point（🚫 下谷禁带狗）',
@@ -582,7 +583,7 @@ window.TRIP_DATA = {
       v1: [
         ['Las Vegas (LAS)', 'Moab', '约 7.5-8.5h · 472 mi', '12/25 北上去 Moab（时区 +1h · Salina 必加满油）', 'Las+Vegas,+NV/St.+George,+UT/Salina,+UT/Moab,+UT'],
         ['Moab', 'Arches NP', '含园内 1.5-2h · 58 mi', '12/26 全天 🚫 拱门核心区 + 14:00 徒步 Delicate Arch', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/The+Windows+Trailhead,+UT/Delicate+Arch+Trailhead,+UT'],
-        ['Moab', 'Canyonlands NP', '往返 2h · 115 mi', '12/27 🚫 峡谷地 Island in the Sky + 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
+        ['Moab', 'Canyonlands NP', '坐车 3-3.5h · 117 mi', '12/27 🚫 峡谷地（含 Upheaval Dome）+ 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Upheaval+Dome+Trailhead,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 11:00 前退房走 I-70/Salina/US-89 直达（不绕哥布林谷）', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
         ['Kanab', 'Zion NP (Pa\'rus)', '往返 2.25-2.75h · 85 mi', '12/29 锡安往返：东线隧道 + 🐾 Pa\'rus 步道', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
         ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 布莱斯往返：红峡谷短停 + 🐾 Rim 柏油道', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
@@ -734,8 +735,13 @@ window.TRIP_DATA = {
         guideId: 'canyonlands-np'
       },
       {
-        match: 'Shafer Canyon Overlook',
-        nav: 'Island in the Sky Visitor Center, Canyonlands National Park, UT',
+        match: 'Shafer Trail Viewpoint',
+        nav: 'Upheaval Dome Trailhead, Canyonlands National Park, UT',
+        guideId: 'canyonlands-np'
+      },
+      {
+        match: 'Grand View Point',
+        nav: 'Grand View Point Overlook, Canyonlands National Park, UT',
         guideId: 'canyonlands-np'
       },
       {
@@ -744,7 +750,7 @@ window.TRIP_DATA = {
         guideId: 'dead-horse-point'
       },
       {
-        match: '回 Moab 吃晚饭、加满油',
+        match: '返回 Moab 吃晚饭、加满油',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
           ['补油买干粮', '明天 10:00-11:00 退房直奔 Kanab，今晚加满油并备好路上的水和零食。']
@@ -930,36 +936,36 @@ window.TRIP_DATA = {
       caption: '峡谷地 Island in the Sky · Mesa Arch 与远处雪山',
       navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT',
       copyAddress: 'Grand View Point Rd, Moab, UT 84532',
-      summary: '离 Moab 约 40 分钟车程的 Island in the Sky（天空之岛）是峡谷地最容易驾车游览的区域：站在比周围峡谷高出 1,000 英尺的高台边缘，沿 12 英里柏油景观公路就能看到百英里级的层叠大峡谷，回程同一条 UT-313 还能顺路去死马点看日落。',
-      teaser: 'Mesa Arch 与三大柏油观景台顺序、冬季补水与 Shafer 土路避坑',
+      summary: '离 Moab 约 40 分钟车程的 Island in the Sky（天空之岛）是峡谷地最适合一日游的区域：与前一天近看拱门不同，这里主打百英里宏大峡谷全景，穿插 Mesa Arch 与 Upheaval Dome 两条短徒步（并在起点野餐区吃午饭），下午顺路去死马点看日落。',
+      teaser: 'Shafer 发卡弯、Mesa Arch、Upheaval Dome 地质坑与 15:05 撤离点',
       factsStrip: [
         ['宠物权限', '🚫 不可带狗（仅公路/车场）'],
         ['游客中心', '冬季 09:00-16:00（唯一补水）'],
-        ['门票与时长', '$30或年卡 · 10:40-14:30 (3.5-4h)']
+        ['门票与时长', '$30或年卡 · 10:40-15:05 (约 4h25m)']
       ],
       quickTips: [
-        ['🚫 宠物权限', '与拱门一样，全园所有步道、观景台与荒野区严禁带狗（仅限柏油公路与停车场内）。想带狗看同款大峡谷，下午回程同一条 UT-313 拐进 15 分钟外的死马点州立公园（🐾 户外与步道可带狗）。'],
-        ['轻松不爬险路的观景顺序', '从 Moab 开 US-191 N → UT-313 W 约 40 分钟进园：先停游客中心（09:00-16:00）查路面冰况并灌水 → 旁侧 Shafer Canyon Overlook（平走 2m 俯瞰悬崖盘山道）→ Mesa Arch（往返 0.5 mi 环线约 25-35m，留意背阴石阶薄冰）→ Green River Overlook（车场旁平走 5m）→ Grand View Point Overlook（公路尽头平路俯瞰百英里峡谷，若冰滑跳过 1.8 mi 边沿长步道）→ 回程顺看 Buck Canyon Overlook。'],
-        ['无餐饮补给与冬季避坑', '园内没有任何餐厅、商店或加油站，仅游客中心开门时段提供饮用水，务必在 Moab 买好午饭干粮和水并加满油。绝不开下结冰陡峭的 Shafer Trail 或 White Rim 越野土路；Upheaval Dome 石阶冬季易滑且性价比偏低可跳过。'],
-        ['高台保暖', '海拔约 1,800 米无遮挡，气温常比 Moab 镇低 4-5°C 且风大，穿防风羽绒服、戴帽子手套；若高台地下雪封路，直接改去低海拔 1,200m 的 UT-128 河谷公路。']
+        ['🚫 宠物权限', '与拱门一样，全园所有步道、观景台与荒野区严禁带狗（仅限柏油公路与停车场内）。想带狗看同款大峡谷，下午原路出园走 UT-313 进死马点州立公园（🐾 户外与步道可带狗）。'],
+        ['推荐串联顺序与节奏（10:40-15:05）', '10:40 游客中心（09:00-16:00，查雪冰与补水）→ 11:00 Shafer Trail Viewpoint（游客中心往里约 0.9 mi，比 Shafer Canyon Overlook 更直接俯瞰悬崖发卡弯，10-15m，绝不开下去）→ 11:25 Mesa Arch（0.6 mi / 1 km 环线，35m，无需 05:30 冒 -8°C 赶 07:34 日出）→ 12:15 Upheaval Dome 第一观景台（0.6 mi / +100 ft，35-50m，随后 13:10-13:35 在起点野餐区吃自带午饭并上厕所）→ 13:50 Green River Overlook（15-20m）→ 14:25 Grand View Point（35-45m，主观景台 + 沿平缓边沿步道短走一段）。'],
+        ['为什么加 Upheaval Dome、跳过哪些步道？', '连看五六个峡谷观景台容易审美疲劳，Upheaval Dome 的巨型环形地质坑视觉反差很大，起点还自带野餐桌和洗手间（注意背阴石阶薄冰，平底鞋或遇冰止步第一观景台，不爬更陡的第二观景台）。Buck Canyon 顺路选停 5-10m；White Rim Overlook（1.8 mi）与 Grand View 景观重复跳过；Aztec Butte（1.4 mi）需手脚攀爬跳过；Whale Rock（0.8 mi）是大斜坡光滑裸岩且有落差，冬季优先度低跳过。'],
+        ['15:05 撤离死线与保暖补给', '园内无餐饮无加油站，自带午饭与 2L/人水；天空之岛主路往返就有 34 英里，从最深处 Grand View Point 开到死马点主观景台需 45-55 分钟（26.7 mi），务必 15:05-15:15 动身。高台海拔约 1,800 米风冷（-1°C 到 7°C），分层穿防风外套、帽子手套，车上备多一件保暖层。']
       ],
       sections: [
         {
-          tag: '地理',
-          heading: '为什么叫“天空之岛（Island in the Sky）”？',
-          body: '科罗拉多河与绿河（Green River）在这里交汇，把高原深切出数千英尺深的峡谷迷宫，中间留下一块被绝壁环绕的高平砂岩台地。远远看去就像浮在峡谷上空的孤岛，从边缘观景台晴天能望出超过 100 英里远。'
+          tag: '地质',
+          heading: 'Upheaval Dome：6,000 万年前陨石坑还是地下盐丘？',
+          body: '周围全是平展的红色峡谷岩层，唯有 Upheaval Dome 中央岩层剧烈隆起、扭曲成直径约 3 英里的巨型环形构造，颜色也偏绿灰。学界主要有“地下盐层隆起”与“约 6,000 万年前陨石撞击”两种假说，2008 年在附近发现受冲击石英后，较新研究更倾向陨石撞击，但具体机制仍有讨论空间。'
         },
         {
-          tag: '路线',
-          heading: '为什么只去 Island in the Sky，不去 Needles 和 Maze？',
-          body: '峡谷地被两条大河分成三个互不相连的片区：Needles 在 Moab 以南 1.5 小时（且冬季游客中心 12 月至次年 2 月关闭、主打长距离徒步），Maze 是全美最偏远的硬核越野区。只有 Island in the Sky 离 Moab 最近、全程柏油、下车即看大景。'
+          tag: '地理',
+          heading: '为什么只去 Island in the Sky，不去另外三个区？',
+          body: '官方把峡谷地划分为四个互不直通的区域：Island in the Sky（天空之岛）、The Needles（针峰区，距 Moab 约 1.5 小时且冬季游客中心关闭、主打长距离徒步）、The Maze（迷宫区，极偏远硬核越野）以及 The Rivers（河流区，漂流划艇）。跨区转场需 2-6 小时，一日游专玩天空之岛最合理。'
         }
       ],
       funFacts: [
         {
-          tag: '电影',
-          title: 'Mesa Arch 是犹他最经典的“天然相框”',
-          body: 'Mesa Arch 挂在千尺悬崖边缘，透过拱门洞口刚好框住远处的 Washer Woman 岩塔和白雪覆盖的 La Sal 山脉，而且单程只要走 400 米就能拍到。'
+          tag: '地标',
+          title: 'Mesa Arch 不用赶日出也很震撼',
+          body: 'Mesa Arch 挂在千尺悬崖边缘，透过拱门洞口刚好框住远处的 Washer Woman 岩塔和白雪覆盖的 La Sal 山脉；冬季日出在 07:34（-8°C），11:30 顺路走 0.6 mi 环线光线依然漂亮且舒服得多。'
         },
         {
           tag: '门票',
@@ -973,21 +979,21 @@ window.TRIP_DATA = {
       id: 'dead-horse-point',
       title: '死马点州立公园',
       subtitle: 'Dead Horse Point State Park',
-      kicker: '12/27 与峡谷地同路顺路 · 🐾 户外与步道可带狗 · 科罗拉多河大回弯',
+      kicker: '12/27 与峡谷地同路日落 · 🐾 户外与步道可带狗 · 科罗拉多河大回弯',
       photo: 'assets/dead-horse-point.jpg',
       caption: '死马点 · 2,000 英尺高台看科罗拉多河回弯',
       navQuery: 'Dead Horse Point State Park, Moab, UT',
       copyAddress: 'Dead Horse Point State Park, UT-313, Moab, UT 84532',
-      summary: '就在去峡谷地 Island in the Sky 的同一条 UT-313 岔路上（距峡谷地游客中心仅 15 分钟），户外与步道允许牵绳带狗，12/27 逛完峡谷地回程顺路看 17:03 日落最不走回头路。',
-      teaser: '同路零绕路、2,000 英尺河弯与峡谷底蓝绿色盐池',
+      summary: '与峡谷地同走 UT-313 公路，户外与步道允许牵绳带狗，主观景台距车场仅 60 米柏油平路，12/27 下午从峡谷地出来正好留 75 分钟（15:55-17:10）看 17:04 科罗拉多河日落，且完全不用摸黑徒步。',
+      teaser: '45-55m 衔接车程、75m 日落节奏与峡谷底蓝绿色盐池',
       factsStrip: [
         ['宠物权限', '🐾 户外与步道可带（6 ft 绳）'],
         ['门票费用', '$20/车（2 天有效 · 州立公园）'],
-        ['建议停留', '15:15-17:00 · 17:03 日落']
+        ['建议停留', '15:55-17:10 (75m · 17:04 日落)']
       ],
       quickTips: [
-        ['🐾 带狗走法与同路衔接', '12/27 逛完峡谷地沿 UT-313 往回开，岔口拐进去 15 分钟就到 Dead Horse Point Overlook 停车场：走约 200 英尺（60 米）柏油无障碍平路就是带护栏的主观景台，牵狗沿两侧崖顶散步 + 看日落光线，75-90 分钟正好（游客中心建筑内禁宠）。'],
-        ['防风保暖与阴天取舍', '台地海拔近 1,800 米无遮挡，16:30 后降温很快，带帽子、防风羽绒服和手套；如果当天阴天无夕阳或大家已经累了，也可以直接跳过回 Moab 吃热饭。'],
+        ['🐾 带狗走法与真实转场车程', '从峡谷地游客中心拐进死马点约 20 分钟，但从峡谷地最深处 Grand View Point 开回 UT-313 再进死马点主观景台实测约 26.7 英里 / 45-55 分钟，务必 15:05 前离开 Grand View Point。到车场后走 60 米柏油无障碍平路就是带护栏的主观景台，牵狗沿两侧崖顶散步并等 17:04 日落，75 分钟刚刚好（游客中心建筑内禁宠）。'],
+        ['防风保暖与阴天取舍', '台地海拔近 1,800 米无遮挡，16:00 后降温明显（约 2-5°C 且有风），站着等日落记得加保暖层、戴帽子手套；如果当天阴云无夕阳或大家已经累了，也可以直接跳过回 Moab 吃热饭。'],
         ['无人机与避坑', '11-2 月园内允许飞无人机但需买 $10/天许可，且主观景台全年禁飞；观景台下方就是 Shafer Trail 悬崖土路，冬季易结冰打滑绝不开下去。']
       ],
       sections: [
