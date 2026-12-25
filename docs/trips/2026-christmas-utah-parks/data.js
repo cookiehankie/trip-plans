@@ -21,29 +21,29 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.26',
     weekday: '周六 · 第 2 天',
-    title: '拱门国家公园（上午 4h · 🚫 禁带狗）+ 死马点日落（下午 1.5h · 🐾 可带狗）',
-    body: '重新分配时间比例：把主力 4 小时留给内容最丰富的拱门国家公园（重点逛 The Windows 与 Double Arch，不走马观花），午饭休整后再去死马点看 75-90 分钟峡谷河弯和日落。',
+    title: '拱门国家公园（上午 3.5h · 🚫 禁带狗）+ 死马点日落（下午 1.5h · 🐾 可带狗）',
+    body: '按 10:00 出发重新排时间：10:00 前吃顿扎实的早午饭，把 3.5 小时留给拱门核心区（重点 The Windows 与 Double Arch），午间压缩到 50 分钟快餐或车上简餐，14:50 出发死马点刚好赶上 17:03 日落。',
     steps: [
-      ['09:00 - 13:00', '<b>【🚫 步道与观景台禁带狗 · 今日主力 4h】</b>进<b>拱门国家公园（Arches NP）</b>，先在游客中心（08:30-16:30）看步道实拍雪况，重点给足时间看 <b>The Windows（35-45m）与 Double Arch（30-40m）</b>，顺路停 <b>Park Avenue（15-20m）、Balanced Rock（15-25m）、Sand Dune Arch（25-35m）</b>；最北端 Skyline Arch 与 Delicate Arch Lower Viewpoint 视体力选停，不走结冰陡坡。', true],
-      ['13:15 - 14:45', '回 Moab 镇上吃热午饭并休息（园内无餐饮，给体力回血）。'],
-      ['14:45 - 17:00', '<b>【🐾 户外与步道可带狗 · 现场 75-90m】</b>开 40 分钟去<b>死马点州立公园（Dead Horse Point State Park）</b>，约 15:35 抵达。主观景台距车场仅约 60 米，牵绳沿两侧崖顶短走、看科罗拉多河大回弯和 17:03 日落光线；若阴天无夕阳或台地风冷，不必硬撑到天黑。', true],
+      ['10:00 - 13:45', '<b>【🚫 步道与观景台禁带狗 · 今日主力 3.5h】</b>10:00 从 Moab 出发进<b>拱门国家公园（Arches NP）</b>，先在游客中心（08:30-16:30）看步道实拍雪况，重点给足时间看 <b>The Windows（35-45m）与 Double Arch（30-40m）</b>，顺路停 <b>Park Avenue（15m）、Balanced Rock（15-20m）、Sand Dune Arch（25-30m）</b>；最北端 Skyline Arch 与 Delicate Arch Lower Viewpoint 视时间选停，不走结冰陡坡。', true],
+      ['13:55 - 14:45', '回 Moab 镇上吃热午饭简餐（控制在 50 分钟内，或在车上吃自带三明治直接往 UT-313 开，别耗满 1.5 小时）。'],
+      ['14:50 - 17:00', '<b>【🐾 户外与步道可带狗 · 现场 75-85m】</b>开 40 分钟去<b>死马点州立公园（Dead Horse Point State Park）</b>，约 15:35 抵达。主观景台距车场仅约 60 米，牵绳沿两侧崖顶短走、看科罗拉多河大回弯和 17:03 日落光线；若阴天无夕阳或台地风冷，不必硬撑到天黑。', true],
       ['17:35 · 回镇晚饭', '天黑后开 40 分钟回 Moab 吃晚饭休息。'],
     ],
     drive: '当天约 115 英里 · 全程柏油路',
     stay: 'Moab 镇中心住宿 · 第 2 晚',
     charge: '死马点门票 $20/车（不通用国家公园年卡）',
-    risk: '拱门内步道口无饮水（每人至少带 2 升水）；若 12/26 拱门遇雪封路或下午阴天，可与 12/27 河谷公路灵活对调'
+    risk: '10:00 出发距离日落只有 7 小时，中午快吃不磨蹭才能从容看死马点日落；拱门内步道口无饮水（每人至少带 2 升水）'
   },
   {
     date: '12.27',
     weekday: '周日 · 第 3 天',
     title: 'Moab 轻度恢复日（🐾 全线可带狗）· UT-279 前段 + UT-128 河谷',
-    body: '刻意安排成恢复日，避免连续看红岩审美疲劳并为明天 392 英里长途蓄力：晚点出门、精简 UT-279 只看前 6 英里精华，下午把时间放在更开阔的 UT-128 与 Fisher Towers，15:45 前回镇补给休息。',
+    body: '刻意安排成恢复日，10:00 从容出门：上午精简 UT-279 只看前 6 英里精华，下午把时间放在更开阔的 UT-128 与 Fisher Towers，16:00 前趁天亮回镇补给加油休息。',
     steps: [
-      ['09:45 - 11:30', '<b>【🐾 全线可带狗 · 精选前段】</b>睡晚一点再出门，开 <b>UT-279 Potash Road</b> 前段：路边停看<b>原住民岩画（10-15m）</b>，6 英里处 <b>Poison Spider</b> 短走看<b>恐龙脚印（约 20m，路滑可跳过）</b>；有兴致可开到 13.5 英里看路边 Jug Handle Arch 后掉头，不必硬开到柏油尽头。', true],
-      ['11:45 - 13:15', '回 Moab 镇上吃午饭休整（精力特别充沛且愿意轮流看狗的话，上午也可用 Canyonlands Island in the Sky 柏油观景台替代 UT-279，但非必选）。'],
-      ['13:30 - 15:45', '<b>【🐾 全线可带狗 · 今日重点】</b>下午回暖后开 <b>UT-128 上科罗拉多河公路</b>，路过 <b>Castle Valley</b>；干天可拐进 2 英里碎石路去 <b>Fisher Towers 停车区</b>，湿滑则直接在 UT-128 公路 25 英里标远拍（不走带铁梯的 4.4 mi 完整步道），趁天亮返程（后段无路灯）。', true],
-      ['15:45 · 补给早休', '回 Moab 镇上买齐明天路上的午饭干粮和水、加满油，早点休息准备明天 08:15-08:30 出发。'],
+      ['10:00 - 11:45', '<b>【🐾 全线可带狗 · 精选前段】</b>10:00 从容出门开 <b>UT-279 Potash Road</b> 前段：路边停看<b>原住民岩画（10-15m）</b>，6 英里处 <b>Poison Spider</b> 短走看<b>恐龙脚印（约 20m，路滑可跳过）</b>；有兴致可开到 13.5 英里看路边 Jug Handle Arch 后掉头，不必硬开到柏油尽头。', true],
+      ['12:00 - 13:30', '回 Moab 镇上吃午饭休整（精力特别充沛且愿意轮流看狗的话，上午也可用 Canyonlands Island in the Sky 柏油观景台替代 UT-279，但非必选）。'],
+      ['13:30 - 16:00', '<b>【🐾 全线可带狗 · 今日重点】</b>下午回暖后开 <b>UT-128 上科罗拉多河公路</b>，路过 <b>Castle Valley</b>；干天可拐进 2 英里碎石路去 <b>Fisher Towers 停车区</b>，湿滑则直接在 UT-128 公路 25 英里标远拍（不走带铁梯的 4.4 mi 完整步道），趁天亮返程（后段无路灯）。', true],
+      ['16:00 · 补给早休', '回 Moab 镇上买齐明天路上的午饭干粮和水、加满油，早点休息准备明天 10:00 准时退房出发。'],
     ],
     drive: '当天约 75-85 英里 · 河谷公路',
     stay: 'Moab 镇中心住宿 · 第 3 晚',
@@ -53,29 +53,29 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.28',
     weekday: '周一 · 第 4 天',
-    title: 'Moab → 哥布林谷（75m）→ Kanab（长途转移日）',
-    body: '另一天高强度转移日：按保守主干道（经哥布林谷回 I-70 → Salina → US-89）实测约 392 英里、纯开车约 6.5 小时。建议 08:15-08:30 出发，哥布林谷集中玩 60-75 分钟，11:15 前撤离，赶在 17:21 日落前到 Kanab。',
+    title: 'Moab → 哥布林谷（严控 60m）→ Kanab（长途转移日）',
+    body: '10:00 出发最需要卡准纪律的一天：走哥布林谷回 I-70 → Salina → US-89 实测约 392 英里 / 纯开车 6.5 小时。10:00 准时出发且哥布林谷严控 60 分钟（车上吃午饭），约 17:45-18:00 到 Kanab（日落 17:21，末段刚天黑）；若拖到 10:30 后才走或遇雪，果断跳过哥布林谷直达 Kanab。',
     steps: [
-      ['08:15 - 08:30', '从 Moab 退房出发沿 US-191 N → I-70 W 西行（出发前带好午饭干粮和水，查 UDOT 实时雪况；若 I-70 已有明显积雪或出发晚了 1 小时，直接跳过景点直奔 Kanab）。'],
-      ['10:00 - 11:15', '<b>【方案 A 主推 · 🐾 户外与谷底可带狗 · 约 75m】</b>到<b>哥布林谷州立公园（Goblin Valley State Park）</b>，走约 50 级台阶下到 Valley 1-2 蘑菇石柱群间近距离穿行拍照（切忌只在上方观景台远看，但上午气温约 -6°C 至 0°C，11:15 左右准时撤离别贪玩，留意石缝结冰水洼别伤狗爪）。', true],
-      ['11:15 - 17:00', '<b>主干道南下 Kanab</b>：返回 <b>I-70 W → Salina → US-89 S</b>（约 292 mi / 4.7h，每 1.5-2h 下车活动加油），日落（17:21）前到 Kanab；若改选<b>穹顶礁（Capitol Reef NP）</b>，<b>【🐾 无围栏果园/车场/柏油道可带狗 · 🚫 步道禁带狗】</b>，务必跳过哥布林谷直奔 UT-24（总计约 330 mi / 5.5h）。', true],
-      ['17:00 - 17:15', '抵达 <b>Kanab 镇中心</b>办理入住，镇上吃热晚饭休整。', true],
+      ['10:00 准时出发', '从 Moab 退房出发沿 US-191 N → I-70 W 西行（提前备好车上午饭干粮和水，查 UDOT 雪况）。<b>止损线：若 10:30 后才上路或 I-70 有积雪，直接取消哥布林谷走 I-70/Salina/US-89 直达（319 mi / 5h，约 15:45 天亮到 Kanab）</b>。'],
+      ['11:45 - 12:45', '<b>【方案 A 主推 · 🐾 户外与谷底可带狗 · 严控 60m】</b>到<b>哥布林谷州立公园（Goblin Valley State Park）</b>，走约 50 级台阶下到 Valley 1 蘑菇石柱群近距离穿行拍照（正午比上午暖和些约 0°C，但 <b>12:45 必须上路</b>，午饭车上解决，留意石缝结冰水洼别伤狗爪）。', true],
+      ['12:45 - 17:50', '<b>主干道南下 Kanab</b>：返回 <b>I-70 W → Salina（快加油休整 15m）→ US-89 S</b>（约 291 mi / 4.7h），约 17:45-18:00 到 Kanab（17:21 日落，最后 20-30 分钟天黑留意 US-89 路边鹿群）；若改选<b>穹顶礁（Capitol Reef NP）</b>，<b>【🐾 无围栏果园/车场/柏油道可带狗 · 🚫 步道禁带狗】</b>，务必跳过哥布林谷直奔 UT-24（总计约 330 mi / 5.5h，约 17:15-17:30 到）。', true],
+      ['17:50 · 抵达 Kanab', '抵达 <b>Kanab 镇中心</b>办理入住，镇上吃热晚饭休整。', true],
     ],
     drive: '选哥布林谷约 392 英里 / 纯开车 6.5 小时；选穹顶礁约 330 英里 / 5.5 小时；直达约 319 英里 / 5 小时',
     stay: 'Kanab 镇中心住宿 · 第 1 晚',
     charge: '哥布林谷门票 $20/车（2 天有效）；Green River 与 Salina 可加油',
-    risk: '392 英里叠加低温和 17:21 日落余量有限，哥布林谷 11:15 前必须上路；I-70 最高近 7,900 ft，绝不走 9,600 ft 的 Boulder Mountain（UT-12）'
+    risk: '10:00 出发走哥布林谷几乎没有多余时间，必须 12:45 前撤离且午饭在车上吃；拖到 10:30 后直接跳过保天亮到达，绝不走 9,600 ft 的 Boulder Mountain（UT-12）'
   },
   {
     date: '12.29',
     weekday: '周二 · 第 5 天',
-    title: '红峡谷短停（20m）+ 布莱斯峡谷（🐾 柏油边道 3h）',
-    body: '最值得期待的一天：上午 09:00-09:15 从 Kanab 出发，红峡谷仅短停 15-25 分钟看隧道和路边红岩，把精力留给中午回暖后的布莱斯峡谷（重点 Sunset ↔ Sunrise + Bryce Point 两个不同视角），去掉低性价比绕路点。',
+    title: '红峡谷短停（15m）+ 布莱斯峡谷（🐾 柏油边道 3h）',
+    body: '10:00 出发反而刚好避开早间 -10°C 严寒：红峡谷仅短停 15 分钟看红岩隧道，正午最暖时段进布莱斯峡谷玩 2.5-3 小时（重点 Sunset ↔ Sunrise + Bryce Point 两视角），门外 Ruby\'s Inn 吃热饭后 15:45 前下山避开暗冰。',
     steps: [
-      ['09:00 - 10:50', '<b>【🐾 免费 · 仅短停 15-25m】</b>Kanab 吃完早饭出发，沿 US-89 N → UT-12 E 穿过<b>红峡谷（Red Canyon）</b>红岩隧道（海拔约 7,100 ft，留意背阴暗冰），路边拍照即可，不必专门走步道消耗精力（游客中心和洗手间冬季关闭）。', true],
-      ['11:00 - 14:15', '<b>【🐾 Sunset↔Sunrise 柏油 Rim 与观景台可带狗 · 🚫 下谷步道禁带狗 · 约 3h】</b>中午升温至 1-6°C 时进<b>布莱斯峡谷国家公园（Bryce Canyon NP）</b>，抓两大视角：近看走 <b>Sunset ↔ Sunrise 柏油边道（40-60m）</b>，全景开车看 <b>Bryce Point（25-35m）</b>；Inspiration Point（15-25m，背阴易结冰）视结冰和兴致决定，不刻意往南跑 Natural Bridge。', true],
-      ['14:15 - 15:30', '园内 Lodge 与餐厅冬季关闭，在公园门外 <b>Ruby\'s Inn</b> 吃热饭（忘带冰爪也能在这儿租）。最晚 15:30 下山避开傍晚暗冰（Belly of the Dragon 土路折腾、性价比低，默认跳过）。'],
-      ['16:50 · 回到 Kanab', '回 Kanab 吃晚饭。布莱斯早晚严寒（-10°C 至 6°C），穿最厚羽绒服 + 帽子手套暖宝宝 + 防水防滑鞋/简易冰爪。'],
+      ['10:00 - 11:45', '<b>【🐾 免费 · 仅短停 15m】</b>Kanab 吃完早饭 10:00 出发，沿 US-89 N → UT-12 E 穿过<b>红峡谷（Red Canyon）</b>红岩隧道（海拔约 7,100 ft，留意背阴暗冰），路边拍几张照即可，不走步道耗精力（游客中心和洗手间冬季关闭）。', true],
+      ['11:45 - 14:45', '<b>【🐾 Sunset↔Sunrise 柏油 Rim 与观景台可带狗 · 🚫 下谷步道禁带狗 · 约 2.5-3h】</b>正午最暖时段（2-6°C）进<b>布莱斯峡谷国家公园（Bryce Canyon NP）</b>，抓两大视角：近看走 <b>Sunset ↔ Sunrise 柏油边道（45-60m）</b>，全景开车看 <b>Bryce Point（25-35m）</b>；Inspiration Point（15-20m，背阴易结冰）视结冰和兴致决定，不往南跑 Natural Bridge。', true],
+      ['14:45 - 15:45', '园内 Lodge 与餐厅冬季关闭，在公园门外 <b>Ruby\'s Inn</b> 吃热饭（忘带冰爪也能在这儿租）。最晚 <b>15:45 下山</b>避开傍晚高原暗冰（Belly of the Dragon 默认跳过）。'],
+      ['17:15 · 回到 Kanab', '约日落前后回 Kanab 吃晚饭。布莱斯高海拔严寒，穿最厚羽绒服 + 帽子手套暖宝宝 + 防水防滑鞋/简易冰爪。'],
     ],
     drive: '往返约 165 英里 · 含高海拔山路',
     stay: 'Kanab 镇中心住宿 · 第 2 晚',
@@ -86,14 +86,14 @@ const UTAH_CORE_DAYS = [
     date: '12.30',
     weekday: '周三 · 第 6 天',
     title: '珊瑚粉红沙丘 + 蘑菇石林（🐾 全天可带狗 · 默认跳过马蹄湾）',
-    body: '减负休整日：默认跳过马蹄湾（前两天死马点已看过科罗拉多河峡谷，省去 63 英里往返、2.4 km 步行和天黑返程），上午玩辨识度极高的粉红沙丘（50-70m），下午轻松走蘑菇石林，16:00 前回 Kanab 充分休息迎接跨年。',
+    body: '10:00 出发最从容的一天：默认跳过马蹄湾省下 63 英里和夜路，上午玩辨识度极高的粉红沙丘（55-65m），回镇吃午饭，下午轻松走蘑菇石林（75-90m），16:15 前回 Kanab 休息迎接跨年。',
     steps: [
-      ['09:30 - 11:00', '<b>【🐾 户外与沙丘可带狗 · 现场 50-70m】</b>开车 25 分钟去<b>珊瑚粉红沙丘州立公园（Coral Pink Sand Dunes State Park）</b>，木栈道观景 + 走进沙丘拍照玩沙（沙地行走费腿，不滑沙/不租 ATV 玩 1 小时左右最舒服；早晨沙面可能冻硬，留意狗爪，大风天缩短停留）。', true],
-      ['11:30 - 13:00', '回 Kanab 镇上吃午饭休息。'],
-      ['13:15 - 16:00', '<b>【🐾 全程可带狗 · 现场 75-90m】</b>沿 US-89 E 开 45 分钟到 <b>Toadstool Hoodoos（蘑菇石林）</b>：免费停车、往返约 1.5-1.6 英里干河床缓坡，15:15 左右返程，<b>16:00 前回到 Kanab 休息</b>（避免夜间驾驶）。', true],
+      ['10:00 - 11:30', '<b>【🐾 户外与沙丘可带狗 · 现场 55-65m】</b>10:00 出发开 25 分钟去<b>珊瑚粉红沙丘州立公园（Coral Pink Sand Dunes State Park）</b>，木栈道观景 + 走进沙丘拍照玩沙（沙地行走费腿，不滑沙/不租 ATV 玩 1 小时左右最舒服；大风天缩短停留，留意冻硬沙壳伤狗爪）。', true],
+      ['11:55 - 13:15', '回 Kanab 镇上吃午饭休息。'],
+      ['13:30 - 16:15', '<b>【🐾 全程可带狗 · 现场 75-90m】</b>沿 US-89 E 开 45 分钟到 <b>Toadstool Hoodoos（蘑菇石林）</b>：免费停车、往返约 1.5-1.6 英里干河床缓坡，15:30 左右返程，<b>16:15 前回到 Kanab 休息</b>（距 17:22 日落还有 1 小时，无夜间驾驶）。', true],
       ['灵活备选', '如果连续看石柱有点审美疲劳，或蘑菇石林雨雪后泥泞，可直接取消下午景点回镇休息；或改在中午顺路去 Page 看格伦峡谷大坝 / 白天马蹄湾（不等日落，天黑前返回）。'],
     ],
-    drive: '当天约 131 英里 · 16:00 前回住宿，无夜路',
+    drive: '当天约 131 英里 · 16:15 前回住宿，无夜路',
     stay: 'Kanab 镇中心住宿 · 第 3 晚',
     charge: '粉红沙丘 $15/车；蘑菇石林免费（可选备选马蹄湾停车 $10 须实体卡/现金）',
     risk: '沙丘遇大风避免深入；蘑菇石林雨雪后红泥易滑脏鞋，泥泞直接跳过'
@@ -101,18 +101,18 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.31',
     weekday: '周四 · 跨年夜 · 第 7 天',
-    title: 'Kanab → 锡安东线与 Pa\'rus（🐾 可带狗）→ Las Vegas 休整跨年',
-    body: '圣诞元旦周锡安游客中心车位通常 09:00 前后就会满，建议 08:00-08:15 从 Kanab 出发：把 UT-9 东线和隧道当主力体验，Pa\'rus 沿河散步 40-60 分钟即可，11:30 前离开，留出完整一下午在 Vegas 午睡回血迎接跨年夜。',
+    title: 'Kanab → 锡安东线隧道（Pa\'rus 看车位运气）→ Las Vegas 休整跨年',
+    body: '10:00 出发依然完全来得及跨年午休（回内华达时钟慢回 1 小时！），唯一取舍是：圣诞周锡安游客中心车位 09:00 左右就满，11:20 抵达时把 UT-9 东线与穿山隧道当保底主力，游客中心绕一圈碰碰离场空位运气，停到就走 Pa\'rus 35-45m，满了直接回 Vegas。',
     steps: [
-      ['08:00 - 09:00', 'Kanab 吃早饭退房（前一晚先查 NPS 路况通告），走 US-89 → UT-9 从东门进<b>锡安国家公园（Zion NP）</b>；<b>棋盘山（Checkerboard Mesa）</b>有空位就停 10-15 分钟，东线岩壁沿途留意<b>沙漠大角羊</b>。'],
-      ['09:00 - 11:15', '穿过 1.1 英里<b>锡安-卡梅尔穿山隧道</b>下到谷底；<b>【🐾 Pa\'rus Trail 可带狗（牵绳 ≤ 6 ft / 1.8m）· 🚫 假日接驳车与主峡谷其余步道禁带狗】</b>。游客中心有车位就沿维京河轻松走 <b>40-60 分钟</b>；若车位已满不反复绕圈排队，直接继续返程。', true],
-      ['11:30 - 13:30 (PST)', '最迟 11:30 从 Springdale 出园走 I-15 S 回 Vegas（纯开车约 2.5 小时，过内华达州界<b>时钟慢回 1 小时</b>，不再追加其他景点）。'],
-      ['14:00 - 17:00 · 午休回血', '抵达 <b>Las Vegas Strip 附近住宿</b>停车入住并强制留出 2 小时午睡洗澡休整；晚间跨年活动避开 Strip 自驾（跨年夜封路，Monorail 连续运营，预留出站步行和安检时间）。', true],
+      ['10:00 - 11:20', '10:00 从 Kanab 退房出发（前一晚先查 NPS 路况通告），走 US-89 → UT-9 从东门进<b>锡安国家公园（Zion NP）</b>；<b>棋盘山（Checkerboard Mesa）</b>有空位停 10m，东线沿途留意<b>沙漠大角羊</b>，穿过 1.1 英里<b>锡安-卡梅尔穿山隧道</b>下到谷底（今日 100% 保底主力风景）。'],
+      ['11:20 - 12:15', '<b>【🐾 Pa\'rus Trail 可带狗（牵绳 ≤ 6 ft / 1.8m）· 🚫 假日接驳车与主峡谷其余步道禁带狗】</b>11:20 到游客中心绕一圈看有无早起游客离场空位：有位就沿维京河轻松走 <b>Pa\'rus 35-45 分钟</b>；若车位已满<b>绝不排队反复绕圈</b>，直接继续返程。', true],
+      ['12:00 - 13:45 (PST)', '最迟 12:15-12:30 (MST) 从 Springdale 出园走 I-15 S 回 Vegas（纯开车约 2.5 小时，过内华达州界<b>时钟慢回 1 小时</b>，约 13:30-14:00 PST 到市区，不再追加其他景点）。'],
+      ['14:15 - 17:00 · 午休回血', '抵达 <b>Las Vegas Strip 附近住宿</b>停好车入住并留出 2 小时午睡洗澡休整（赶在傍晚 Strip 封路前落位）；晚间跨年活动避开自驾，优先乘 Monorail 并预留出站步行和安检时间。', true],
     ],
     drive: '约 205 英里 · 开车 3.5-4 小时（时区 -1 小时）',
     stay: 'Las Vegas 住宿 · 第 1 晚',
     charge: '锡安门票 $35/车（或用国家公园年卡，详见行前费用说明）',
-    risk: '12/31 假日车位 09:00 左右易满，08:00 出发更稳，没车位就果断不硬等；跨年夜往往熬到凌晨，下午务必留出休息时间'
+    risk: '10:00 出发到锡安游客中心约 11:20，圣诞周大概率满位，心态放平把 UT-9 东线穿山隧道当主力、Pa\'rus 当加分项，满位果断离开保住 Vegas 跨年午休'
   }
 ];
 
@@ -178,12 +178,12 @@ const SNOW_FALLBACK_DAYS = [
   },
   {
     date: '12.28',
-    weekday: '转移日下雪备选',
-    title: '高速积雪直接取消哥布林谷 · I-70 → US-89 直达 Kanab',
-    body: '如果 I-70 已有明显积雪或延误，直接放弃哥布林谷和 UT-24/UT-12，把日落前安全抵达 Kanab 放在首位（I-70 过 Emigrant Pass 海拔仍达 7,886 ft，只是清雪优先级最高、路宽好开）。',
+    weekday: '转移日下雪或晚出发备选',
+    title: '积雪或 10:30 后出发直接取消哥布林谷 · I-70 → US-89 直达 Kanab',
+    body: '如果 I-70 有明显积雪，或者退房拖到 10:30 后才上路，直接放弃哥布林谷和 UT-24/UT-12，走清雪主干道直达 Kanab，保住天亮抵达（I-70 过 Emigrant Pass 海拔仍达 7,886 ft，只是清雪优先级最高、路宽好开）。',
     steps: [
-      ['清雪主干道直达', '从 Moab 走 <b>US-191 N → I-70 W → Salina → US-89 S</b>，约 319 英里 / 5 小时直达 Kanab。', true],
-      ['取舍底线', '若路面干且 08:30 前出发，哥布林谷【🐾 户外可带狗】可停 60-75 分钟；下雪能见度低或延误则直接跳过。'],
+      ['清雪主干道直达', '从 Moab 走 <b>US-191 N → I-70 W → Salina → US-89 S</b>，约 319 英里 / 5 小时直达 Kanab（10:00-10:30 出发约 15:45-16:15 天亮到达）。', true],
+      ['取舍底线', '仅在路面干且 10:00 准时出发时，哥布林谷【🐾 户外可带狗】严控 60 分钟（12:45 前离开）；晚于 10:30 或遇雪直接跳过。'],
     ],
     drive: '约 319 英里 · 纯开车约 5 小时（清雪主干道）',
     stay: 'Kanab 镇中心住宿',
@@ -275,8 +275,8 @@ window.TRIP_DATA = {
       { icon: '❄', num: '03 / 冬季路况与对调', title: '防滑鞋 · 暗冰 · 天气互换', body: 'Moab 17:02 / Kanab 17:21 日落；遇雪或大雾可把 12/26↔27、12/29↔30 灵活对调；I-70 有雪直接跳过哥布林谷，绝不走 9,600 ft 的 Boulder Mountain（UT-12）。', chip: '防水鞋 + 简易冰爪' }
     ],
     notice: {
-      label: '假日车位与天气提醒',
-      html: '<b>12/26 - 1/2 为锡安圣诞假日接驳车期</b>：私家车禁入主峡谷，且游客中心车位 09:00 左右易满；12/31 建议 08:00-08:15 从 Kanab 出发走 UT-9 东线，没车位不硬等。另外每天出发前查一眼 <b>UDOT 路况</b> 与各公园官网实况。'
+      label: '10:00 出发节奏与假日车位提醒',
+      html: '<b>全线按每天 10:00 从容出发排程</b>：12/28 走哥布林谷须 10:00 准时出门并严控 60 分钟（拖到 10:30 后或遇雪直接跳过直奔 Kanab）；<b>12/26-1/2 为锡安圣诞接驳车期</b>，游客中心车位常在 09:00 左右就满，12/31 10:00 出发约 11:20 抵达时把 UT-9 东线穿山隧道当主力，游客中心绕一圈碰空位运气，满了直接走不硬等。'
     }
   },
 
@@ -287,12 +287,12 @@ window.TRIP_DATA = {
     stops: [
       {
         name: '拱门国家公园 · Arches NP',
-        kicker: '12.26 · 09:00-13:00 (4h) · 🚫 步道禁带狗',
+        kicker: '12.26 · 10:00-13:45 (3.5h) · 🚫 步道禁带狗',
         region: 'moab',
         guideId: 'arches-np',
-        desc: '全程主力核心公园之一，给足 4 小时：18 英里柏油主路重点逛 The Windows 与 Double Arch，顺路停 Park Avenue、平衡石与 Sand Dune Arch。',
+        desc: '全程主力核心公园之一，10:00 出发给足 3.5 小时：18 英里柏油主路重点逛 The Windows 与 Double Arch，顺路停 Park Avenue、平衡石与 Sand Dune Arch。',
         rating: '★★★★★',
-        duration: '09:00-13:00 (约 4h)',
+        duration: '10:00-13:45 (约 3.5h)',
         weather: '干冷 3-8°C，偶有薄雪',
         photo: 'assets/arches-winter.jpg',
         caption: '拱门国家公园 · 冬季红岩与远处雪山',
@@ -300,20 +300,20 @@ window.TRIP_DATA = {
         copyAddress: 'Arches National Park, Moab, UT 84532',
         brief: [
           ['宠物权限', '🚫 不可带狗（仅限公路与停车场，全部步道和观景台均禁止宠物）。'],
-          ['主力停靠顺序', '游客中心（08:30-16:30）看步道雪况 → Park Avenue（15-20m）→ Balanced Rock（15-25m）→ 重点停一次车逛 The Windows（35-45m）+ Double Arch（30-40m）→ Sand Dune Arch（25-35m）。'],
-          ['取舍与补水', '步道口无饮水（每人至少带 2 升水）；最北端 Skyline Arch 与 Delicate Arch Lower Viewpoint 视时间选停，宁可少打卡也要给 Windows / Double Arch 留足时间。']
+          ['主力停靠顺序', '游客中心（08:30-16:30）看步道雪况 → Park Avenue（15m）→ Balanced Rock（15-20m）→ 重点停一次车逛 The Windows（35-45m）+ Double Arch（30-40m）→ Sand Dune Arch（25-30m）。'],
+          ['压缩午饭不赶日落', '步道口无饮水（每人至少带 2 升水）；10:00 前吃扎实早午饭，13:45 出园后快餐或车上简餐，14:50 出发死马点刚好赶日落。']
         ],
         footLeft: 'Day 2 · 上午主力 · Moab',
         footRight: '🚫 步道与观景台禁带狗'
       },
       {
         name: '死马点州立公园 · Dead Horse Point',
-        kicker: '12.26 · 15:35-17:00 (75-90m)',
+        kicker: '12.26 · 15:35-17:00 (75-85m)',
         region: 'moab',
         guideId: 'dead-horse-point',
-        desc: '户外与步道允许牵绳带狗（建筑内除外）；主观景台距车场仅 60 米，15:35 左右抵达看 75-90 分钟科罗拉多河大回弯和日落光线最舒服。',
+        desc: '户外与步道允许牵绳带狗（建筑内除外）；主观景台距车场仅 60 米，15:35 左右抵达看 75-85 分钟科罗拉多河大回弯和日落光线最舒服。',
         rating: '★★★★★',
-        duration: '现场 75-90m (17:03 日落)',
+        duration: '现场 75-85m (17:03 日落)',
         weather: '台地风冷 1-6°C，日落降温快',
         photo: 'assets/dead-horse-point.jpg',
         caption: '死马点州立公园 · 科罗拉多河大回弯',
@@ -321,7 +321,7 @@ window.TRIP_DATA = {
         copyAddress: 'Dead Horse Point State Park, UT-313, Moab, UT 84532',
         brief: [
           ['🐾 户外与步道可带狗', '步道和悬崖观景台均允许牵 6 英尺绳带狗（游客中心建筑内与部分露营帐篷除外）。'],
-          ['节奏不拖沓', '14:45-15:00 从 Moab 出发约 15:35 到：走 60 米柏油平路到主观景台 + 两侧崖顶短走 + 日落光线变化，总共 75-90 分钟正好；阴天无夕阳不必硬吹冷风。'],
+          ['节奏不拖沓', '14:50 从 Moab 出发约 15:35 到：走 60 米柏油平路到主观景台 + 两侧崖顶短走 + 日落光线变化，总共 75-85 分钟正好；阴天无夕阳不必硬吹冷风。'],
           ['门票与天气对调', '门票 $20/车（2 天有效，不通用国家公园年卡）；若 12/26 下午阴天，可改到 12/27 下午补看日落。']
         ],
         footLeft: 'Day 2 · 下午日落 · Moab',
@@ -329,20 +329,20 @@ window.TRIP_DATA = {
       },
       {
         name: '科罗拉多河两条公路 · UT-279 & UT-128',
-        kicker: '12.27 · 09:45-15:45 (轻度恢复日)',
+        kicker: '12.27 · 10:00-16:00 (轻度恢复日)',
         region: 'moab',
         guideId: 'moab-river-byways',
-        desc: '刻意放慢的恢复日，全线可带狗：上午精选 UT-279 前 6 英里看岩画和恐龙脚印，下午主力开 UT-128 看河谷峭壁和 Fisher Towers。',
+        desc: '刻意放慢的恢复日，10:00 从容出门、全线可带狗：上午精选 UT-279 前 6 英里看岩画和恐龙脚印，下午主力开 UT-128 看河谷峭壁和 Fisher Towers。',
         rating: '★★★★☆',
-        duration: '分段约 4h · 15:45 回镇',
+        duration: '分段约 4h · 16:00 回镇',
         weather: '河谷相对温和 4-9°C',
         photo: 'assets/ut128-colorado-river.jpg',
         caption: 'UT-128 科罗拉多河公路',
         mapQuery: 'Fisher Towers Trailhead, UT-128, Moab, UT',
         copyAddress: 'UT-128 Scenic Byway, Moab, UT 84532',
         brief: [
-          ['上午 UT-279（只看前段精华）', '09:45 出发，岩画看 10-15m、6 英里处 Poison Spider 恐龙脚印约 20m（路滑可跳过）；有兴致可开到 13.5 mi 看路边 Jug Handle Arch 后折返，不必硬开到尽头。'],
-          ['下午 UT-128 与 Fisher Towers', '下午回暖后往东北开过 Castle Valley；干天拐 2 mi 碎石支路进停车区，湿滑则在 UT-128 25 英里标远拍，15:45 前回镇补给加油早休。'],
+          ['上午 UT-279（只看前段精华）', '10:00 出发，岩画看 10-15m、6 英里处 Poison Spider 恐龙脚印约 20m（路滑可跳过）；有兴致可开到 13.5 mi 看路边 Jug Handle Arch 后折返，不必硬开到尽头。'],
+          ['下午 UT-128 与 Fisher Towers', '下午回暖后往东北开过 Castle Valley；干天拐 2 mi 碎石支路进停车区，湿滑则在 UT-128 25 英里标远拍，16:00 前回镇补给加油早休。'],
           ['可选升级', '精力充沛且愿意轮流看狗时，上午可用 Canyonlands（Island in the Sky 柏油观景台，🚫 步道禁狗）替换 UT-279；但不必强求，保留恢复日为明天长途蓄力。']
         ],
         footLeft: 'Day 3 · 恢复日 · Moab',
@@ -350,41 +350,41 @@ window.TRIP_DATA = {
       },
       {
         name: '哥布林谷 · Goblin Valley (转移日主推)',
-        kicker: '12.28 · 10:00-11:15 (约 75m)',
+        kicker: '12.28 · 11:45-12:45 (严控 60m)',
         region: 'transit',
         guideId: 'goblin-valley',
-        desc: 'Moab 去 Kanab 392 英里长途日唯一核心停靠：走下谷底在蘑菇石柱间近距离探索 75 分钟，11:15 前上路保 17:21 日落前到 Kanab。',
+        desc: '10:00 准时出发时的唯一停靠：正午下谷在蘑菇石柱间近距离穿行 60 分钟（车上吃午饭），12:45 准时上路，约 17:45-18:00 到 Kanab。',
         rating: '★★★★★',
-        duration: '10:00-11:15 (约 75m)',
-        weather: '上午干冷 -6°C 至 0°C',
+        duration: '11:45-12:45 (严控 60m)',
+        weather: '正午干冷约 0°C',
         photo: 'assets/goblin-valley.jpg',
         caption: '哥布林谷州立公园 · 蘑菇形红砂岩柱',
         mapQuery: 'Goblin Valley State Park, Green River, UT',
         copyAddress: 'Goblin Valley Rd, Green River, UT 84525',
         brief: [
-          ['哥布林谷 🐾', '门票 $20/车（2 天有效），户外与谷底可带狗；走约 50 级台阶下到 Valley 1-2 石柱群里逛 75 分钟（别只在观景台俯瞰），留意石缝结冰水洼，园内无餐饮。'],
-          ['为什么优先选哥布林谷', '互动感强、全谷可带狗、且随后走 I-70/Salina/US-89 主干道（实测全程约 392 mi / 6.5h）；若改去穹顶礁则须跳过哥布林谷（约 330 mi / 5.5h）。'],
-          ['雪天止损线', '若当天 I-70 已有明显积雪或出发晚了 1 小时，直接取消哥布林谷直达 Kanab（319 mi / 5h），绝不走 9,600 ft 的 Boulder Mountain（UT-12）。']
+          ['哥布林谷 🐾', '门票 $20/车（2 天有效），户外与谷底可带狗；走约 50 级台阶下到 Valley 1 石柱群里逛 60 分钟（12:45 必走，午饭车上吃），留意石缝结冰水洼，园内无餐饮。'],
+          ['10:00 出发里程账', '经哥布林谷回 I-70/Salina/US-89 实测约 392 mi / 6.5h，10:00 出发约 17:45-18:00 到 Kanab（日落 17:21，末段刚天黑留意鹿群）；选穹顶礁约 330 mi / 5.5h（须跳过哥布林谷）。'],
+          ['10:30 / 雪天止损线', '若退房拖到 10:30 后才出门，或 I-70 有明显积雪，果断取消哥布林谷直达 Kanab（319 mi / 5h，约 15:45-16:15 天亮到达），绝不走 Boulder Mountain（UT-12）。']
         ],
         footLeft: 'Day 4 · 转移日主推',
         footRight: '🐾 户外与谷底可带狗'
       },
       {
         name: '布莱斯峡谷与红峡谷 · Bryce & Red Canyon',
-        kicker: '12.29 · 09:00-15:30 (山上 3h)',
+        kicker: '12.29 · 10:00-15:45 (山上 2.5-3h)',
         region: 'kanab',
         guideId: 'bryce-canyon',
-        desc: '红峡谷仅短停 15-25 分钟看红岩隧道，主力留给中午升温后的布莱斯峡谷：抓 Sunset ↔ Sunrise 柏油边道与 Bryce Point 两个不同视角。',
+        desc: '10:00 出发避开早间严寒：红峡谷短停 15 分钟看红岩隧道，正午最暖时段玩布莱斯峡谷（抓 Sunset ↔ Sunrise 柏油边道 + Bryce Point 两视角）。',
         rating: '★★★★★',
-        duration: '11:00-14:15 (布莱斯 3h)',
+        duration: '11:45-14:45 (布莱斯 3h)',
         weather: '高海拔严寒 -10°C 到 6°C · 常有雪',
         photo: 'assets/bryce-snow-hoodoos.jpg',
         caption: '布莱斯峡谷国家公园 · 冬季雪中石林',
         mapQuery: 'Sunset Point, Bryce Canyon National Park, UT',
         copyAddress: 'Bryce Canyon National Park, UT 84764',
         brief: [
-          ['🐾 两大主力视角', '近看走 Sunset ↔ Sunrise 柏油 Rim Trail（40-60m，🐾 可带狗），全景开车停 Bryce Point（25-35m）；Inspiration Point（15-25m，背阴易冰）视状态选停，不往南绕 Natural Bridge。'],
-          ['冰爪、热食与精简', '下谷 Navajo Loop 禁狗且极滑不走；园内 Lodge 冬季关闭，门外 Ruby\'s Inn 有热饭也可租冰爪；15:30 前下山，Belly of the Dragon 默认跳过。'],
+          ['🐾 两大主力视角', '近看走 Sunset ↔ Sunrise 柏油 Rim Trail（45-60m，🐾 可带狗），全景开车停 Bryce Point（25-35m）；Inspiration Point（15-20m，背阴易冰）视状态选停，不往南绕 Natural Bridge。'],
+          ['冰爪、热食与精简', '下谷 Navajo Loop 禁狗且极滑不走；园内 Lodge 冬季关闭，门外 Ruby\'s Inn 有热饭也可租冰爪；最晚 15:45 下山避暗冰，Belly of the Dragon 默认跳过。'],
           ['天气对调规则', '若 12/29 布莱斯大雾或降雪看不清石林，直接与 12/30 粉红沙丘日整天对调。']
         ],
         footLeft: 'Day 5 · 核心主力 · Kanab 北线',
@@ -392,12 +392,12 @@ window.TRIP_DATA = {
       },
       {
         name: '珊瑚粉红沙丘 · Coral Pink Sand Dunes',
-        kicker: '12.30 · 09:30-11:00 (50-70m)',
+        kicker: '12.30 · 10:00-11:30 (55-65m)',
         region: 'kanab',
         guideId: 'coral-pink-dunes',
-        desc: '全程视觉反差最独特的粉红色沙漠，有效打破连看红岩的审美疲劳；户外与沙丘可带狗，不滑沙玩 50-70 分钟最舒服。',
+        desc: '全程视觉反差最独特的粉红色沙漠，有效打破连看红岩的审美疲劳；10:00 出发，户外与沙丘可带狗，不滑沙玩 1 小时左右最舒服。',
         rating: '★★★★☆',
-        duration: '现场 50-70m',
+        duration: '现场 55-65m',
         weather: '海拔 1,800m · 晴冷 2-8°C',
         photo: 'assets/coral-pink-dunes.jpg',
         caption: '珊瑚粉红沙丘州立公园',
@@ -405,7 +405,7 @@ window.TRIP_DATA = {
         copyAddress: '12500 Sand Dune Rd, Kanab, UT 84741',
         brief: [
           ['🐾 户外与沙丘可带狗', '允许 6 英尺牵绳宠物（建筑内除外），门票 $15/车（不通用国家公园年卡）；早晨沙面可能冻硬结壳，留意保护狗爪。'],
-          ['节奏刚好', '木栈道观景（5-10m）+ 走进沙丘拍照玩沙（35-50m）+ 清鞋（10m），总共 50-70 分钟足够尽兴，沙地走路较费腿不必硬待两小时。'],
+          ['节奏刚好', '木栈道观景（5-10m）+ 走进沙丘拍照玩沙（35-45m）+ 清鞋（10m），总共 55-65 分钟足够尽兴，沙地走路较费腿不必硬待两小时。'],
           ['大风调整', '遇大风天缩短停留、避免深入沙丘腹地；结束后回 Kanab 吃午饭。']
         ],
         footLeft: 'Day 6 · 上午 · Kanab',
@@ -413,19 +413,19 @@ window.TRIP_DATA = {
       },
       {
         name: '蘑菇石林 · Toadstool Hoodoos（马蹄湾默认跳过）',
-        kicker: '12.30 · 13:15-16:00 (跳过马蹄湾)',
+        kicker: '12.30 · 13:30-16:15 (跳过马蹄湾)',
         region: 'kanab',
         guideId: 'toadstool-hoodoos',
-        desc: '下午轻松走往返 1.5 英里的蘑菇石林（75-90m），16:00 前回 Kanab 休息。马蹄湾因与死马点景观重复且增加夜路与疲劳，默认跳过（仅留作可选备选）。',
+        desc: '下午轻松走往返 1.5 英里的蘑菇石林（75-90m），16:15 前回 Kanab 休息。马蹄湾因与死马点景观重复且增加夜路与疲劳，默认跳过（仅留作可选备选）。',
         rating: '★★★★☆',
-        duration: '现场 75-90m · 16:00 回镇',
+        duration: '现场 75-90m · 16:15 回镇',
         weather: '低海拔 0-10°C',
         photo: 'assets/horseshoe-bend.jpg',
         caption: 'US-89 东线（默认仅走蘑菇石林，马蹄湾留作备选）',
         mapQuery: 'Toadstool Hoodoos Trailhead, US-89, Kanab, UT',
         copyAddress: 'Toadstool Hoodoos Trailhead, US-89, Kanab, UT 84741',
         brief: [
-          ['🐾 蘑菇石林（默认）', '距 Kanab 45 分钟，免费停车，往返约 1.5-1.6 mi 干河床缓坡，现场 75-90 分钟，16:00 前回 Kanab 无夜间驾驶。'],
+          ['🐾 蘑菇石林（默认）', '距 Kanab 45 分钟，免费停车，往返约 1.5-1.6 mi 干河床缓坡，现场 75-90 分钟，16:15 前回 Kanab 无夜间驾驶。'],
           ['为何默认跳过马蹄湾', '死马点已看过科罗拉多河大回弯；专门去马蹄湾会多开约 63 mi + 步行 2.4 km + 拖到 19:00 天黑返程，省下来给跨年前一晚充分休整更划算。'],
           ['灵活替代', '若连看石柱有点审美疲劳或蘑菇石林泥泞，可直接回 Kanab 休整；或改在中午顺路去 Page 看格伦峡谷大坝 / 白天马蹄湾（不等日落，停车 $10 须实体卡/现金）。']
         ],
@@ -434,29 +434,29 @@ window.TRIP_DATA = {
       },
       {
         name: '锡安东线隧道与 Pa\'rus 步道 · Zion NP',
-        kicker: '12.31 · 08:00 出发 · 09:00-11:15',
+        kicker: '12.31 · 10:00 出发 · 东线为主 + 碰车位运气',
         region: 'kanab',
         guideId: 'zion-np',
-        desc: '圣诞元旦周游客中心车位 09:00 前后易满，08:00-08:15 从 Kanab 出发把 UT-9 东线与穿山隧道当主力，Pa\'rus 沿河走 40-60 分钟，11:30 前撤离保下午 Vegas 午休。',
+        desc: '10:00 从 Kanab 出发把 UT-9 东线与 1.1 英里穿山隧道当保底主力，11:20 到游客中心绕一圈碰碰离场空位运气走 Pa\'rus（满位直接走），借 -1h 时差依然 14:00 前到 Vegas 午休。',
         rating: '★★★★★',
-        duration: '东线 + Pa\'rus 40-60m',
+        duration: '东线穿行 + 可选 Pa\'rus 35-45m',
         weather: '谷底相对温和 6-12°C',
         photo: 'assets/zion-winter-canyon.jpg',
         caption: '锡安国家公园 · 维京河与冬季峡谷',
         mapQuery: 'Zion Canyon Visitor Center, Springdale, UT',
         copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
         brief: [
-          ['早出发抢车位不硬等', '12/26-1/2 为假日接驳车期（禁宠）且游客中心车位 09:00 左右易满；08:00-08:15 从 Kanab 出发，若满位不反复绕圈排队，直接继续返程。'],
-          ['🐾 东线 + Pa\'rus 精华', '棋盘山有空位停 10-15m，UT-9 东线与 1.1 英里穿山隧道本身就是核心风景；游客中心旁 Pa\'rus Trail 柏油平路牵绳（≤ 6 ft）走 40-60 分钟即可。'],
-          ['守住 11:30 撤离线', '最迟 11:30 离开 Springdale，13:30-14:30 到 Vegas 留足 2 小时午睡休整迎接跨年夜；Angels Landing、Scout Lookout、Narrows 均不走。']
+          ['11:20 抵达看车位运气', '12/26-1/2 为假日接驳车期（禁宠）且游客中心车位常在 09:00 左右满位；10:00 出发约 11:20 到游客中心，绕一圈看有无早起游客离场空位，满了不排队直接出园。'],
+          ['🐾 东线隧道是 100% 保底风景', '棋盘山有空位停 10m，UT-9 东线与 1.1 英里穿山隧道不下车就很震撼；如停到车位再牵狗（≤ 6 ft）沿 Pa\'rus Trail 走 35-45 分钟。'],
+          ['靠 -1h 时差保住跨年午休', '最迟 12:15-12:30 (MST) 离开 Springdale，开 2.5h 过州界时钟慢回 1 小时，约 13:30-14:00 (PST) 到 Vegas 仍能午睡 2 小时；Angels Landing / Scout Lookout / Narrows 均不走。']
         ],
         footLeft: 'Day 7 · 回 Vegas 顺路',
         footRight: '🐾 Pa\'rus 柏油步道可带狗'
       }
     ],
     transitNote: {
-      label: '车辆、时区与节奏原则',
-      html: '建议选<b>四驱全尺寸 SUV</b>。进犹他后<b>比 Vegas 快 1 小时（MST）</b>，返回内华达<b>慢回 1 小时（PST）</b>。住宿以 <b>Moab（3 晚）→ Kanab（3 晚）→ Las Vegas（首尾）</b>为基地；把 S 级核心时间给<b>拱门 + 布莱斯</b>，穿插 12/27 与 12/30 两个轻松下午恢复体力。'
+      label: '车辆、时区与 10:00 出发节奏',
+      html: '建议选<b>四驱全尺寸 SUV</b>，全程按每天 <b>10:00 出发</b>的真实作息排程。进犹他后<b>比 Vegas 快 1 小时（MST）</b>，返回内华达<b>慢回 1 小时（PST）</b>。住宿以 <b>Moab（3 晚）→ Kanab（3 晚）→ Las Vegas（首尾）</b>为基地；把主力给<b>拱门 + 布莱斯</b>，穿插 12/27 与 12/30 两个轻松下午。'
     },
     highlightCard: {
       photo: 'assets/bryce-snow-hoodoos.jpg',
@@ -474,10 +474,10 @@ window.TRIP_DATA = {
     titleHtml: '切换查看视角',
     intro: '默认显示“犹他公路 7 天”，也可切到“完整 10 天（含 Vegas 首尾）”或“下雪/天气对调备选”。',
     defaultPlan: 'v1',
-    summaryNote: '7 天纯驾驶约 24-25h，含园内停车转场与补给实际在路约 30-31h',
+    summaryNote: '每天按 10:00 出发排程 · 7 天纯驾驶约 24-25h，含园内转场补给约 30-31h',
     warningLabel: '主要注意点',
     considerationsEyebrow: '实用提醒与天气对调',
-    considerationsTitle: '节奏取舍与天气互换规则',
+    considerationsTitle: '10:00 出发取舍与天气互换规则',
     droppedEyebrow: '本次不去的景点',
     droppedTitle: '高危、结冰、重复或低性价比项目直接跳过',
     plans: [
@@ -485,11 +485,11 @@ window.TRIP_DATA = {
         id: 'v1',
         shortLabel: '犹他公路 7 天',
         name: '犹他公路段（7 天环线）',
-        cardKicker: '默认视图 / 7 天环线',
+        cardKicker: '默认视图 / 10:00 出发环线',
         cardTitle: '犹他公路 7 天',
         cardLines: [
-          'Las Vegas 出发 → 7 天环线返回 Las Vegas（默认跳过马蹄湾）',
-          '<b>重点倾斜</b> S 级主力给拱门（4h）和布莱斯（3h），12/27 与 12/30 留恢复余量',
+          '全线按每天 <b>10:00 出发</b>排程（默认跳过马蹄湾）',
+          '<b>重点倾斜</b> S 级主力给拱门（3.5h）和布莱斯（3h），12/27 与 12/30 留恢复余量',
           '<b>带狗标注</b> 全线标明 🐾 可带狗 / 🚫 不可带狗'
         ],
         cardAction: '当前选中 ↗',
@@ -497,7 +497,7 @@ window.TRIP_DATA = {
         titleHtml: '犹他公路 7 天环线',
         miles: '犹他环线约 1,480 英里',
         hours: '纯开车约 24-25h（含转场补给约 30-31h）',
-        warning: '12/25（472 mi）与 12/28（392 mi）是两条高强度长途日，Salina 务必加满油、每 1.5-2h 停车活动；12/31 锡安 09:00 易满车位，08:00 出发没位不硬等',
+        warning: '按 10:00 出发有两个硬锚点：12/28 走哥布林谷必须 10:00 准时走且严控 60 分钟（拖到 10:30 后或遇雪直接跳过）；12/31 到锡安游客中心约 11:20 大概率满位，以东线穿山隧道为主、满位不硬等',
         days: UTAH_CORE_DAYS,
         dropped: [
           '马蹄湾 Horseshoe Bend（默认跳过：与死马点河弯重复，省 63 mi + 2.4 km 步行与天黑夜路，仅留作备选）',
@@ -509,9 +509,9 @@ window.TRIP_DATA = {
           'Page 羚羊谷（纳瓦霍保留地 🚫 严禁带狗）',
           '下雪时的 Scenic Byway 12（Boulder Mountain 海拔 9,600 ft 易积雪封路）'
         ],
-        droppedNote: '避开连续 7 天同质化红岩疲劳与高危结冰路段，把体力集中留给拱门、布莱斯、死马点、粉红沙丘和锡安东线。',
+        droppedNote: '按 10:00 起步的真实作息做减法，避开连续红岩疲劳与高危结冰路段，把主力留给拱门、布莱斯、死马点、粉红沙丘和锡安东线。',
         considerations: [
-          ['天气变化怎么对调', '12/26 拱门遇雪或死马点阴天 ↔ 与 12/27 河谷公路对调；12/28 高速积雪/延误 → 直接取消哥布林谷直奔 Kanab；12/29 布莱斯大雾/下雪 ↔ 与 12/30 整天对调；12/30 蘑菇石林泥泞 → 直接回镇休整或改白天 Page；12/31 锡安东线封路 → 走 AZ-389 南绕回 Vegas。'],
+          ['天气变化怎么对调', '12/26 拱门遇雪或死马点阴天 ↔ 与 12/27 河谷公路对调；12/28 高速积雪或 10:30 后才出发 → 直接取消哥布林谷直奔 Kanab；12/29 布莱斯大雾/下雪 ↔ 与 12/30 整天对调；12/30 蘑菇石林泥泞 → 直接回镇休整或改白天 Page；12/31 锡安东线封路 → 走 AZ-389 南绕回 Vegas。'],
           ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-279/UT-128、哥布林谷（户外/谷底）、穹顶礁无围栏果园/车场/柏油道、红峡谷、布莱斯 Rim 柏油道、珊瑚粉红沙丘（户外/沙丘）、蘑菇石林、锡安 Pa\'rus Trail（及备选马蹄湾）；🚫 不可带狗：拱门步道、峡谷地步道、穹顶礁深山步道、布莱斯下谷、锡安接驳车、羚羊谷。'],
           ['驾驶精力与补给', '7 天含转场停靠实际在路约 30-31 小时，长途日每开 1.5-2 小时下车活动；12/25 进 I-70 无人区前在 Salina 必加满油（104 mi 无沿线补给）；Moab 17:02 / Kanab 17:21 日落。'],
           ['2026 NPS 门票新规', '年卡分美国居民 $80（凭美国驾照/州ID/绿卡/美国护照）和非居民 $250；Bryce 与 Zion 对 16+ 非居民另收 $100/人（Arches 不收）。车上有 1 位美国居民买 $80 年卡即可免整车人门票及附加费；全车非居民买 $250 年卡包整车也最划算。']
@@ -624,42 +624,42 @@ window.TRIP_DATA = {
       'Las Vegas (LAS)': '起终点 · 机场租车中心取还车',
       'St. George': '去程快速加油休整（过州界时钟快 1 小时，Salina 务必加满油）',
       'Moab': '连住 3 晚基地 · 游玩拱门、死马点与两条河谷公路',
-      'Arches NP': '🚫 步道与观景台禁带狗 · 上午主力 4h，重点 The Windows 与 Double Arch',
-      'Dead Horse Point': '🐾 户外与步道可带狗 · 下午 75-90m 看科罗拉多河回弯与 17:03 日落',
-      'UT-128 Fisher Towers': '🐾 全线可带狗 · 轻度恢复日：上午 UT-279 前 6 mi + 下午 UT-128 河谷',
-      'Goblin Valley SP': '🐾 户外与谷底可带狗 · 12/28 停 60-75m，11:15 前撤离',
+      'Arches NP': '🚫 步道与观景台禁带狗 · 10:00 出发主力 3.5h，重点 The Windows 与 Double Arch',
+      'Dead Horse Point': '🐾 户外与步道可带狗 · 下午 75-85m 看科罗拉多河回弯与 17:03 日落',
+      'UT-128 Fisher Towers': '🐾 全线可带狗 · 轻度恢复日：10:00 出发 UT-279 前 6 mi + 下午 UT-128 河谷',
+      'Goblin Valley SP': '🐾 户外与谷底可带狗 · 10:00 准时出发停 60m（12:45 必走；晚于 10:30 跳过）',
       'Capitol Reef NP': '12/28 晴天二选一 · 🐾 无围栏果园/车场/柏油道可带狗（🚫 深山步道禁带狗）',
       'Bryce Canyon NP': '🐾 Sunset↔Sunrise 柏油 Rim 与 Bryce Point 两大视角（🚫 下谷步道禁带狗）',
       'Kanab': '连住 3 晚基地 · 游玩布莱斯、粉红沙丘与蘑菇石林',
-      'Coral Pink Dunes': '🐾 户外与沙丘可带狗 · 现场玩 50-70 分钟',
-      'Toadstool Hoodoos': '🐾 全程可带狗 · 免费 1.6 英里干河床缓坡，16:00 前回 Kanab',
+      'Coral Pink Dunes': '🐾 户外与沙丘可带狗 · 10:00 出发现场玩 55-65 分钟',
+      'Toadstool Hoodoos': '🐾 全程可带狗 · 免费 1.6 英里干河床缓坡，16:15 前回 Kanab',
       'Horseshoe Bend': '可选备选（默认跳过）· 🐾 全程可带狗 · 停车 $10 须实体卡/现金',
-      'Zion NP (Pa\'rus)': '🐾 Pa\'rus 柏油步道走 40-60m（🚫 假日接驳车与主峡谷其余步道禁带狗）'
+      'Zion NP (Pa\'rus)': '🐾 UT-9 东线隧道保底 + 11:20 碰车位运气走 Pa\'rus 35-45m（满位不硬等）'
     },
     routeLegs: {
       v1: [
         ['Las Vegas (LAS)', 'Moab', '约 6.5-7h · 472 mi', '取车开去 Moab（时区 +1h · Salina 必加满油）', 'Harry+Reid+International+Airport,+Las+Vegas,+NV/St.+George,+UT/Salina,+UT/Moab,+UT'],
-        ['Moab', 'Arches NP', '约 10m · 5 mi', '上午 09:00-13:00 🚫 拱门主力 4h', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/Balanced+Rock,+Arches+National+Park,+UT'],
-        ['Moab', 'Dead Horse Point', '约 40m · 32 mi', '下午 14:45-17:00 🐾 死马点 75-90m 看日落', 'Moab,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
-        ['Moab', 'UT-128 Fisher Towers', '约 35m · 21 mi', '🐾 恢复日：UT-279 前段 + UT-128 河谷公路', 'Moab,+UT/Fisher+Towers+Trailhead,+UT'],
-        ['Moab', 'Goblin Valley SP', '约 1.7h · 101 mi', '08:15-08:30 出发去 🐾 哥布林谷（玩 75m）', 'Moab,+UT/Goblin+Valley+State+Park,+UT'],
-        ['Goblin Valley SP', 'Kanab', '约 4.7h · 291 mi', '经 I-70/Salina/US-89 到 Kanab（全天约 392 mi）', 'Goblin+Valley+State+Park,+UT/Salina,+UT/Kanab,+UT'],
-        ['Kanab', 'Bryce Canyon NP', '约 1.5h · 78 mi', '红峡谷短停 20m → 🐾 布莱斯 Rim 3h', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
-        ['Kanab', 'Coral Pink Dunes', '约 25m · 20 mi', '上午 🐾 珊瑚粉红沙丘（50-70m）', 'Kanab,+UT/Coral+Pink+Sand+Dunes+State+Park,+UT'],
-        ['Kanab', 'Toadstool Hoodoos', '约 45m · 45 mi', '下午 🐾 蘑菇石林（默认跳过马蹄湾 · 16:00 前回镇）', 'Kanab,+UT/Toadstool+Hoodoos+Trailhead,+UT'],
-        ['Kanab', 'Las Vegas (LAS)', '约 3.8h · 205 mi', '08:00 出发穿 🐾 锡安东线与 Pa\'rus 11:30 返 Vegas', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT/Las+Vegas,+NV']
+        ['Moab', 'Arches NP', '约 10m · 5 mi', '10:00-13:45 🚫 拱门主力 3.5h', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/Balanced+Rock,+Arches+National+Park,+UT'],
+        ['Moab', 'Dead Horse Point', '约 40m · 32 mi', '14:50-17:00 🐾 死马点 75-85m 看日落', 'Moab,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
+        ['Moab', 'UT-128 Fisher Towers', '约 35m · 21 mi', '10:00 出发恢复日：UT-279 前段 + UT-128 河谷', 'Moab,+UT/Fisher+Towers+Trailhead,+UT'],
+        ['Moab', 'Goblin Valley SP', '约 1.7h · 101 mi', '10:00 准时出发去 🐾 哥布林谷（严控 60m）', 'Moab,+UT/Goblin+Valley+State+Park,+UT'],
+        ['Goblin Valley SP', 'Kanab', '约 4.7h · 291 mi', '12:45 离开经 I-70/Salina/US-89 到 Kanab（全天 392 mi）', 'Goblin+Valley+State+Park,+UT/Salina,+UT/Kanab,+UT'],
+        ['Kanab', 'Bryce Canyon NP', '约 1.5h · 78 mi', '10:00 出发红峡谷短停 15m → 🐾 布莱斯 Rim 3h', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
+        ['Kanab', 'Coral Pink Dunes', '约 25m · 20 mi', '10:00 出发 🐾 珊瑚粉红沙丘（55-65m）', 'Kanab,+UT/Coral+Pink+Sand+Dunes+State+Park,+UT'],
+        ['Kanab', 'Toadstool Hoodoos', '约 45m · 45 mi', '下午 🐾 蘑菇石林（默认跳过马蹄湾 · 16:15 前回镇）', 'Kanab,+UT/Toadstool+Hoodoos+Trailhead,+UT'],
+        ['Kanab', 'Las Vegas (LAS)', '约 3.8h · 205 mi', '10:00 出发穿 🐾 锡安东线隧道（Pa\'rus 碰车位运气）回 Vegas', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT/Las+Vegas,+NV']
       ],
       v2: [
         ['Las Vegas (LAS)', 'Moab', '约 6.5-7h · 472 mi', '取车开去 Moab（Salina 必加满油）', 'Harry+Reid+International+Airport,+Las+Vegas,+NV/Salina,+UT/Moab,+UT'],
-        ['Moab', 'Goblin Valley SP', '约 1.7h · 101 mi', '08:15-08:30 出发经哥布林谷转场', 'Moab,+UT/Goblin+Valley+State+Park,+UT'],
+        ['Moab', 'Goblin Valley SP', '约 1.7h · 101 mi', '10:00 准时出发经哥布林谷转场（拖到 10:30 跳过）', 'Moab,+UT/Goblin+Valley+State+Park,+UT'],
         ['Goblin Valley SP', 'Kanab', '约 4.7h · 291 mi', '傍晚到 Kanab 住 3 晚（全天约 392 mi）', 'Goblin+Valley+State+Park,+UT/Salina,+UT/Kanab,+UT'],
-        ['Kanab', 'Bryce Canyon NP', '约 1.5h · 78 mi', '红峡谷短停 + 布莱斯往返', 'Kanab,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
+        ['Kanab', 'Bryce Canyon NP', '约 1.5h · 78 mi', '10:00 出发红峡谷短停 + 布莱斯往返', 'Kanab,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
         ['Kanab', 'Toadstool Hoodoos', '约 45m · 45 mi', '粉红沙丘 + 蘑菇石林（默认跳过马蹄湾）', 'Kanab,+UT/Toadstool+Hoodoos+Trailhead,+UT'],
-        ['Kanab', 'Las Vegas (LAS)', '约 3.8h · 205 mi', '经锡安回 Vegas 下午休整', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT/Las+Vegas,+NV']
+        ['Kanab', 'Las Vegas (LAS)', '约 3.8h · 205 mi', '10:00 出发经锡安东线回 Vegas 午休', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT/Las+Vegas,+NV']
       ],
       v3: [
         ['Las Vegas (LAS)', 'Moab', '约 6.5-7h · 472 mi', 'I-15 → I-70 全程州际高速', 'Harry+Reid+International+Airport,+Las+Vegas,+NV/Salina,+UT/Moab,+UT'],
-        ['Moab', 'Kanab', '约 5h · 319 mi', '遇雪直走 I-70 W → Salina → US-89 S 清雪主干道', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
+        ['Moab', 'Kanab', '约 5h · 319 mi', '遇雪或 10:30 后出发直走 I-70 W → Salina → US-89 S', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
         ['Kanab', 'Horseshoe Bend', '约 1.25h · 76 mi', '布莱斯封路可先与 12/30 对调或改低海拔 Page 线', 'Kanab,+UT/Horseshoe+Bend,+Page,+AZ'],
         ['Kanab', 'Las Vegas (LAS)', '约 3.5h · 200 mi', '锡安东线结冰改走 AZ-389 回 Vegas', 'Kanab,+UT/Colorado+City,+AZ/Las+Vegas,+NV']
       ]
@@ -688,7 +688,7 @@ window.TRIP_DATA = {
       { id: 'shoes-spikes', title: '准备防水防滑徒步鞋 + 简易冰爪鞋套', desc: '不用重装登山靴，防水鞋 + $20 橡胶冰爪应付布莱斯薄冰（忘带可在门外 Ruby\'s Inn 租）。', html: '准备<b>防水防滑徒步鞋</b>（耐脏）+ <b>简易冰爪鞋套（Yaktrax/Microspikes）</b>应付布莱斯观景台薄冰；忘带的话，布莱斯门外 <b>Ruby\'s Inn</b> 可租冰爪、游客中心也有卖。' },
       { id: 'np-pass', title: '核对 2026 NPS 居民/非居民年卡并带实体卡现金', desc: '美国居民买 $80 年卡可免整车人在 Bryce/Zion 的 $100/人非居民附加费；州立公园与备选马蹄湾备好实体卡。', html: '2026 年起 NPS 年卡分美国居民 <b>$80</b>（凭美国驾照/州ID/绿卡/美国护照）和非居民 <b>$250</b>；车上有 1 位美国居民买 $80 年卡即可免整车门票及 Bryce/Zion 非居民 $100/人附加费。另带<b>实体信用卡和少量现金</b>（如临时去马蹄湾，停车 $10 不支持手机感应支付）。' },
       { id: 'offline-apps', title: '下载离线地图 + UDOT Traffic + NPS App', desc: '哥布林谷、红峡谷和公园里很多地方没信号，每天出发前查 UDOT 与 NPS 实时路况。', html: 'Google Maps 提前下好 <b>Southern Utah + Moab + Page</b> 离线地图，装好 <b>UDOT Traffic</b>（查雪况与摄像头）和 <b>NPS App</b>（查拱门/布莱斯/锡安实时通告）。' },
-      { id: 'xmas-food', title: '备好随车干粮、充足饮用水与加油节点', desc: 'Salina 往东 104 英里无加油站；哥布林谷无餐饮、拱门步道口无饮水，车上常备最省心。', html: '出发前买好路上干粮和饮用水（每人至少 2 升/天）：I-70 <b>Salina 到 Green River 有 104 英里无沿线补给</b>，哥布林谷无餐饮、冬季 Torrey 餐馆极少、拱门步道口无饮水，提前备齐最省心。' }
+      { id: 'xmas-food', title: '备好随车干粮、充足饮用水与加油节点', desc: 'Salina 往东 104 英里无加油站；12/26 简餐与 12/28 车上午饭提前备齐最省时间。', html: '出发前买好路上干粮和饮用水（每人至少 2 升/天）：I-70 <b>Salina 到 Green River 有 104 英里无沿线补给</b>，12/28 走哥布林谷车上吃午饭、拱门步道口无饮水，提前备齐最省心。' }
     ],
     sourceBarLabel: '实时查路况与公园规则',
     sources: [
@@ -711,21 +711,21 @@ window.TRIP_DATA = {
     vaultItems: [
       { label: 'LAS 机场租车中心', value: 'Harry Reid Rent-A-Car Center, Las Vegas, NV', sub: '取/还车公共枢纽 · 乘免费接驳巴士往返航站楼', navQuery: 'Harry Reid Rent-A-Car Center, Las Vegas, NV' },
       { label: 'Moab 镇中心主街', value: 'Main St, Moab, UT 84532', sub: '距拱门南门 10 分钟 · 餐饮、超市与加油站集中区', navQuery: 'Downtown Moab, Main St, Moab, UT' },
-      { label: '拱门国家公园游客中心', value: 'Arches National Park Visitor Center, Moab, UT', sub: '🚫 步道与观景台禁带狗 · 上午主力 4h 先看步道雪况', navQuery: 'Arches National Park Visitor Center, Moab, UT' },
+      { label: '拱门国家公园游客中心', value: 'Arches National Park Visitor Center, Moab, UT', sub: '🚫 步道与观景台禁带狗 · 10:00 出发主力 3.5h', navQuery: 'Arches National Park Visitor Center, Moab, UT' },
       { label: 'Kanab 镇中心', value: 'Center St, Kanab, UT 84741', sub: '布莱斯 / 沙丘 / 蘑菇石林 / 锡安中转基地', navQuery: 'Downtown Kanab, Center St, Kanab, UT' },
       { label: '布莱斯 Sunset Point', value: 'Sunset Point, Bryce Canyon National Park, UT', sub: '🐾 柏油 Rim 边道可带狗 · 门外 Ruby\'s Inn 有热食与租冰爪', navQuery: 'Sunset Point, Bryce Canyon National Park, UT' },
-      { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '🐾 旁侧 Pa\'rus Trail 柏油步道可带狗 · 假日车位约 09:00 满', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' }
+      { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '🐾 旁侧 Pa\'rus 可带狗 · 11:20 抵达碰空位运气，满位直接走', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' }
     ],
     progressTitle: '行程进度',
     progressHint: '完成一项点一下打钩',
     progressSteps: [
       { id: 'u2', name: 'Las Vegas 取车 → Salina 加油 → Moab', target: 'Day 1 · 472 mi' },
-      { id: 'u3', name: '拱门主力 4h（🚫）+ 死马点日落 1.5h（🐾）', target: 'Day 2 · Moab' },
-      { id: 'u4', name: '恢复日：UT-279 前段 + UT-128（🐾）', target: 'Day 3 · Moab' },
-      { id: 'u5', name: '哥布林谷 75m（🐾）→ Kanab', target: 'Day 4 · 392 mi' },
-      { id: 'u6', name: '红峡谷短停 + 布莱斯 Rim 3h（🐾）', target: 'Day 5 · Kanab' },
-      { id: 'u7', name: '粉红沙丘 + 蘑菇石林（🐾 · 跳过马蹄湾）', target: 'Day 6 · 131 mi' },
-      { id: 'u8', name: '08:00 出发锡安东线与 Pa\'rus（🐾）回 Vegas', target: 'Day 7 · 返程' }
+      { id: 'u3', name: '10:00 出发拱门 3.5h（🚫）+ 死马点日落（🐾）', target: 'Day 2 · Moab' },
+      { id: 'u4', name: '10:00 恢复日：UT-279 前段 + UT-128（🐾）', target: 'Day 3 · Moab' },
+      { id: 'u5', name: '10:00 准时走哥布林谷 60m（🐾）→ Kanab', target: 'Day 4 · 392 mi' },
+      { id: 'u6', name: '10:00 红峡谷短停 + 布莱斯 Rim 3h（🐾）', target: 'Day 5 · Kanab' },
+      { id: 'u7', name: '10:00 粉红沙丘 + 蘑菇石林（🐾 · 跳过马蹄湾）', target: 'Day 6 · 131 mi' },
+      { id: 'u8', name: '10:00 锡安东线隧道（Pa\'rus 看车位）回 Vegas', target: 'Day 7 · 返程' }
     ],
     checklistTitle: '出发检查',
     checklistHint: '与桌面版同步',
@@ -769,7 +769,7 @@ window.TRIP_DATA = {
         match: '从 Moab 退房出发',
         nav: 'Goblin Valley State Park, UT',
         tips: [
-          ['08:15-08:30 出发', '今天走哥布林谷经 I-70/Salina/US-89 实测约 392 mi / 纯开车 6.5h，出发前备好午饭干粮和水并查 UDOT 实时雪况；若 I-70 积雪或出发晚 1 小时，直接取消哥布林谷直奔 Kanab。']
+          ['10:00 准时出发与 10:30 止损线', '走哥布林谷实测约 392 mi / 6.5h，10:00 准时出门且严控 60 分钟（车上吃午饭），约 17:45-18:00 到 Kanab；若拖到 10:30 后或 I-70 积雪，直接取消哥布林谷走主干道直达（约 15:45 天亮到）。']
         ]
       },
       {
@@ -788,7 +788,7 @@ window.TRIP_DATA = {
         match: '回 Moab 镇上吃热午饭',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
-          ['午间回血', 'Moab 主街离拱门南门 10 分钟车程，吃完热午饭休息到 14:45 再出发去死马点，约 15:35 到现场看 75-90 分钟正好接 17:03 日落。']
+          ['午间快吃不磨蹭', '10:00 出发时间紧凑，午饭控制在 50 分钟内（或直接车上吃三明治往 UT-313 开），14:50 出发死马点刚好 15:35 到现场看日落。']
         ]
       },
       {
@@ -805,7 +805,7 @@ window.TRIP_DATA = {
         match: '回 Moab 镇上吃午饭休整',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
-          ['轻度恢复日', '上午看完 UT-279 前 6 英里精华即可回镇吃午饭，等 13:30 下午回暖再去今天的重点 UT-128 河谷。']
+          ['轻度恢复日', '10:00 出发看完 UT-279 前 6 英里精华即可回镇吃午饭，等 13:30 下午回暖再去今天的重点 UT-128 河谷。']
         ]
       },
       {
@@ -814,10 +814,10 @@ window.TRIP_DATA = {
         guideId: 'moab-river-byways'
       },
       {
-        match: '15:45 · 补给早休',
+        match: '16:00 · 补给早休',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
-          ['加满油备干粮', '趁天亮回镇加满油、买齐明天路上的午饭干粮和水，早休息准备明天 08:15-08:30 长途出发。']
+          ['加满油备干粮', '趁天亮回镇加满油、买齐明天车上午饭干粮和水，保证明天 10:00 准时退房出发。']
         ]
       },
       {
@@ -841,7 +841,7 @@ window.TRIP_DATA = {
         match: 'Red Canyon',
         nav: 'Red Canyon Visitor Center, UT-12, Panguitch, UT',
         tips: [
-          ['🐾 免费 · 仅短停 15-25m', '在去布莱斯的 UT-12 公路上（海拔约 7,100 ft），穿红岩隧道并在路边拍几张照即可，不用走步道耗精力，把体力留给布莱斯。'],
+          ['🐾 免费 · 仅短停 15m', '在去布莱斯的 UT-12 公路上（海拔约 7,100 ft），穿红岩隧道并在路边拍几张照即可，不走步道耗精力，把体力留给布莱斯。'],
           ['冬季路况与洗手间', '红岩隧道内外温差大，背阴路面常有暗冰注意控速；游客中心和洗手间冬季关闭。']
         ]
       },
@@ -855,7 +855,7 @@ window.TRIP_DATA = {
         nav: "Best Western Plus Ruby's Inn, Bryce Canyon City, UT",
         tips: [
           ['热饭与租冰爪', '园内 Bryce Canyon Lodge 冬季关闭，公园门外 Ruby\'s Inn 有热饭，旁边的 Winter Adventure Center 也可租冰爪。'],
-          ['15:30 前下山', '高原日落后融雪易结暗冰，最晚 15:30 下山直接回 Kanab（Belly of the Dragon 与 Natural Bridge 性价比偏低，默认跳过）。']
+          ['15:45 前下山', '高原日落后融雪易结暗冰，最晚 15:45 下山直接回 Kanab（Belly of the Dragon 与 Natural Bridge 默认跳过）。']
         ]
       },
       {
@@ -867,7 +867,7 @@ window.TRIP_DATA = {
         match: '回 Kanab 镇上吃午饭',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
         tips: [
-          ['从容节奏', '今天默认跳过马蹄湾，午饭吃完 13:15 左右向东去蘑菇石林即可，16:00 前就能回 Kanab 休息。']
+          ['从容节奏', '今天默认跳过马蹄湾，午饭吃完 13:30 向东去蘑菇石林即可，16:15 前就能回 Kanab 休息。']
         ]
       },
       {
@@ -899,7 +899,7 @@ window.TRIP_DATA = {
         match: 'Las Vegas Strip 附近住宿',
         nav: 'Las Vegas Strip, Las Vegas, NV',
         tips: [
-          ['午休与跨年夜交通', '先强制午睡洗澡 2 小时回血再出门；跨年夜 Strip 下午起封路限行，晚间出行优先乘 Monorail（连续运营）并预留出站步行和安检时间。']
+          ['午休与跨年夜交通', '先留 2 小时午睡洗澡回血再出门；跨年夜 Strip 傍晚起封路限行，晚间出行优先乘 Monorail（连续运营）并预留出站步行和安检时间。']
         ]
       },
       {
@@ -941,7 +941,7 @@ window.TRIP_DATA = {
         match: 'Springdale',
         nav: 'Las Vegas, NV',
         tips: [
-          ['时区慢回 1 小时', '最迟 11:30 MST 从 Springdale 出园走 UT-9 → I-15 S 回 Vegas（纯开车约 2.5 小时，过州界时钟慢回 1 小时，约 13:00-13:30 PST 抵达）。']
+          ['时区慢回 1 小时', '最迟 12:15-12:30 MST 从 Springdale 出园走 UT-9 → I-15 S 回 Vegas（纯开车约 2.5 小时，过州界时钟慢回 1 小时，约 13:30-14:00 PST 抵达，仍够午休）。']
         ]
       }
     ],
@@ -970,12 +970,12 @@ window.TRIP_DATA = {
       factsStrip: [
         ['宠物权限', '🚫 不可带狗（仅公路/车场）'],
         ['游客中心', '12/25 闭馆 · 12/26 8:30-16:30'],
-        ['门票与时长', '$30或年卡 · 建议 4h (09:00-13:00)']
+        ['门票与时长', '$30或年卡 · 建议 3.5h (10:00-13:45)']
       ],
       quickTips: [
         ['🚫 宠物权限', '全园所有步道与观景台均禁止带狗（即使柏油短道也不允许，仅限柏油公路和停车场内）。'],
         ['入园先看雪况并备水', '游客中心 12/25 圣诞节闭馆、12/26 08:30-16:30 开放。先停游客中心看当天步道实拍雪况照片再决定走哪条，同时灌满水（园内步道口均无饮用水，每人至少带 2 升水）。'],
-        ['优先级与时长分配', '宁可舍弃最北端小点，也要把核心时间给到巨型拱门：主力看 The Windows（35-45m）+ Double Arch（30-40m，同停车区），沿路顺停 Park Avenue（15-20m）、Balanced Rock（15-25m）、Sand Dune Arch（25-35m）；La Sal 雪山（5-10m）、Delicate Arch Lower Viewpoint（10-15m）与 Skyline Arch（5-10m）按体力选停。'],
+        ['10:00 出发的优先级分配', '宁可舍弃最北端小点，也要把核心时间给到巨型拱门：主力看 The Windows（35-45m）+ Double Arch（30-40m，同停车区），沿路顺停 Park Avenue（15m）、Balanced Rock（15-20m）、Sand Dune Arch（25-30m）；13:45 出园后快吃简餐，14:50 出发死马点刚好赶日落。'],
         ['精致拱门避坑', 'Delicate Arch 步道（往返 3 mi/+538 ft）末段窄岩架冬季常结冰、雪后易盖住路标，本次不走；若 12/26 遇雪清路或天气不好，可直接与 12/27 河谷公路对调。']
       ],
       sections: [
@@ -1018,15 +1018,15 @@ window.TRIP_DATA = {
       caption: '死马点 · 2,000 英尺高台看科罗拉多河回弯',
       navQuery: 'Dead Horse Point State Park, Moab, UT',
       copyAddress: 'Dead Horse Point State Park, UT-313, Moab, UT 84532',
-      summary: '离拱门 40 分钟、就在峡谷地国家公园旁边的州立公园。视野不输大峡谷，所有步道和悬崖观景台都允许牵绳带狗（建筑内除外），很适合下午来看 75-90 分钟峡谷和 17:03 日落。',
-      teaser: '2,000 英尺河弯、75-90m 节奏与峡谷底蓝绿色盐池',
+      summary: '离拱门 40 分钟、就在峡谷地国家公园旁边的州立公园。视野不输大峡谷，所有步道和悬崖观景台都允许牵绳带狗（建筑内除外），很适合下午来看 75-85 分钟峡谷和 17:03 日落。',
+      teaser: '2,000 英尺河弯、75-85m 节奏与峡谷底蓝绿色盐池',
       factsStrip: [
         ['宠物权限', '🐾 户外与步道可带（6 ft 绳）'],
         ['门票费用', '$20/车（2 天有效 · 州立公园）'],
-        ['建议停留', '现场 75-90m · 17:03 日落']
+        ['建议停留', '现场 75-85m · 17:03 日落']
       ],
       quickTips: [
-        ['🐾 带狗走法与停留时长', '14:45 从 Moab 出发，约 15:35 抵达终点 Dead Horse Point Overlook 停车场：走约 200 英尺（60 米）柏油无障碍平路就是带护栏的主观景台，看河弯拍照 + 沿两侧崖顶短走 + 等日落光线，现场 75-90 分钟正好不枯坐（游客中心建筑内不可带宠入内）。'],
+        ['🐾 带狗走法与停留时长', '14:50 从 Moab 出发，约 15:35 抵达终点 Dead Horse Point Overlook 停车场：走约 200 英尺（60 米）柏油无障碍平路就是带护栏的主观景台，看河弯拍照 + 沿两侧崖顶短走 + 等日落光线，现场 75-85 分钟正好不枯坐（游客中心建筑内不可带宠入内）。'],
         ['防风保暖与阴天取舍', '台地海拔近 1,800 米且无遮挡，下午 3 点约 7°C、5 点降到 3°C，带齐帽子、防风羽绒服和手套；如果云层遮挡没有夕阳或风太冷，不必硬撑到 17:03（也可挪到晴朗的 12/27 下午补看）。'],
         ['无人机与避坑', '11-2 月园内允许飞无人机但需买 $10/天许可，且主观景台全年禁飞；从观景台往下能看到悬崖盘山土路 Shafer Trail（在隔壁峡谷地界内），冬季易结冰打滑，绝不开下去。']
       ],
@@ -1065,17 +1065,17 @@ window.TRIP_DATA = {
       caption: 'UT-128 科罗拉多河公路与 Fisher Towers',
       navQuery: 'Fisher Towers Trailhead, UT-128, Moab, UT',
       copyAddress: 'UT-128 Scenic Byway, Moab, UT 84532',
-      summary: '作为 Moab 轻度恢复日：晚点出门，上午精选 UT-279 前 6 英里看原住民岩画和恐龙脚印，下午把重点放在更开阔的 UT-128 和 Fisher Towers，免费、全线可带狗，15:45 前回镇补给休息。',
+      summary: '作为 Moab 轻度恢复日：10:00 从容出门，上午精选 UT-279 前 6 英里看原住民岩画和恐龙脚印，下午把重点放在更开阔的 UT-128 和 Fisher Towers，免费、全线可带狗，16:00 前回镇补给休息。',
       teaser: '前 6 mi 精华、Fisher Towers 路况与 Canyonlands 可选升级',
       factsStrip: [
         ['宠物权限', '🐾 全线河岸与停靠点可带狗'],
         ['门票费用', '免费（BLM 公共土地与公路）'],
-        ['节奏安排', '09:45 出门 · 15:45 前回镇休整']
+        ['节奏安排', '10:00 出门 · 16:00 前回镇休整']
       ],
       quickTips: [
-        ['上午 UT-279（精选前 6 英里，共 1.5-2h）', '09:45 出门即可，UT-279 精华集中在前 6 英里：先停路边看岩画（10-15m），再到 6 英里处 Poison Spider 停车场短走 0.2 mi 小土坡看恐龙脚印（约 20m，路滑可跳过）；有兴致再开到 13.5 英里看路边 Jug Handle Arch 即可掉头，不必硬开到 17 英里铺装尽头，绝不进后段 Shafer 越野土路。全线无信号无补给，带好水。'],
+        ['上午 UT-279（精选前 6 英里，共 1.5-1.75h）', '10:00 从容出门，UT-279 精华集中在前 6 英里：先停路边看岩画（10-15m），再到 6 英里处 Poison Spider 停车场短走 0.2 mi 小土坡看恐龙脚印（约 20m，路滑可跳过）；有兴致再开到 13.5 英里看路边 Jug Handle Arch 即可掉头，不必硬开到 17 英里铺装尽头，绝不进后段 Shafer 越野土路。全线无信号无补给，带好水。'],
         ['下午 UT-128 与 Fisher Towers（今日重点 2-2.5h）', '下午回暖后走 UT-128 往东北开（左侧河水、右侧红岩绝壁），路过 Castle Valley。21 英里处拐进 Fisher Towers 停车区有 2 英里搓板碎石路且带陡坡：干天可开进去在停车场平地拍（不走含铁梯且冬季易结冰的 4.4 mi 完整步道）；雨雪湿滑则留在 UT-128 柏油路上，到 25 英里标观景点远拍。'],
-        ['趁天亮返程与可选升级', 'UT-128 后半段无路灯，建议 15:45 前回 Moab 加满油、买齐明天路上的午饭干粮并早休；如果前两天精力特别充沛且愿意轮流看狗，上午也可用 Canyonlands Island in the Sky 柏油观景台替代 UT-279（但非必选，留出恢复日更利于后半程）。']
+        ['趁天亮返程与可选升级', 'UT-128 后半段无路灯，建议 16:00 前回 Moab 加满油、买齐明天车上的午饭干粮并早休；如果前两天精力特别充沛且愿意轮流看狗，上午也可用 Canyonlands Island in the Sky 柏油观景台替代 UT-279（但非必选，留出恢复日更利于后半程）。']
       ],
       sections: [
         {
@@ -1113,16 +1113,16 @@ window.TRIP_DATA = {
       navQuery: 'Goblin Valley State Park, UT',
       copyAddress: 'Goblin Valley Rd, Green River, UT 84525',
       summary: '在 I-70 南侧荒漠里的州立公园：冬天人极少，没有固定栏杆，从观景台走约 50 级台阶下到沙谷，就能牵狗在几千根蘑菇形红砂岩柱间近距离穿行拍照。',
-      teaser: '下谷 75m 玩法、392 mi 里程余量与低温防冰提醒',
+      teaser: '10:00 准时出发严控 60m、392 mi 里程余量与 10:30 止损线',
       factsStrip: [
         ['宠物权限', '🐾 户外与谷底可带狗（6 ft 绳）'],
         ['门票费用', '$20/车（2 天有效 · 州立公园）'],
-        ['建议停留', '60 - 75 分钟（11:15 前撤离）']
+        ['建议停留', '严控 60 分钟（12:45 必撤离）']
       ],
       quickTips: [
-        ['下谷台阶与 75 分钟玩法', '停主停车场 Observation Point 后一定要走约 50 级台阶下到 Valley 1 蘑菇石柱群间近距离穿行互动（只在上面俯瞰反而浪费了这个景点），留 60-75 分钟最合适；谷底沙石略有起伏，穿防滑鞋。'],
-        ['低温、狗爪与干粮', '12 月底上午 10-11 点约 -6°C 至 0°C，注意保暖；石头缝隙背阴处可能有结冰小水洼，小心薄冰渣划伤狗爪；园内无餐饮，出发前在 Moab 买好午饭干粮和水。深处的 Goblin\'s Lair 洞穴需要爬碎石坡，跳过即可。'],
-        ['12/28 实际里程与取舍', 'Moab 到哥布林谷约 101 mi / 1.7h，玩完回 I-70 → Salina → US-89 到 Kanab 约 291 mi / 4.7h，全天实测约 392 mi / 纯开车 6.5h。建议 08:15-08:30 从 Moab 出发，11:15 前准时离开赶在 17:21 日落前到 Kanab；若 I-70 有明显积雪或出发晚了 1 小时，直接跳过哥布林谷。']
+        ['下谷台阶与 60 分钟玩法', '停主停车场 Observation Point 后一定要走约 50 级台阶下到 Valley 1 蘑菇石柱群间近距离穿行互动（只在上面俯瞰反而浪费了这个景点），11:45-12:45 集中逛 60 分钟，12:45 准时上路；谷底沙石略有起伏，穿防滑鞋。'],
+        ['狗爪与车上午饭', '石头缝隙背阴处可能有结冰小水洼，小心薄冰渣划伤狗爪；园内无餐饮，出发前在 Moab 买好午饭干粮和水，直接在车上吃不浪费时间。深处的 Goblin\'s Lair 洞穴需要爬碎石坡，跳过即可。'],
+        ['12/28 实际里程与 10:30 止损线', 'Moab 到哥布林谷约 101 mi / 1.7h，玩完回 I-70 → Salina → US-89 到 Kanab 约 291 mi / 4.7h，全天实测约 392 mi / 纯开车 6.5h。10:00 准时出发约 17:45-18:00 到 Kanab（日落 17:21，最后 20-30 分钟天黑留意鹿群）；若拖到 10:30 后出门或 I-70 积雪，直接跳过哥布林谷走主干道直达（约 15:45 天亮到）。']
       ],
       sections: [
         {
@@ -1159,7 +1159,7 @@ window.TRIP_DATA = {
       caption: '犹他红岩峡谷与河谷公路',
       navQuery: 'Capitol Reef National Park Visitor Center, Torrey, UT',
       copyAddress: '52 W Headquarters Dr, Torrey, UT 84775',
-      summary: '犹他五大国家公园里冬天人最少的一座。12/28 如选穹顶礁，建议跳过哥布林谷从 Moab 直奔 UT-24（总计约 330 英里 / 纯开车 5.5 小时），避免两个都逛天黑开山路。',
+      summary: '犹他五大国家公园里冬天人最少的一座。12/28 如选穹顶礁，跳过哥布林谷从 Moab 10:00 直奔 UT-24（总计约 330 英里 / 纯开车 5.5 小时），比哥布林谷少开约 62 英里，约 17:15-17:30 到 Kanab。',
       teaser: '路边停靠点、严格禁宠步道清单与 Torrey 冬季餐饮提醒',
       factsStrip: [
         ['宠物权限', '🐾 无围栏果园/车场/柏油道'],
@@ -1202,18 +1202,18 @@ window.TRIP_DATA = {
       caption: '布莱斯峡谷 · 冬季白雪和橘红色石林',
       navQuery: 'Sunset Point, Bryce Canyon National Park, UT',
       copyAddress: 'Bryce Canyon National Park, UT 84764',
-      summary: '全世界石柱（Hoodoos）最密集的公园，12 月白雪配橘红岩柱和蓝天对比度很高，比夏天更特别。中午升温后集中玩 3 小时，抓两大不同视角即可，不刷重复观景台。',
+      summary: '全世界石柱（Hoodoos）最密集的公园，12 月白雪配橘红岩柱和蓝天对比度很高，比夏天更特别。10:00 出发刚好避开早间严寒，正午最暖时段玩 2.5-3 小时，抓两大视角即可。',
       teaser: '两大视角路线、Ruby\'s Inn 租冰爪与热食、防寒与天气对调',
       factsStrip: [
         ['宠物权限', '🐾 日落↔日出点柏油道'],
-        ['12 月气温', '早晚 -10°C · 中午约 1-6°C'],
+        ['12 月气温', '早晚 -10°C · 正午约 2-6°C'],
         ['冰爪与热食', '门外 Ruby\'s Inn 可租可吃']
       ],
       quickTips: [
-        ['🐾 两大视角最不重复（约 3h）', '上午 09:00-09:15 从 Kanab 出发、红峡谷短停 15-25 分钟后，11:00 进园抓两个最不同的视角：先停 Sunset Point 牵狗走 Sunset ↔ Sunrise 柏油 Rim Trail（往返 1 英里，40-60m 近看石柱细节），再开车去 Bryce Point（25-35m 俯瞰整个露天剧场大尺度）。Inspiration Point（15-25m，背阴易结冰）视结冰和兴致决定，不刻意跑南线 Natural Bridge。'],
+        ['🐾 两大视角最不重复（约 2.5-3h）', '上午 10:00 从 Kanab 出发、红峡谷短停 15 分钟后，11:45 进园抓两个最不同的视角：先停 Sunset Point 牵狗走 Sunset ↔ Sunrise 柏油 Rim Trail（往返 1 英里，45-60m 近看石柱细节），再开车去 Bryce Point（25-35m 俯瞰整个露天剧场大尺度）。Inspiration Point（15-20m，背阴易结冰）视结冰和兴致决定，不往南跑 Natural Bridge。'],
         ['冰爪、结冰段与洗手间', '海拔 2,400-2,770 米，背阴处常有踩实的冰雪（尤其 Inspiration Point 洗手间冬季关闭且有一段背阴冰路，先在游客中心或 Sunset Point 上厕所）。穿防水防滑鞋 + 备冰爪；忘带的话，公园门外 Ruby\'s Inn Winter Adventure Center 可租冰爪，游客中心也卖简易防滑鞋套。'],
-        ['保暖、吃饭与不下谷', '早晚常到 -10°C、中午约 1-6°C，羽绒服、帽子、手套、暖宝宝带齐。园内 Bryce Canyon Lodge 与餐厅冬季关闭（General Store 营业不保证），最稳妥是自带干粮或出园去门外 Ruby\'s Inn 吃热饭。下谷步道 Navajo Loop（其中 Wall Street 段冬季常因落石积雪封路）既滑又 🚫 禁带狗，本次不走。'],
-        ['下山时间与大雾对调', '太阳落山后高原路面融雪很快结暗冰，建议最晚 15:30 下山直接回 Kanab（Belly of the Dragon 默认跳过）；如果 12/29 遇大雾或降雪看不见石林，直接与 12/30 粉红沙丘整天对调。']
+        ['保暖、吃饭与不下谷', '早晚常到 -10°C、正午约 2-6°C，羽绒服、帽子、手套、暖宝宝带齐。园内 Bryce Canyon Lodge 与餐厅冬季关闭（General Store 营业不保证），最稳妥是自带干粮或出园去门外 Ruby\'s Inn 吃热饭。下谷步道 Navajo Loop（其中 Wall Street 段冬季常因落石积雪封路）既滑又 🚫 禁带狗，本次不走。'],
+        ['下山时间与大雾对调', '太阳落山后高原路面融雪很快结暗冰，建议最晚 15:45 下山直接回 Kanab（Belly of the Dragon 默认跳过）；如果 12/29 遇大雾或降雪看不见石林，直接与 12/30 粉红沙丘整天对调。']
       ],
       sections: [
         {
@@ -1251,16 +1251,16 @@ window.TRIP_DATA = {
       navQuery: 'Coral Pink Sand Dunes State Park, Kanab, UT',
       copyAddress: '12500 Sand Dune Rd, Kanab, UT 84741',
       summary: '科罗拉多高原上唯一一片大型活沙丘，和前后红岩峡谷完全不同、辨识度极高。离 Kanab 25 分钟柏油路，户外与沙丘允许牵绳带狗（建筑内除外），冬天沙子凉爽不烫脚。',
-      teaser: '50-70m 玩法节奏、粉红沙成因与特有虎甲虫',
+      teaser: '55-65m 玩法节奏、粉红沙成因与特有虎甲虫',
       factsStrip: [
         ['宠物权限', '🐾 户外与沙丘可带狗（6 ft 绳）'],
         ['门票费用', '$15/车（州立公园）'],
-        ['建议停留', '50 - 70 分钟（距 Kanab 25m）']
+        ['建议停留', '55 - 65 分钟（距 Kanab 25m）']
       ],
       quickTips: [
-        ['🐾 带狗走法与 50-70 分钟节奏', '如果不滑沙也不租 ATV，现场 50-70 分钟最舒服：木栈道观景（5-10m）→ 往右侧非 ATV 徒步保护区走进沙丘拍照玩沙（35-50m，沙地走路偏费腿，随时折返）→ 返回清理鞋子（10m）；建筑内禁宠。冬天早晨沙面可能冻硬结壳且边缘较锐，注意保护狗爪。'],
+        ['🐾 带狗走法与 1 小时节奏', '10:00 从 Kanab 出发，如果不滑沙也不租 ATV，现场 55-65 分钟最舒服：木栈道观景（5-10m）→ 往右侧非 ATV 徒步保护区走进沙丘拍照玩沙（35-45m，沙地走路偏费腿，随时折返）→ 返回清理鞋子（10m）；建筑内禁宠。冬天早晨沙面可能冻硬结壳且边缘较锐，注意保护狗爪。'],
         ['防风防沙', '海拔约 6,000 英尺（1,800 米），遇大风天缩短停留避免深入沙丘，穿防风外套、手机相机注意防细沙。'],
-        ['轻松衔接下午', '11:00 左右离开回 Kanab 吃午饭休息，13:15 从容向东去 Toadstool Hoodoos（今天默认跳过马蹄湾，16:00 前回镇休整）。']
+        ['轻松衔接下午', '11:30 离开回 Kanab 吃午饭休息，13:30 从容向东去 Toadstool Hoodoos（今天默认跳过马蹄湾，16:15 前回镇休整）。']
       ],
       sections: [
         {
@@ -1292,15 +1292,15 @@ window.TRIP_DATA = {
       caption: '大阶梯国家纪念区 · 蘑菇形砂岩柱',
       navQuery: 'Toadstool Hoodoos Trailhead, US-89, Kanab, UT',
       copyAddress: 'US-89 Milepost 19, Kanab, UT 84741',
-      summary: 'Kanab 东侧 45 分钟车程的免费小景点：往返 1.5-1.6 英里沿干河床缓坡、允许牵绳带狗，12 月人极少，现场 75-90 分钟轻松逛完，16:00 前回到 Kanab 休息。',
+      summary: 'Kanab 东侧 45 分钟车程的免费小景点：往返 1.5-1.6 英里沿干河床缓坡、允许牵绳带狗，12 月人极少，现场 75-90 分钟轻松逛完，16:15 前回到 Kanab 休息。',
       teaser: '75-90m 节奏、松散砂岩防泥防滑与地质成因',
       factsStrip: [
         ['宠物权限', '🐾 全程可牵绳带狗'],
         ['难度与耗时', '缓坡 1.5-1.6 mi 往返 · 75-90m'],
-        ['时间节点', '13:15 出发 · 16:00 前回 Kanab']
+        ['时间节点', '13:30 出发 · 16:15 前回 Kanab']
       ],
       quickTips: [
-        ['🐾 看准入口与节奏', '在 US-89 上距 Kanab 东侧约 45 分钟，停车场入口较小、开到眼前才看清牌子，提前开离线 Google Maps 盯住转弯口。13:15 从 Kanab 出发，14:00-15:15 逛完原路返回，16:00 前回镇休整，彻底避开夜路。'],
+        ['🐾 看准入口与节奏', '在 US-89 上距 Kanab 东侧约 45 分钟，停车场入口较小、开到眼前才看清牌子，提前开离线 Google Maps 盯住转弯口。13:30 从 Kanab 出发，14:15-15:30 逛完原路返回，16:15 前回镇休整，彻底避开夜路。'],
         ['雨雪后防滑防泥与取舍', '沿干河床走约 20-25 分钟有轻微起伏，路面是松散砂岩碎石，雨雪后容易湿滑粘泥，穿耐脏防水防滑鞋；如果泥太深，或者前两天已经看腻了石柱，可以直接跳过回镇休息，或改在中午去 Page 看大坝/白天马蹄湾。'],
         ['有多余时间', '走到主蘑菇石后往左手边白色岩壁多走 5 分钟，后面还有一片白红岩柱群，通常没人。']
       ],
@@ -1371,22 +1371,22 @@ window.TRIP_DATA = {
       id: 'zion-np',
       title: '锡安国家公园',
       subtitle: 'Zion National Park · 东线隧道与 Pa\'rus 步道',
-      kicker: '12.31 回 Vegas 顺路 · 🐾 Pa\'rus 柏油步道可带狗',
+      kicker: '12.31 回 Vegas 顺路 · 🐾 UT-9 东线保底 + Pa\'rus 碰车位运气',
       photo: 'assets/zion-winter-canyon.jpg',
       caption: '锡安国家公园 · 维京河与冬季峡谷',
       navQuery: 'Zion Canyon Visitor Center, Springdale, UT',
       copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
-      summary: '和布莱斯往下看相反，锡安是把车开进峡谷底抬头看两千英尺绝壁。12/31 建议 08:00-08:15 从 Kanab 出发，把 UT-9 东线和隧道当主力体验，游客中心抢车位走 Pa\'rus 40-60 分钟，11:30 前撤离回 Vegas 休整跨年。',
-      teaser: '09:00 车位预警、UT-9 隧道历史与不走险路说明',
+      summary: '和布莱斯往下看相反，锡安是把车开进峡谷底抬头看两千英尺绝壁。12/31 按 10:00 从 Kanab 出发：把 UT-9 东线和 1.1 英里穿山隧道当保底主力，11:20 到游客中心碰一次离场空位运气走 Pa\'rus，12:15-12:30 撤离依然 14:00 前到 Vegas 午休。',
+      teaser: '11:20 车位现实、UT-9 隧道历史与 -1h 时差红利',
       factsStrip: [
         ['宠物权限', '🐾 仅 Pa\'rus (绳 ≤ 6ft/1.8m)'],
         ['圣诞接驳车', '12/26-1/2 运行 · 本次不坐'],
-        ['时间锚点', '08:00 出发 · 09:00 前抢车位 · 11:30 撤']
+        ['时间锚点', '10:00 出发 · 11:20 碰空位 · 12:30 前撤']
       ],
       quickTips: [
-        ['东线 UT-9 隧道与大角羊', '把 UT-9 东线公路本身当主力景观：08:00-08:15 从 Kanab 出发走东门进园，棋盘山（Checkerboard Mesa）有空位就停 10-15 分钟，东线岩壁坡上常偶遇沙漠大角羊；接着穿过 1930 年凿出的 1.1 英里穿山隧道下到谷底（普通全尺寸 SUV 宽高达标，不用申请隧道护送）。'],
-        ['假日车位 09:00 易满 · Pa\'rus 走 40-60m', '12/26-1/2 为圣诞元旦繁忙周，锡安游客中心停车场通常在 09:00 左右就满，且接驳车与主峡谷其余步道均 🚫 禁带狗。有车位就牵狗（≤ 6 ft / 1.8m）沿维京河走 Pa\'rus Trail 40-60 分钟即可；如果停车困难，不排长队、不反复绕圈，直接继续回 Vegas。'],
-        ['早撤离留出跨年午休', '园内大片无手机信号（提前下离线地图），出发前一晚查 NPS Alerts 确认无落石或冰雪临时封路；最迟 11:30 离开 Springdale 走 I-15 S 回 Vegas（过州界时钟慢回 1 小时，约 13:30-14:00 到市区，留出完整下午午休迎接跨年夜）。']
+        ['东线 UT-9 隧道是 100% 保底主力', '10:00 从 Kanab 出发走东门进园，棋盘山（Checkerboard Mesa）有空位停 10m，东线岩壁坡上常偶遇沙漠大角羊；接着穿过 1930 年凿出的 1.1 英里穿山隧道与峡谷盘山路下到谷底（普通全尺寸 SUV 宽高达标，不用申请隧道护送），这段不下车就非常值。'],
+        ['11:20 抵达看车位运气，绝不硬等', '12/26-1/2 为圣诞元旦繁忙周，锡安游客中心停车场通常 09:00 左右就满，且接驳车与主峡谷其余步道均 🚫 禁带狗。11:20 抵达时绕一圈看有无早起游客离场空位：停到就牵狗（≤ 6 ft / 1.8m）走 Pa\'rus Trail 35-45 分钟；满了就直接开出公园不排队绕圈。'],
+        ['靠 -1h 时差保住跨年午休', '出发前一晚查 NPS Alerts 确认无落石或冰雪临时封路；最迟 12:15-12:30 (MST) 离开 Springdale 走 I-15 S 回 Vegas（纯开车约 2.5 小时，过内华达州界时钟慢回 1 小时，约 13:30-14:00 PST 到市区，依然有完整 2.5 小时午休回血）。']
       ],
       sections: [
         {
@@ -1409,7 +1409,7 @@ window.TRIP_DATA = {
         {
           tag: '时区',
           title: '返回 Vegas 会多出 1 小时',
-          body: '犹他用山地时间（MST），内华达用太平洋时间（PST）。11:30 从 Springdale 出发，开 2.5 小时到 Las Vegas 才 13:00-13:30，下午休息安排很宽裕。'
+          body: '犹他用山地时间（MST），内华达用太平洋时间（PST）。哪怕 12:30 才从 Springdale 出发，开 2.5 小时到 Las Vegas 才 14:00 PST，下午午休时间照样宽裕。'
         }
       ]
     }
