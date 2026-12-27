@@ -115,7 +115,7 @@
   const guidesMap = DATA.guides || {};
   const stepActionRules = mobileCfg.stepActionRules || [];
 
-  function resolveStepMeta(time, desc, extra) {
+  function resolveStepMeta(time, desc, extra, seenGuides) {
     const haystack = `${time || ''} ${desc || ''}`;
     let matchedRule = null;
     for (const rule of stepActionRules) {
@@ -124,12 +124,17 @@
         break;
       }
     }
-    const guideId = (extra && extra.guideId) || (matchedRule && matchedRule.guideId) || null;
+    const rawGuideId = (extra && extra.guideId) || (matchedRule && matchedRule.guideId) || null;
+    const isDuplicateGuide = Boolean(rawGuideId && seenGuides && seenGuides.has(rawGuideId));
+    if (rawGuideId && seenGuides) seenGuides.add(rawGuideId);
+    const guideId = isDuplicateGuide ? null : rawGuideId;
     const guide = guideId ? (guidesMap[guideId] || null) : null;
-    const nav = (extra && extra.nav) || (matchedRule && matchedRule.nav) || (guide && guide.navQuery) || '';
+    const rawGuide = rawGuideId ? (guidesMap[rawGuideId] || null) : null;
+    const nav = (extra && extra.nav) || (matchedRule && matchedRule.nav) || (rawGuide && rawGuide.navQuery) || '';
     const copy = (extra && extra.copy) || (matchedRule && matchedRule.copy) || '';
     const copyLabel = (extra && extra.copyLabel) || (matchedRule && matchedRule.copyLabel) || '复制';
-    const tips = (extra && extra.tips) || (matchedRule && matchedRule.tips) || (guide && guide.quickTips) || [];
+    const explicitTips = (extra && extra.tips) || (matchedRule && matchedRule.tips) || null;
+    const tips = explicitTips || (guide && guide.quickTips) || [];
     return { rule: matchedRule, guideId, guide, nav, copy, copyLabel, tips };
   }
 
@@ -878,9 +883,9 @@
   /* -----------------------------------------------------------------------
      Timeline & Plan Switching
      ----------------------------------------------------------------------- */
-  function renderDesktopStep(step) {
+  function renderDesktopStep(step, seenGuides) {
     const [t, desc, hi, extra] = step;
-    const meta = resolveStepMeta(t, desc, extra);
+    const meta = resolveStepMeta(t, desc, extra, seenGuides);
     const navHtml = meta.nav
       ? `<a class="day-step-nav" href="${gMapsUrl(meta.nav)}" target="_blank" rel="noopener">Google 导航 ↗</a>`
       : '';
@@ -914,14 +919,16 @@
       </div>`;
   }
 
-  const renderDay = d => `
+  const renderDay = d => {
+    const seenGuides = new Set();
+    return `
     <article class="day">
       <div class="day-date"><strong>${esc(d.date)}</strong><span>${esc(d.weekday || '')}</span></div>
       <div class="day-body">
         <div>
           <h3>${esc(d.title)}</h3>
           <p>${d.body || ''}</p>
-          ${d.steps ? `<div class="day-steps">${d.steps.map(renderDesktopStep).join('')}</div>` : ''}
+          ${d.steps ? `<div class="day-steps">${d.steps.map(s => renderDesktopStep(s, seenGuides)).join('')}</div>` : ''}
         </div>
         <div class="day-aside">
           <b>${esc(d.drive || '')}</b>
@@ -931,6 +938,7 @@
         </div>
       </div>
     </article>`;
+  };
 
   function showPlan(key) {
     const plan = planMap[key];
@@ -1309,9 +1317,9 @@
     return idx >= 0 ? idx : 0;
   }
 
-  function renderMobileStep(step) {
+  function renderMobileStep(step, seenGuides) {
     const [time, desc, hi, extra] = step;
-    const meta = resolveStepMeta(time, desc, extra);
+    const meta = resolveStepMeta(time, desc, extra, seenGuides);
     const headBtns = [];
     if (meta.copy) {
       headBtns.push(`<button type="button" class="m-head-chip m-head-copy" data-copy="${esc(meta.copy)}">${esc(meta.copyLabel)}</button>`);
@@ -1372,7 +1380,8 @@
       return `<button type="button" class="m-day-pill ${idx === currentDayIdx ? 'is-active' : ''}" data-m-day="${idx}"><b>${esc(day.date)}</b><span>${esc(shortW || `Day ${idx + 1}`)}</span></button>`;
     }).join('');
 
-    const stepsHtml = (d.steps || []).map(renderMobileStep).join('');
+    const seenGuides = new Set();
+    const stepsHtml = (d.steps || []).map(s => renderMobileStep(s, seenGuides)).join('');
 
     const prevBtn = currentDayIdx > 0
       ? `<button type="button" class="m-nav-day" data-m-day="${currentDayIdx - 1}">← 上一天 (${esc(days[currentDayIdx - 1].date)})</button>`

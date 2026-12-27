@@ -1,11 +1,11 @@
-const CACHE_NAME = "trip-2026-thanksgiving-la-dv-e60b4f4e";
+const CACHE_NAME = "trip-2026-thanksgiving-la-dv-2f1e8f5b";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./data.js?v=e60b4f4e",
+  "./data.js?v=2f1e8f5b",
   "./manifest.webmanifest",
-  "../../template/styles.css?v=e60b4f4e",
-  "../../template/engine.js?v=e60b4f4e",
+  "../../template/styles.css?v=2f1e8f5b",
+  "../../template/engine.js?v=2f1e8f5b",
   "../../template/vendor/leaflet/leaflet.css",
   "../../template/vendor/leaflet/leaflet.js",
   "../../template/vendor/icon.svg",

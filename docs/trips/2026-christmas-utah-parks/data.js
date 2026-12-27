@@ -30,7 +30,7 @@ const UTAH_CORE_DAYS = [
     ],
     drive: '约 50-58 英里 · 含园内驾驶约 1.5-2 小时（入口到精致拱门起点单程约 30-35m）',
     stay: 'Moab 镇中心住宿 · 第 2 晚',
-    charge: '拱门门票 $30/车（或国家公园年卡，Arches 不收 2026 非居民附加费）',
+    charge: '园内无餐饮无加油站，自带午饭与每人 2L 饮水（游客中心 08:30-16:30 可灌水）',
     risk: 'Delicate Arch 末段约 183m 窄岩架冬季可能结冰，平底鞋无冰爪遇冰果断放弃改远观；步道路标靠小石堆（cairns），务必天黑前下山并随身带头灯/手电'
   },
   {
@@ -47,7 +47,7 @@ const UTAH_CORE_DAYS = [
     ],
     drive: '含死马点约 117 英里 · 全天坐车约 3-3.5 小时（仅峡谷地约 101 英里）',
     stay: 'Moab 镇中心住宿 · 第 3 晚',
-    charge: '峡谷地 $30/车（用年卡免票，不收非居民附加费）；死马点 $20/车（州立公园）',
+    charge: '园内无餐饮无加油站，自带午饭与 2L/人水；死马点为州立公园 $20/车',
     risk: '台地海拔约 1,800 米风大偏冷，带防风层、帽子手套；Upheaval Dome 背阴石阶与 Mesa Arch 留意薄冰；绝不开下 Shafer Trail 土路；台地封路则改低海拔 UT-128 河谷（🐾）'
   },
   {
@@ -77,7 +77,7 @@ const UTAH_CORE_DAYS = [
     ],
     drive: '往返约 85 英里 · 含进出与园内车程约 2.25-2.75 小时',
     stay: 'Kanab 镇中心住宿 · 第 2 晚',
-    charge: '锡安门票 $35/车（用年卡免票及 2026 非居民 $100/人附加费）',
+    charge: '圣诞假日游客中心车位 09:00 易满，满位停 Springdale 镇付费车位',
     risk: '若 12/30 布莱斯预报大雾/降雪而 12/29 晴朗，可直接把 12/29（锡安）与 12/30（布莱斯）整天对调'
   },
   {
@@ -93,7 +93,7 @@ const UTAH_CORE_DAYS = [
     ],
     drive: '往返约 165 英里 · 含山路车程约 3.25-3.75 小时',
     stay: 'Kanab 镇中心住宿 · 第 3 晚',
-    charge: '布莱斯门票 $35/车（用年卡免票及 2026 非居民 $100/人附加费）',
+    charge: '园内餐厅冬季关闭，门外 Ruby\'s Inn 可吃热饭与租冰爪',
     risk: 'Navajo Loop（Wall Street 段冬季常封）很滑且禁带狗，不下谷底；若 12/30 布莱斯大雾或封路，优先与 12/29 对调，或改低海拔 Page 线'
   },
   {
@@ -340,7 +340,7 @@ window.TRIP_DATA = {
         brief: [
           ['🐾 户外与步道可带狗', '步道和悬崖观景台均允许牵 6 英尺绳带狗（游客中心建筑内除外）。'],
           ['与峡谷地时间衔接', '从峡谷地游客中心到死马点约 20m，但从最深处 Grand View Point 开过来需要 45-55 分钟；务必 15:05 前离开 Grand View，15:55 到场轻松留 75 分钟看 17:04 日落。'],
-          ['门票与阴天取舍', '门票 $20/车（2 天有效，州立公园不通用国家公园年卡）；台地风冷备防风外套与帽子，累了或阴天也可直接回 Moab。']
+          ['州立公园与阴天取舍', '死马点属犹他州立公园（$20/车，2 天有效）；台地风冷备防风外套与帽子，累了或阴天也可直接回 Moab。']
         ],
         footLeft: 'Day 3 · UT-313 同路日落',
         footRight: '🐾 户外与步道可带狗'
@@ -401,7 +401,7 @@ window.TRIP_DATA = {
         mapQuery: 'Coral Pink Sand Dunes State Park, Kanab, UT',
         copyAddress: '12500 Sand Dune Rd, Kanab, UT 84741',
         brief: [
-          ['🐾 户外与沙丘可带狗', '允许 6 英尺牵绳宠物（建筑内除外），门票 $15/车；早晨沙面可能冻硬结壳，留意狗爪。'],
+          ['🐾 户外与沙丘可带狗', '允许 6 英尺牵绳宠物（建筑内除外），州立公园 $15/车；早晨沙面可能冻硬结壳，留意狗爪。'],
           ['顺路不耽误跨年午休', '10:00 Kanab 退房先逛 50-60 分钟（木栈道 + 走进沙丘拍照），再走 AZ-389 → UT-59 → I-15 S，靠 -1h 时差 14:00 PST 前照样到 Vegas。'],
           ['想更轻松可直接跳过', '如果只想直接早点回 Vegas 休息，10:00 走 AZ-389 直达，12:30-13:00 PST 就能到酒店。']
         ],
@@ -416,10 +416,10 @@ window.TRIP_DATA = {
     highlightCard: {
       photo: 'assets/bryce-snow-hoodoos.jpg',
       alt: '冬季布莱斯峡谷雪景与鞋服提示',
-      kicker: '鞋服与 2026 年卡新规',
-      title: '防水防滑鞋 + 简易冰爪够用；注意 2026 年卡居民/非居民差价',
-      body: '这趟四个国家公园都以柏油公路和平缓观景台为主，不爬险山，主要防的是布莱斯、峡谷地 Mesa Arch 背阴薄冰和融雪泥。备一双防水防滑徒步鞋 + 一副 $20 左右的简易橡胶冰爪鞋套就够用。',
-      small: '2026 NPS 门票新规：America the Beautiful 年卡分美国居民 $80（凭美国驾照/州ID/绿卡/美国护照）和非居民 $250；本行程四座公园中，Bryce 与 Zion 对 16+ 非居民另收 $100/人（Arches 与 Canyonlands 不收）。只要车上有 1 位美国居民买 $80 年卡，整车乘客的门票和非居民附加费全免；若全车均为非居民，买 $250 非居民年卡包整车也比逐园交费划算得多（死马点、粉红沙丘为州立公园，另行购票）。'
+      kicker: '鞋服与防滑准备',
+      title: '防水防滑徒步鞋 + 简易冰爪鞋套就够用',
+      body: '这趟四个国家公园都以柏油公路和平缓观景台为主，不爬险山，主要防的是布莱斯、峡谷地和 Delicate Arch 背阴薄冰与融雪泥。备一双抓地力好的防水徒步鞋 + 一副 $20 左右的简易橡胶冰爪鞋套即可。',
+      small: '早晚高海拔温差大（Moab/峡谷地约 -1°C 到 7°C，布莱斯早晚可达 -10°C），按内层速干 + 抓绒 + 防风羽绒服分层穿，再带齐帽子、手套、墨镜和头灯/手电（布莱斯忘带冰爪可在门外 Ruby\'s Inn 租）。'
     },
     bookingReference: []
   },
@@ -468,8 +468,7 @@ window.TRIP_DATA = {
         considerations: [
           ['天气变化怎么对调', '12/26 拱门与 12/27 峡谷地可互换，高台地结冰改走低海拔 UT-128 河谷（🐾）；12/28 走 I-70/Salina/US-89 清雪主干道直达；12/29 锡安与 12/30 布莱斯可整天对调（优先把晴天留给高海拔布莱斯）；布莱斯封路则改低海拔 Page 线。'],
           ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-128/UT-279 河谷、锡安 Pa\'rus Trail 柏油步道、红峡谷、布莱斯 Sunset↔Sunrise 柏油道、珊瑚粉红沙丘（户外/沙丘）；🚫 不可带狗：拱门全部步道/观景台、峡谷地全部步道/观景台、锡安假日接驳车及主峡谷其余步道、布莱斯下谷步道。'],
-          ['加油与车内补给', '12/25 进 I-70 前在 Salina 必加满油（往东 104 mi 无沿线补给）；拱门步道口与峡谷地观景台均无饮水无餐饮（峡谷地仅游客中心 9:00-16:00 有水），随车常备干粮和每人 2 升水。'],
-          ['2026 NPS 门票新规', '年卡分美国居民 $80（凭美国驾照/州ID/绿卡/美国护照）和非居民 $250；四座公园中 Bryce 与 Zion 对 16+ 非居民另收 $100/人（Arches 与 Canyonlands 不收）。车上有 1 位美国居民买 $80 年卡即可免整车门票与附加费；全车非居民买 $250 年卡包整车也最划算。']
+          ['加油与车内补给', '12/25 进 I-70 前在 Salina 必加满油（往东 104 mi 无沿线补给）；拱门步道口与峡谷地观景台均无饮水无餐饮（峡谷地仅游客中心 9:00-16:00 有水），随车常备干粮和每人 2 升水。']
         ]
       },
       {
@@ -624,7 +623,7 @@ window.TRIP_DATA = {
     sub: '点击卡片可以打钩，勾选状态保存在当前浏览器里。',
     items: [
       { id: 'shoes-spikes', title: '准备抓地防水鞋 + 简易冰爪 + 头灯墨镜', desc: '防滑鞋与 $20 橡胶冰爪应付布莱斯、Mesa Arch 和精致拱门背阴薄冰；带头灯/手电和防晒墨镜。', html: '准备<b>抓地力好的防水徒步鞋</b> + <b>简易冰爪鞋套（Yaktrax/Microspikes）</b>应付布莱斯、Mesa Arch 与 Delicate Arch 末段背阴薄冰（忘带可在布莱斯门外 <b>Ruby\'s Inn</b> 租）；随身带<b>头灯/手电、墨镜与防晒霜</b>。' },
-      { id: 'np-pass', title: '核对 2026 NPS 居民/非居民年卡并带实体卡现金', desc: '美国居民买 $80 年卡可免整车人在 Bryce/Zion 的 $100/人非居民附加费（Arches/Canyonlands 不收附加费）。', html: '2026 年起 NPS 年卡分美国居民 <b>$80</b>（凭美国驾照/州ID/绿卡/美国护照）和非居民 <b>$250</b>；车上有 1 位美国居民买 $80 年卡即可免整车四园门票及 Bryce/Zion 非居民 $100/人附加费。另带<b>实体信用卡和少量现金</b>应付州立公园门票和 Springdale 停车。' },
+      { id: 'winter-kit', title: '带齐分层保暖衣物、车窗刮雪刷与实体卡现金', desc: '高台与布莱斯早晚严寒；备实体卡和少量现金用于州立公园与 Springdale 停车。', html: '备好<b>防风羽绒服、抓绒、帽子、手套和暖宝宝</b>应对高台与布莱斯低温，车上放一把<b>刮雪刷</b>；带<b>实体信用卡和少量现金</b>应付州立公园入园和 Springdale 停车。' },
       { id: 'offline-apps', title: '下载离线地图 + UDOT Traffic + NPS App', desc: '拱门、峡谷地、布莱斯和锡安很多地方没信号，每天出发前查 UDOT 与 NPS 实时路况。', html: 'Google Maps 提前下好 <b>Southern Utah + Moab + Page</b> 离线地图，装好 <b>UDOT Traffic</b>（查雪况与摄像头）和 <b>NPS App</b>（查拱门/峡谷地/锡安/布莱斯实时通告）。' },
       { id: 'xmas-food', title: '备好随车午饭干粮、充足饮用水与加油节点', desc: 'Salina 往东 104 英里无加油站；拱门与峡谷地园内无餐饮，自带三明治可省下中午回镇 1 小时。', html: '出发前买好路上干粮和饮用水（每人至少 2 升/天）：I-70 <b>Salina 到 Green River 有 104 英里无沿线补给</b>，12/26 拱门与 12/27 峡谷地园内均无餐饮，自带三明治简餐可省下中午往返 Moab 的时间。' }
     ],
@@ -670,58 +669,59 @@ window.TRIP_DATA = {
       {
         match: '晚间 · 抵达 Las Vegas',
         nav: 'Las Vegas, NV',
-        tips: [
-          ['汇合休整', '抵达后顺手买好明天去 Moab 长途所需的饮用水和干粮，保证司机睡眠。']
-        ]
+        tips: []
       },
       {
         match: '行前采购',
         nav: "Smith's Food and Drug, Las Vegas, NV",
-        tips: [
-          ['提前买好水粮', '前一天晚上把水、零食和次日午餐干粮买齐，第二天直接上 I-15。']
-        ]
+        tips: []
       },
       {
         match: 'I-15 N',
         nav: 'St. George, UT',
         tips: [
-          ['直接上高速', '检查四驱、胎纹与玻璃水后满油北上 I-15；Salina 前记得查一次 UDOT 中部山区降雪实况。']
+          ['出发前查路况', '上高速前在 UDOT 看一眼犹他中部 I-70 山区实时降雪预警。']
         ]
       },
       {
         match: 'Virgin River Gorge',
         nav: 'Salina, UT',
         tips: [
-          ['时区与 Salina 必加油', '进犹他时钟快 1 小时；St. George 或 Cedar City 休整 15-20 分钟。转上 I-70 前务必在 Salina 加满油（往东到 Green River 约 104 英里无沿线补给）。']
+          ['中途活动', '每开 1.5-2 小时下车活动 10-15 分钟，缓解长途驾驶疲劳。']
         ]
       },
       {
         match: '抵达 <b>Moab 镇中心</b>',
         nav: 'Downtown Moab, Main St, Moab, UT',
-        tips: [
-          ['假日餐饮提醒', 'Moab 12/25 日落 17:02，末段高速注意控速；圣诞节不少餐馆可能歇业或提前打烊，提前确认晚饭去处。']
-        ]
+        tips: []
       },
       {
         match: 'Arches NP',
         nav: 'Arches National Park Visitor Center, Moab, UT',
-        guideId: 'arches-np'
+        guideId: 'arches-np',
+        tips: [
+          ['🚫 宠物与补给', '全园所有步道与观景台禁带狗（仅限公路与停车场）；园内无餐饮无加油站，自带午饭不回镇可直接省 1 小时。']
+        ]
       },
       {
         match: 'The Windows + Turret Arch',
         nav: 'The Windows Trailhead, Arches National Park, UT',
-        guideId: 'arches-np'
+        tips: [
+          ['省时顺路', 'The Windows 与 Double Arch 停同一片区一次走完；如果上午走得偏慢，直接跳过 Sand Dune Arch 留体力给下午精致拱门。']
+        ]
       },
       {
         match: 'Delicate Arch Trail',
         nav: 'Delicate Arch Trailhead, Wolfe Ranch, Arches National Park, UT',
-        guideId: 'arches-np'
+        tips: [
+          ['寻路与结冰止损', '从南门入口开到 Wolfe Ranch 单程 30-35m；裸岩段紧跟小石堆（cairns）并带头灯，末段 183m 窄岩架结冰且无冰爪直接改 Lower Viewpoint 远观（跳过 Devils Garden 深段 Double O Arch）。']
+        ]
       },
       {
         match: '返回 <b>Moab 镇中心</b>',
         nav: 'Downtown Moab, Main St, Moab, UT',
         tips: [
-          ['镇上吃顿好的', '走完拱门全天约 8-10 km，回 Moab 主街（Moab Brewery、Pasta Jay\'s 等）吃热晚饭好好休息。']
+          ['镇上晚饭参考', 'Moab 主街餐馆集中（Moab Brewery、Pasta Jay\'s 等），今天步行约 8-10 km 好好吃顿热饭休息。']
         ]
       },
       {
@@ -732,134 +732,139 @@ window.TRIP_DATA = {
       {
         match: 'Canyonlands NP',
         nav: 'Island in the Sky Visitor Center, Canyonlands National Park, UT',
-        guideId: 'canyonlands-np'
+        guideId: 'canyonlands-np',
+        tips: [
+          ['高台保暖', '台地海拔约 1,800m 无遮挡且风冷（-1°C 到 7°C），下车前穿好防风外套、帽子和手套。']
+        ]
       },
       {
         match: 'Shafer Trail Viewpoint',
         nav: 'Upheaval Dome Trailhead, Canyonlands National Park, UT',
-        guideId: 'canyonlands-np'
+        tips: [
+          ['避坑与野餐点', 'Shafer 在游客中心往里 0.9 mi，绝不开下结冰盘山土路；Upheaval Dome 背阴石阶防薄冰、止步第一观景台不爬第二观景台，起点自带野餐桌和洗手间。']
+        ]
       },
       {
         match: 'Grand View Point',
         nav: 'Grand View Point Overlook, Canyonlands National Park, UT',
-        guideId: 'canyonlands-np'
+        tips: [
+          ['步道取舍与撤离', 'Buck Canyon 仅顺路选停，跳过 White Rim Overlook / Aztec Butte / 结冰 Whale Rock；Grand View 边沿步道走 10-15m 折返即可，15:05-15:15 准时动身防错过死马点日落。']
+        ]
       },
       {
         match: 'Dead Horse Point',
         nav: 'Dead Horse Point State Park, Moab, UT',
-        guideId: 'dead-horse-point'
+        guideId: 'dead-horse-point',
+        tips: [
+          ['州立公园与降温', '州立公园 $20/车（2 天有效），牵 6 ft 绳可走全部户外步道（游客中心建筑内禁宠）；16:30 后高台风冷降温快记得加衣。']
+        ]
       },
       {
         match: '返回 Moab 吃晚饭、加满油',
         nav: 'Downtown Moab, Main St, Moab, UT',
-        tips: [
-          ['补油买干粮', '明天 10:00-11:00 退房直奔 Kanab，今晚加满油并备好路上的水和零食。']
-        ]
+        tips: []
       },
       {
         match: '从 Moab 退房出发',
         nav: 'Salina, UT',
-        tips: [
-          ['11:00 前退房直达 Kanab', '不绕哥布林谷，沿 US-191 N → I-70 W → Salina → US-89 S 直达约 319 mi / 5h 纯开车，16:30-17:00 天亮安全到 Kanab。']
-        ]
+        tips: []
       },
       {
         match: 'Salina 加油吃饭',
         nav: 'Salina, UT',
         tips: [
-          ['中途休整与禁行山路', 'Salina 加满油吃午饭后转 US-89 S 南下，绝不抄 9,600 ft 的 Boulder Mountain（UT-12）。']
+          ['冬季绕行提醒', 'Emigrant Pass 约 7,886 ft 留意暗冰；切勿跟导航抄 UT-143 / UT-14 冬季封闭山路。']
         ]
       },
       {
         match: '抵达 <b>Kanab 镇中心</b>',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
-        tips: [
-          ['镇上补给方便', 'Kanab 镇中心餐馆和超市都很集中，未来 3 晚以这里为基地往返锡安与布莱斯。']
-        ]
+        tips: []
       },
       {
         match: 'Checkerboard Mesa',
         nav: 'Checkerboard Mesa, Zion National Park, UT',
-        guideId: 'zion-np'
+        guideId: 'zion-np',
+        tips: [
+          ['隧道与离线地图', '普通全尺寸 SUV 过 1.1 英里穿山隧道无需申请护送；进东门后大片区域无手机信号，提前下好离线地图。']
+        ]
       },
       {
         match: "Pa'rus Trail",
         nav: 'Zion Canyon Visitor Center, Springdale, UT',
-        guideId: 'zion-np'
+        tips: [
+          ['假日停车与取舍', '圣诞周游客中心车位 09:00 常满，先绕场找离场空位，满位直接停相邻 Springdale 镇付费车位；不走结冰危险的 Angels Landing / Scout Lookout / Narrows。']
+        ]
       },
       {
         match: '返回 <b>Kanab 镇中心</b>',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
         tips: [
-          ['16:30 天暗前撤离', '冬季锡安峡谷天黑早，最晚 15:45 离开谷底穿隧道回 Kanab 吃晚饭（Rocking V Cafe、Sego、Wild Thyme 等）。']
+          ['镇上晚饭参考', 'Kanab 主街餐馆推荐 Rocking V Cafe、Sego、Wild Thyme 等。']
         ]
       },
       {
         match: 'Red Canyon',
         nav: 'Red Canyon Visitor Center, UT-12, Panguitch, UT',
         tips: [
-          ['🐾 免费 · 仅短停 15m', '在去布莱斯的 UT-12 公路上（海拔约 7,100 ft），穿红岩隧道并在路边拍几张照即可，不走步道耗精力。'],
-          ['冬季路况与洗手间', '红岩隧道内外温差大，背阴路面常有暗冰注意控速；游客中心和洗手间冬季关闭。']
+          ['暗冰提醒', '红岩隧道内外温差大，背阴路面常有暗冰注意控速。']
         ]
       },
       {
         match: 'Bryce Canyon NP',
         nav: 'Sunset Point, Bryce Canyon National Park, UT',
-        guideId: 'bryce-canyon'
+        guideId: 'bryce-canyon',
+        tips: [
+          ['高海拔防寒与洗手间', '海拔 2,400-2,770m 正午仅 2-6°C，背阴常有踩实冰雪，穿防滑鞋或套简易冰爪；Inspiration Point 洗手间冬季关闭，先在游客中心或 Sunset Point 上厕所。']
+        ]
       },
       {
         match: "Ruby's Inn",
         nav: "Best Western Plus Ruby's Inn, Bryce Canyon City, UT",
         tips: [
-          ['热饭与租冰爪', '园内 Bryce Canyon Lodge 冬季关闭，公园门外 Ruby\'s Inn 有热饭，旁边的 Winter Adventure Center 也可租冰爪。'],
-          ['15:45 前下山', '高原日落后融雪易结暗冰，最晚 15:45 下山直接回 Kanab（Belly of the Dragon 默认跳过）。']
+          ['租冰爪与下山', 'Ruby\'s Inn 旁 Winter Adventure Center 可租冰爪；日落后高原融雪极易结暗冰，15:45 前动身下山。']
         ]
       },
       {
         match: '回 Kanab 吃',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
-        tips: [
-          ['镇上吃热饭', '布莱斯山上冷，回 Kanab 镇上吃顿热饭休息，准备明天轻松回 Las Vegas。']
-        ]
+        tips: []
       },
       {
         match: 'Kanab 退房出发',
         nav: 'Las Vegas, NV',
-        tips: [
-          ['低海拔南线直达', '走 US-89A / AZ-389 → UT-59 → Hurricane → I-15 S 约 200 mi / 3.5h，过内华达州界时钟慢回 1 小时，10:00 MST 出发约 12:30-13:00 PST 到 Vegas。']
-        ]
+        tips: []
       },
       {
         match: 'Coral Pink Sand Dunes',
         nav: 'Coral Pink Sand Dunes State Park, Kanab, UT',
-        guideId: 'coral-pink-dunes'
+        guideId: 'coral-pink-dunes',
+        tips: [
+          ['🐾 州立公园与沙面', '州立公园 $15/车，牵 6 ft 绳可进户外与沙丘（建筑内禁宠）；木栈道观景后往右侧非 ATV 区走，早晨沙面冻硬注意护狗爪。']
+        ]
       },
       {
         match: 'Las Vegas Strip 附近住宿',
         nav: 'Las Vegas Strip, Las Vegas, NV',
         tips: [
-          ['午休与跨年夜交通', '先留 2 小时午睡洗澡回血再出门；跨年夜 Strip 傍晚起封路限行，晚间出行优先乘 Monorail（连续运营）并预留出站步行与安检时间。']
+          ['跨年夜交通', '先午睡 2 小时回血再出门；Strip 傍晚起封路限行、Monorail 连续运营，晚间出行预留出站步行与安检时间。']
         ]
       },
       {
         match: '全天 · 休整',
         nav: 'Las Vegas Strip, Las Vegas, NV',
-        tips: [
-          ['轻松休整日', '跑完 7 天公路加跨年熬夜，睡到自然醒自由安排，Strip 出行优先乘 Monorail。']
-        ]
+        tips: []
       },
       {
         match: '上午 · 退房补油',
         nav: 'Harry Reid Rent-A-Car Center, Las Vegas, NV',
-        tips: [
-          ['还车前加满油', '退房吃完午饭，租车用户在距租车中心 3 英里内加满油并检查车内物品。']
-        ]
+        tips: []
       },
       {
         match: 'LAS Rental Car Center',
         nav: 'Harry Reid Rent-A-Car Center, Las Vegas, NV',
         tips: [
-          ['提前还车', '机场还车后要坐 10-15 分钟接驳巴士回航站楼办值机安检，建议至少提前 2.5 小时到达。']
+          ['预留接驳时间', '还车中心到航站楼坐免费接驳巴士需 10-15 分钟，建议至少提前 2.5 小时到达。']
         ]
       }
     ],
@@ -884,11 +889,11 @@ window.TRIP_DATA = {
       navQuery: 'Arches National Park Visitor Center, Moab, UT',
       copyAddress: 'Arches National Park, Moab, UT 84532',
       summary: '全世界天然砂岩拱门最密集的公园。12/26 留了完整一天给拱门：上午沿 18 英里柏油主路轻逛核心拱门，车上吃简餐不回镇，路面干爽时 14:00 起步徒步标志性的 Delicate Arch，拍下午顺光并在天黑前下撤。',
-      teaser: 'Delicate Arch 下午徒步时间轴、结冰止损线与小石堆寻路',
+      teaser: '两千座石拱成因、《夺宝奇兵 3》取景地与园内实用背景',
       factsStrip: [
         ['宠物权限', '🚫 不可带狗（仅公路/车场）'],
         ['游客中心', '12/25 闭馆 · 12/26 8:30-16:30'],
-        ['门票与时长', '$30或年卡 · 10:00-17:00 (约 6-7h)']
+        ['建议时长', '10:00-17:00 (约 6-7h)']
       ],
       quickTips: [
         ['🚫 宠物权限', '全园所有步道与观景台均禁止带狗（即使柏油短道也不允许，仅限柏油公路和停车场内）。'],
@@ -920,9 +925,9 @@ window.TRIP_DATA = {
           body: '1989 年《印第安纳·琼斯与圣战奇兵》开头少年琼斯在双拱门（Double Arch）下骑马逃跑的镜头就在这里拍的。'
         },
         {
-          tag: '门票',
-          title: '2026 免分时预约，且不收 $100 非居民附加费',
-          body: '2026 年全年免分时入园预约；且 Arches 与 Canyonlands 都不在 2026 年收 $100/人非居民附加费的 11 个公园名单内（只有后面的 Zion 和 Bryce 收）。'
+          tag: '入园',
+          title: '2026 全年免分时入园预约',
+          body: '2026 年取消了此前的分时段入园预约（Timed Entry），12 月底直接开车进园即可，且冬季人流比旺季少得多。'
         }
       ]
     },
@@ -937,11 +942,11 @@ window.TRIP_DATA = {
       navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT',
       copyAddress: 'Grand View Point Rd, Moab, UT 84532',
       summary: '离 Moab 约 40 分钟车程的 Island in the Sky（天空之岛）是峡谷地最适合一日游的区域：与前一天近看拱门不同，这里主打百英里宏大峡谷全景，穿插 Mesa Arch 与 Upheaval Dome 两条短徒步（并在起点野餐区吃午饭），下午顺路去死马点看日落。',
-      teaser: 'Shafer 发卡弯、Mesa Arch、Upheaval Dome 地质坑与 15:05 撤离点',
+      teaser: '天空之岛地质、Upheaval Dome 陨石坑与发卡弯历史',
       factsStrip: [
         ['宠物权限', '🚫 不可带狗（仅公路/车场）'],
         ['游客中心', '冬季 09:00-16:00（唯一补水）'],
-        ['门票与时长', '$30或年卡 · 10:40-15:05 (约 4h25m)']
+        ['建议时长', '10:40-15:05 (约 4h25m)']
       ],
       quickTips: [
         ['🚫 宠物权限', '与拱门一样，全园所有步道、观景台与荒野区严禁带狗（仅限柏油公路与停车场内）。想带狗看同款大峡谷，下午原路出园走 UT-313 进死马点州立公园（🐾 户外与步道可带狗）。'],
@@ -968,9 +973,9 @@ window.TRIP_DATA = {
           body: 'Mesa Arch 挂在千尺悬崖边缘，透过拱门洞口刚好框住远处的 Washer Woman 岩塔和白雪覆盖的 La Sal 山脉；冬季日出在 07:34（-8°C），11:30 顺路走 0.6 mi 环线光线依然漂亮且舒服得多。'
         },
         {
-          tag: '门票',
-          title: '和拱门一样，2026 不收 $100 非居民附加费',
-          body: 'Canyonlands 门票 $30/车（7 天有效），通用 America the Beautiful 年卡，且不在 2026 年另收 $100/人非居民附加费的 11 园名单内。'
+          tag: '历史',
+          title: '悬崖下那条发卡弯土路最早是运铀矿的',
+          body: '在 Shafer Trail Viewpoint 俯瞰的连续发卡弯最早是牧民赶牛的栈道，1950 年代铀矿热时被拓宽成运矿卡车道，直落 1,500 英尺到谷底（冬季易结冰，千万只在上面看，不要开下去）。'
         }
       ]
     },
@@ -985,7 +990,7 @@ window.TRIP_DATA = {
       navQuery: 'Dead Horse Point State Park, Moab, UT',
       copyAddress: 'Dead Horse Point State Park, UT-313, Moab, UT 84532',
       summary: '与峡谷地同走 UT-313 公路，户外与步道允许牵绳带狗，主观景台距车场仅 60 米柏油平路，12/27 下午从峡谷地出来正好留 75 分钟（15:55-17:10）看 17:04 科罗拉多河日落，且完全不用摸黑徒步。',
-      teaser: '45-55m 衔接车程、75m 日落节奏与峡谷底蓝绿色盐池',
+      teaser: '死马点传说、峡谷底蓝绿色盐池与经典电影取景地',
       factsStrip: [
         ['宠物权限', '🐾 户外与步道可带（6 ft 绳）'],
         ['门票费用', '$20/车（2 天有效 · 州立公园）'],
@@ -1068,7 +1073,7 @@ window.TRIP_DATA = {
       navQuery: 'Zion Canyon Visitor Center, Springdale, UT',
       copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
       summary: '和布莱斯往下看相反，锡安是把车开进峡谷底抬头看两千英尺绝壁。12/29 整天从 Kanab 往返（单程约 40-50 分钟），10:00 出发走 UT-9 东线穿山隧道，不用赶回 Vegas，时间宽裕得多。',
-      teaser: '东线 UT-9 隧道、圣诞周停车策略、Pa\'rus 与 Riverside Walk',
+      teaser: '1930 年穿山隧道工程、棋盘山成因与高危步道说明',
       factsStrip: [
         ['宠物权限', '🐾 仅 Pa\'rus (绳 ≤ 6ft/1.8m)'],
         ['圣诞接驳车', '12/26-1/2 运行 · 车上禁宠'],
@@ -1115,7 +1120,7 @@ window.TRIP_DATA = {
       navQuery: 'Sunset Point, Bryce Canyon National Park, UT',
       copyAddress: 'Bryce Canyon National Park, UT 84764',
       summary: '全世界石柱（Hoodoos）最密集的公园，12 月白雪配橘红岩柱和蓝天对比度很高，比夏天更特别。12/30 上午 10:00 从 Kanab 出发刚好避开早间严寒，正午最暖时段玩 2.5-3 小时，抓两大视角即可。',
-      teaser: '两大视角路线、Ruby\'s Inn 租冰爪与热食、防寒与天气对调',
+      teaser: '石林冻融成因、派尤特原住民传说与拓荒者趣闻',
       factsStrip: [
         ['宠物权限', '🐾 日落↔日出点柏油道'],
         ['12 月气温', '早晚 -10°C · 正午约 2-6°C'],
@@ -1163,7 +1168,7 @@ window.TRIP_DATA = {
       navQuery: 'Coral Pink Sand Dunes State Park, Kanab, UT',
       copyAddress: '12500 Sand Dune Rd, Kanab, UT 84741',
       summary: '科罗拉多高原上唯一一片大型活沙丘，和前面四个红岩公园视觉反差很大。就在 12/31 从 Kanab 走 AZ-389 回 Las Vegas 的西行方向上，仅多绕 15-20 分钟，户外与沙丘允许牵绳带狗。',
-      teaser: '50-60m 顺路玩法、粉红沙成因与特有虎甲虫',
+      teaser: '粉红沙丘风力成因与当地特有虎甲虫生态',
       factsStrip: [
         ['宠物权限', '🐾 户外与沙丘可带狗（6 ft 绳）'],
         ['门票费用', '$15/车（州立公园）'],
