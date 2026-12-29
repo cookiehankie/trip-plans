@@ -90,18 +90,19 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.30',
     weekday: '周三 · 第 6 天',
-    title: '布莱斯国家公园 + 红峡谷短停（Kanab 往返 · 🐾 Rim 柏油道可带狗）',
-    body: '10:00 出发刚好避开高原早间 -10°C 严寒：途经红峡谷短停 15 分钟看红岩隧道，正午最暖时段（2-6°C）进布莱斯峡谷抓两大不重复视角，门外 Ruby\'s Inn 吃热饭后 15:45 前下山避暗冰。',
+    title: '布莱斯四大观景台 + 红峡谷带狗进石林（🐾 全程带狗）',
+    body: '前一天锡安爬完山，今天 10:00 从容出发轻松恢复：先在红峡谷（国家森林可牵狗）走短步道钻进石林脚下仰看，再进布莱斯俯瞰四大核心观景台、走 Sunset↔Sunrise 柏油道并领 B.A.R.K. Ranger 彩蛋，门外 Canyon Diner 外带热饭后 15:30 下山回 Kanab。',
     steps: [
-      ['10:00 - 11:45', '<b>【🐾 免费 · 仅短停 15m】</b>Kanab 吃完早饭 10:00 出发，沿 US-89 N → UT-12 E 穿过<b>红峡谷（Red Canyon）</b>红岩隧道（海拔约 7,100 ft，留意背阴暗冰），路边拍几张照即可，不走步道耗精力（游客中心和洗手间冬季关闭）。', true],
-      ['11:45 - 14:45', '<b>【🐾 Sunset↔Sunrise 柏油 Rim 与观景台可带狗 · 🚫 下谷步道禁带狗 · 约 2.5-3h】</b>正午最暖时段进<b>布莱斯峡谷国家公园（Bryce Canyon NP）</b>，抓两大视角：近看走 <b>Sunset ↔ Sunrise 柏油边道（45-60m）</b>，全景开车看 <b>Bryce Point（25-35m）</b>；Inspiration Point（15-20m，背阴易冰）视冰况选停，不跑南段 Natural Bridge。', true],
-      ['14:45 - 15:45', '园内 Lodge 与餐厅冬季关闭，在公园门外 <b>Ruby\'s Inn</b> 吃热饭（忘带冰爪也能在这儿租）。最晚 <b>15:45 下山</b>避开傍晚高原暗冰（Belly of the Dragon 默认跳过）。'],
-      ['17:15 · 回到 Kanab', '约日落前后回 Kanab 吃晚饭休整。布莱斯早晚严寒（-10°C 至 6°C），穿最厚羽绒服 + 帽子手套暖宝宝 + 防水防滑鞋/简易冰爪。'],
+      ['10:00 - 11:50', '<b>【🐾 红峡谷 · 可带狗钻进红岩石林】</b>10:00 从 Kanab 出发走 US-89 → UT-12，约 11:15 抵<b>红峡谷（Red Canyon）</b>，牵 6 ft 绳走免费短步道 <b>Hoodoo Trail + Pink Ledges 小环线（约 0.8 km / 25-35m）</b>近距离钻进石林脚下仰看，随后穿红岩隧道（若冬季车场未清雪或路面泥泞结冰，改路边短停 15m 拍照）。', true],
+      ['12:15 - 13:10', '<b>【🐾 布莱斯全景 + 三层石林】</b>进<b>布莱斯峡谷国家公园（Bryce Canyon NP）</b>（白天约 -2°C 到 1°C、风寒 -7°C 到 -3°C、偶有小雪），依次开车停 <b>Bryce Point（20-30m，俯瞰完整圆形剧场，风大）→ Inspiration Point（15-25m，近中远三层石林层次最强；带狗仅限下方铺装观景区，不走上方结冰土路）</b>。', true],
+      ['13:10 - 14:35', '<b>【🐾 主力柏油散步 + B.A.R.K. 彩蛋】</b>停 <b>Sunset Point</b> 看雷神之锤（Thor\'s Hammer）与寂静之城，牵 6 ft 绳沿柏油 <b>Rim Trail 往返 Sunrise Point（1.6 km / 45-60m）</b>；14:15 停 <b>Visitor Center（15-20m）</b>上厕所并由同伴进门询问官方 <b>B.A.R.K. Ranger 宠物护林员</b>小零食/徽章（狗在门外等，不走南线 Rainbow Point）。', true],
+      ['14:45 - 15:30', '<b>门外 Canyon Diner 外带热饭</b>：园内 Lodge、餐厅与 Sunrise Point 商店冬季关闭，普通宠物也不能进餐厅堂食；在公园门外 Ruby\'s Inn 旁的 <b>Canyon Diner（冬季 11:30-19:00）</b>由同伴进店买热汉堡/披萨外带一起吃（忘带防滑鞋套可在游客中心买或在 Ruby\'s Inn 租）。'],
+      ['15:30 - 17:00', '<b>15:30 准时下山回 Kanab</b>：趁日落（17:22）前下山避开傍晚高原暗冰（Belly of the Dragon 默认跳过），约 17:00 回到 <b>Kanab 镇中心</b>吃热晚饭休整。'],
     ],
     drive: '往返约 165 英里 · 含山路车程约 3.25-3.75 小时',
     stay: 'Kanab 镇中心住宿 · 第 3 晚',
-    charge: '园内餐厅冬季关闭，门外 Ruby\'s Inn 可吃热饭与租冰爪',
-    risk: 'Navajo Loop（Wall Street 段冬季常封）很滑且禁带狗，不下谷底；若 12/30 布莱斯大雾或封路，优先与 12/29 对调，或改低海拔 Page 线'
+    charge: '白天约 -2°C 到 1°C（风寒 -7°C 到 -3°C）· 门外 Canyon Diner 11:30-19:00 可外带热饭',
+    risk: '12/30 预报多云并有约 30% 小雪，车场与铺装面也可能结冰，防滑鞋套必带、短毛/小型犬备保暖衣；若大雾看不见石林，优先缩减红峡谷与 Inspiration Point 保住 Bryce Point / Sunset Point'
   },
   {
     date: '12.31',
@@ -270,12 +271,12 @@ window.TRIP_DATA = {
     eyebrow: '00 / 冬季路况与带狗权限',
     titleHtml: '天气、鞋服与<br><em>各公园带狗权限</em>',
     paragraphs: [
-      '12 月底犹他偏干冷，海拔温差大：Moab 与 Kanab 白天约 3°C-10°C（早晚零下），峡谷地与死马点台地约 1,800 米风大偏冷，布莱斯海拔 2,400-2,770 米早晚可达 -10°C、正午 2°C-6°C 且路面易结冰。不用买专业重装登山靴，防水防滑徒步鞋 + 简易橡胶冰爪鞋套（Yaktrax / Microspikes）就够走完所有平路观景台。',
+      '12 月底犹他偏干冷，海拔温差大：Moab 与 Kanab 白天约 3°C-10°C（早晚零下），峡谷地与死马点台地约 1,800 米风大偏冷，布莱斯海拔 2,400-2,770 米早晚可达 -10°C、白天约 -2°C 到 1°C（风寒更低）且路面易结冰。不用买专业重装登山靴，防水防滑徒步鞋 + 简易橡胶冰爪鞋套（Yaktrax / Microspikes）就够走完所有平路观景台。',
       '全线按每天 10:00 从容出发排程，7 天约 1,410 英里（纯开车约 24 小时），12/28 纯转场不绕远路、12/31 早下午即到 Vegas 午休，节奏宽松不赶夜路。'
     ],
     cards: [
-      { icon: '🐾', num: '01 / 🐾 可带狗区域', title: '指定步道与顺路州立公园', body: '死马点（户外/步道，12/27 与峡谷地同路）、锡安 Pa\'rus Trail 柏油步道、红峡谷、布莱斯 Sunset↔Sunrise 柏油边道、珊瑚粉红沙丘（户外/沙丘，12/31 顺路）、Moab UT-128 河谷公路。', chip: '牵绳 ≤ 6 ft (1.8m)' },
-      { icon: '🚫', num: '02 / 🚫 不可带狗区域', title: '国家公园步道、观景台与接驳车', body: '拱门（全部步道与观景台）、峡谷地 Island in the Sky（全部步道与观景台）、锡安假日接驳车及主峡谷其余步道、布莱斯下谷步道（Navajo Loop）。', chip: '提前做好安置' },
+      { icon: '🐾', num: '01 / 🐾 可带狗区域', title: '指定步道与顺路州立公园', body: '死马点（户外/步道，12/27 与峡谷地同路）、锡安 Pa\'rus Trail 柏油步道、红峡谷（国家森林可走 Hoodoo/Pink Ledges 进石林）、布莱斯四大铺装观景台与 Sunset↔Sunrise 柏油边道、珊瑚粉红沙丘（户外/沙丘，12/31 顺路）、Moab UT-128 河谷公路。', chip: '牵绳 ≤ 6 ft (1.8m)' },
+      { icon: '🚫', num: '02 / 🚫 不可带狗区域', title: '国家公园步道、观景台与接驳车', body: '拱门（全部步道与观景台）、峡谷地 Island in the Sky（全部步道与观景台）、锡安假日接驳车及主峡谷其余步道、布莱斯下谷土路步道（Navajo Loop / Queen\'s Garden 等）与建筑内。', chip: '提前做好安置' },
       { icon: '❄', num: '03 / 冬季路况与对调', title: '防滑鞋 · 暗冰 · 天气互换', body: 'Moab 17:02 / Kanab 17:21 日落；遇雪或大雾可把 12/26↔27、12/29↔30 整天对调；12/28 走 I-70/Salina/US-89 清雪主干道，绝不走 9,600 ft 的 Boulder Mountain（UT-12）。', chip: '防水鞋 + 简易冰爪' }
     ],
     notice: {
@@ -375,24 +376,24 @@ window.TRIP_DATA = {
       },
       {
         name: '布莱斯国家公园与红峡谷 · Bryce & Red Canyon',
-        kicker: '12.30 · 10:00-15:45 · 🐾 Rim 柏油道可带狗',
+        kicker: '12.30 · 10:00-15:30 · 🐾 全程带狗（红峡谷进石林 + 布莱斯铺装观景台）',
         region: 'kanab',
         guideId: 'bryce-canyon',
-        desc: '12/30 从 Kanab 往返布莱斯：10:00 出发刚好避开早间 -10°C 严寒，红峡谷短停 15 分钟看红岩隧道，正午最暖时段抓 Sunset↔Sunrise 与 Bryce Point 两视角。',
+        desc: '12/30 前一天锡安爬完山后的轻松恢复日：先在红峡谷国家森林带狗走短步道钻进石林脚下仰看，再进布莱斯看四大核心观景台与 Sunset↔Sunrise 柏油边道，顺领 B.A.R.K. Ranger 彩蛋、门外 Canyon Diner 外带热饭后 15:30 下山。',
         rating: '★★★★★',
-        duration: '11:45-14:45 (布莱斯 3h)',
-        weather: '高海拔严寒 -10°C 到 6°C · 常有雪',
+        duration: '11:15-15:30 (两园含外带热饭约 4h)',
+        weather: '多云偶小雪 · -2°C 到 1°C（风寒 -7°C）',
         photo: 'assets/bryce-snow-hoodoos.jpg',
         caption: '布莱斯峡谷国家公园 · 冬季雪中石林',
         mapQuery: 'Sunset Point, Bryce Canyon National Park, UT',
         copyAddress: 'Bryce Canyon National Park, UT 84764',
         brief: [
-          ['🐾 两大主力视角', '近看牵狗走 Sunset ↔ Sunrise 柏油 Rim Trail（45-60m，🐾 可带狗），全景开车停 Bryce Point（25-35m）；Inspiration Point（背阴易冰）视冰况选停，不绕南段 Natural Bridge。'],
-          ['冰爪、热食与下山时间', '下谷 Navajo Loop 禁狗且极滑不走；园内 Lodge 冬季关，门外 Ruby\'s Inn 有热饭也可租冰爪；最晚 15:45 下山避开傍晚暗冰。'],
-          ['天气对调规则', '若 12/30 布莱斯预报大雾或降雪而 12/29 晴朗，直接与 12/29 锡安整天对调。']
+          ['🐾 红峡谷进石林 + 布莱斯俯瞰互补', '布莱斯下谷土路全部禁狗，正好先在红峡谷走免费的 Hoodoo Trail + Pink Ledges（约 0.8 km / 25-35m，🐾 国家森林可牵狗）近看石林，再进布莱斯俯瞰 Bryce Point / Inspiration Point（仅下方铺装台）/ Sunset ↔ Sunrise 柏油道，跳过多开 48 km 的南线 Rainbow Point。'],
+          ['保暖、防滑与门外外带热饭', '白天仅 -2°C 到 1°C、风寒低至 -7°C，防风羽绒、帽子手套、简易冰爪与短毛犬保暖衣都备好；Inspiration Point 洗手间和园内 Lodge 冬季关闭，门外 Ruby\'s Inn 旁 Canyon Diner（11:30-19:00）支持外带热饭。'],
+          ['B.A.R.K. Ranger 与下山时间', '14:15 停游客中心上厕所并由同伴进门询问 B.A.R.K. Ranger 彩蛋（狗在门外等）；多云寒冷不等日落，15:30 准时下山避开高原暗冰。']
         ],
         footLeft: 'Day 6 · Kanab 往返',
-        footRight: '🐾 Rim 柏油道可带狗'
+        footRight: '🐾 全程带狗 · 四大观景台'
       },
       {
         name: '珊瑚粉红沙丘 · Coral Pink Sand Dunes（12/31 可选顺路）',
@@ -467,14 +468,14 @@ window.TRIP_DATA = {
           '峡谷地 Shafer Trail / White Rim 悬崖土路，以及 Aztec Butte / White Rim Overlook / 结冰 Whale Rock（冬季易滑、攀爬或重复，优先留给 Upheaval Dome）',
           '锡安 Angels Landing 铁链段（需抽签）、The Narrows 冬季冰河涉水（需干式防水服）与 Watchman Trail（近期封闭）',
           '拱门 Devils Garden 深段 Double O Arch（冬季陡坡与窄岩脊易滑，额外耗时耗力；Delicate Arch 路面干爽则下午走）',
-          '布莱斯 Navajo Loop 下谷步道（Wall Street 段冬季常封 + 极滑 + 🚫 禁带狗）',
-          'Belly of the Dragon 与布莱斯南段 Natural Bridge（土路/绕路性价比低）',
+          '布莱斯下谷步道 Navajo Loop / Queen\'s Garden（Wall Street 与 Bryce Point 连接段冬季封闭 + 泥泞结冰 + 🚫 禁带狗）',
+          '布莱斯南线 18 英里 Rainbow Point / Natural Bridge 与 Belly of the Dragon（多开 48 km 且冬季雪后易封，收益低于核心圆形剧场）',
           '下雪时的 Scenic Byway 12（Boulder Mountain 海拔 9,600 ft 易积雪封路）'
         ],
         droppedNote: '紧扣四大国家公园主线，每天 10:00 从容出发、不绕远路不赶夜路，顺路串联两个同方向可带狗州立公园。',
         considerations: [
           ['天气变化怎么对调', '12/26 拱门与 12/27 峡谷地可互换，高台地结冰改走低海拔 UT-128 河谷（🐾）；12/28 走 I-70/Salina/US-89 清雪主干道直达；12/29 锡安与 12/30 布莱斯可整天对调（优先把晴天留给高海拔布莱斯）；布莱斯封路则改低海拔 Page 线。'],
-          ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-128/UT-279 河谷、锡安 Pa\'rus Trail 柏油步道、红峡谷、布莱斯 Sunset↔Sunrise 柏油道、珊瑚粉红沙丘（户外/沙丘）；🚫 不可带狗：拱门全部步道/观景台、峡谷地全部步道/观景台、锡安假日接驳车及主峡谷其余步道、布莱斯下谷步道。'],
+          ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-128/UT-279 河谷、红峡谷（国家森林可走 Hoodoo/Pink Ledges 进石林）、布莱斯四大铺装观景台与 Sunset↔Sunrise 柏油道、珊瑚粉红沙丘（户外/沙丘）；🚫 不可带狗：拱门全部步道/观景台、峡谷地全部步道/观景台、锡安假日接驳车及主峡谷其余步道、布莱斯下谷土路与园内建筑。'],
           ['加油与车内补给', '12/25 进 I-70 前在 Salina 必加满油（往东 104 mi 无沿线补给）；拱门步道口与峡谷地观景台均无饮水无餐饮（峡谷地仅游客中心 9:00-16:00 有水），随车常备干粮和每人 2 升水。']
         ]
       },
@@ -581,8 +582,8 @@ window.TRIP_DATA = {
       'Canyonlands NP': '12/27 · 🚫 步道与观景台禁带狗 · Island in the Sky + Upheaval Dome 短徒步',
       'Dead Horse Point': '12/27 同路日落 · 🐾 户外与步道可带狗 · 15:55-17:10 (17:04 日落)',
       'Kanab': '连住 3 晚基地 · 12/29 锡安往返、12/30 布莱斯往返',
-      'Zion NP': '12/29 不带狗 · 09:15 出发 · 接驳车入谷走 Scout Lookout + Riverside Walk',
-      'Bryce Canyon NP': '12/30 · 🐾 Sunset↔Sunrise 柏油 Rim 与 Bryce Point（🚫 下谷禁带狗）',
+      'Zion NP': '12/29 不带狗 · 09:00 出发 · 接驳车入谷走 Scout Lookout + Riverside Walk',
+      'Bryce Canyon NP': '12/30 · 🐾 全程带狗：红峡谷 Hoodoo/Pink Ledges 进石林 + 布莱斯四大铺装观景台、Sunset↔Sunrise 柏油道与 B.A.R.K. Ranger',
       'Coral Pink Dunes': '12/31 返程可选顺路 · 🐾 户外与沙丘可带狗（仅多绕 15-20m）'
     },
     routeLegs: {
@@ -592,7 +593,7 @@ window.TRIP_DATA = {
         ['Moab', 'Canyonlands NP', '坐车 3-3.5h · 117 mi', '12/27 🚫 峡谷地（含 Upheaval Dome）+ 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Upheaval+Dome+Trailhead,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 11:00 前退房走 I-70/Salina/US-89 直达（不绕哥布林谷）', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
         ['Kanab', 'Zion NP', '往返 2.25-2.5h · 85 mi', '12/29 锡安不带狗：东线隧道 + Scout Lookout + Riverside Walk', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
-        ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 布莱斯往返：红峡谷短停 + 🐾 Rim 柏油道', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
+        ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 🐾 红峡谷带狗进石林 + 布莱斯四大观景台 + Canyon Diner 外带热饭', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Bryce+Point,+Bryce+Canyon+National+Park,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
         ['Kanab', 'Las Vegas (LAS)', '约 3.5h · 200 mi', '12/31 走 AZ-389 回 Vegas 午休跨年（可选顺路 🐾 粉红沙丘）', 'Kanab,+UT/Colorado+City,+AZ/Las+Vegas,+NV']
       ],
       v2: [
@@ -657,7 +658,7 @@ window.TRIP_DATA = {
       { label: '峡谷地 Island in the Sky 游客中心', value: 'Island in the Sky Visitor Center, Moab, UT', sub: '12/27 · 🚫 步道与观景台禁带狗 · 9:00-16:00 唯一补水点', navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT' },
       { label: 'Kanab 镇中心', value: 'Center St, Kanab, UT 84741', sub: '12/29 锡安与 12/30 布莱斯中转基地', navQuery: 'Downtown Kanab, Center St, Kanab, UT' },
       { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '12/29 不带狗 · 满位停 Springdale 坐橙线转绿线 · 末班出谷 17:45', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' },
-      { label: '布莱斯 Sunset Point', value: 'Sunset Point, Bryce Canyon National Park, UT', sub: '12/30 · 🐾 柏油 Rim 边道可带狗 · 门外 Ruby\'s Inn 有热食与冰爪', navQuery: 'Sunset Point, Bryce Canyon National Park, UT' }
+      { label: '布莱斯 Sunset Point', value: 'Sunset Point, Bryce Canyon National Park, UT', sub: '12/30 · 🐾 四大铺装观景台与柏油 Rim 可带狗 · 门外 Canyon Diner 外带热饭', navQuery: 'Sunset Point, Bryce Canyon National Park, UT' }
     ],
     progressTitle: '行程进度',
     progressHint: '完成一项点一下打钩',
@@ -667,7 +668,7 @@ window.TRIP_DATA = {
       { id: 'u4', name: '峡谷地（🚫）+ 同路死马点日落（🐾）', target: '12/27 · Moab' },
       { id: 'u5', name: 'Moab → I-70/US-89 直达 Kanab', target: '12/28 · 319 mi' },
       { id: 'u6', name: '锡安主峡谷（Scout Lookout + Riverside Walk）', target: '12/29 · Kanab' },
-      { id: 'u7', name: '红峡谷短停 + 布莱斯（🐾 Rim · Kanab 往返）', target: '12/30 · Kanab' },
+      { id: 'u7', name: '红峡谷进石林 + 布莱斯四大观景台（🐾 全程带狗）', target: '12/30 · Kanab' },
       { id: 'u8', name: 'Kanab → Las Vegas（可选顺路粉红沙丘 🐾）', target: '12/31 · 200 mi' }
     ],
     checklistTitle: '出发检查',
@@ -811,6 +812,18 @@ window.TRIP_DATA = {
         ]
       },
       {
+        match: '15:30 准时下山回 Kanab',
+        nav: 'Downtown Kanab, Center St, Kanab, UT',
+        tips: []
+      },
+      {
+        match: '动态加停 Big Bend',
+        nav: 'Downtown Kanab, Center St, Kanab, UT',
+        tips: [
+          ['Big Bend 机位与晚饭', '8 号站 Big Bend 仅下山方向停靠，可从谷底同时拍到刚爬过的 Angels Landing、Great White Throne 与维京河；穿山隧道普通小车 24 小时开放，饿了可先在 Springdale 吃热饭（Wild Thyme Bistro、Spotted Dog）再回 Kanab。']
+        ]
+      },
+      {
         match: 'Riverside Walk',
         nav: 'Temple of Sinawava, Zion National Park, UT',
         tips: [
@@ -818,38 +831,33 @@ window.TRIP_DATA = {
         ]
       },
       {
-        match: '回 <b>Kanab 镇中心</b>',
-        nav: 'Downtown Kanab, Center St, Kanab, UT',
-        tips: [
-          ['Big Bend 机位与晚饭', '8 号站 Big Bend 仅下山方向停靠，可从谷底同时拍到刚爬过的 Angels Landing、Great White Throne 与维京河；穿山隧道普通小车 24 小时开放，饿了可先在 Springdale 吃热饭（Wild Thyme Bistro、Spotted Dog）再回 Kanab。']
-        ]
-      },
-      {
         match: 'Red Canyon',
         nav: 'Red Canyon Visitor Center, UT-12, Panguitch, UT',
         tips: [
-          ['暗冰提醒', '红岩隧道内外温差大，背阴路面常有暗冰注意控速。']
+          ['冬季清雪与暗冰', '红峡谷属 Dixie 国家森林，牵绳可进土路石林；游客中心与洗手间冬季关闭，若车场未清雪或步道泥泞结冰，直接改路边拍照穿红岩隧道，隧道内外温差大注意暗冰。']
         ]
       },
       {
         match: 'Bryce Canyon NP',
-        nav: 'Sunset Point, Bryce Canyon National Park, UT',
+        nav: 'Bryce Point, Bryce Canyon National Park, UT',
         guideId: 'bryce-canyon',
         tips: [
-          ['高海拔防寒与洗手间', '海拔 2,400-2,770m 正午仅 2-6°C，背阴常有踩实冰雪，穿防滑鞋或套简易冰爪；Inspiration Point 洗手间冬季关闭，先在游客中心或 Sunset Point 上厕所。']
+          ['洗手间与带狗红线', 'Inspiration Point 洗手间冬季关闭（先在游客中心或 Sunset Point 上厕所）；带狗仅限铺装观景台，勿走 Inspiration 上方土路，且 Inspiration 到 Bryce Point 之间的 Rim 步道冬季封闭。']
         ]
       },
       {
-        match: "Ruby's Inn",
-        nav: "Best Western Plus Ruby's Inn, Bryce Canyon City, UT",
+        match: 'B.A.R.K. Ranger',
+        nav: 'Sunset Point, Bryce Canyon National Park, UT',
         tips: [
-          ['租冰爪与下山', 'Ruby\'s Inn 旁 Winter Adventure Center 可租冰爪；日落后高原融雪极易结暗冰，15:45 前动身下山。']
+          ['下谷禁狗与光线', '所有未铺装下谷步道（含冬季封闭的 Wall Street 与 Bryce 连接段）均禁带狗（抱着也不行）；Sunrise 与 Sunset Point 中午光线一样出片，多云寒冷不必留到日落。']
         ]
       },
       {
-        match: '回 Kanab 吃',
-        nav: 'Downtown Kanab, Center St, Kanab, UT',
-        tips: []
+        match: 'Canyon Diner',
+        nav: 'Canyon Diner, 25 North Main Street, Bryce Canyon City, UT',
+        tips: [
+          ['外带热饭与租冰爪', 'Canyon Diner 支持线上下单外带（同伴在车旁陪狗）；旁边 Ruby\'s Inn Winter Adventure Center 可租冰爪，游客中心书店也有简易防滑鞋套。']
+        ]
       },
       {
         match: 'Kanab 退房出发',
@@ -1139,25 +1147,25 @@ window.TRIP_DATA = {
 
     'bryce-canyon': {
       id: 'bryce-canyon',
-      title: '布莱斯国家公园',
-      subtitle: 'Bryce Canyon National Park',
-      kicker: '12/30 Kanab 往返主力 · 🐾 Sunset↔Sunrise 柏油道可带狗',
+      title: '布莱斯国家公园与红峡谷',
+      subtitle: 'Bryce Canyon NP & Red Canyon · 🐾 全程带狗版',
+      kicker: '12/30 Kanab 往返 · 红峡谷进石林 + 布莱斯四大观景台',
       photo: 'assets/bryce-snow-hoodoos.jpg',
       caption: '布莱斯峡谷 · 冬季白雪和橘红色石林',
-      navQuery: 'Sunset Point, Bryce Canyon National Park, UT',
+      navQuery: 'Bryce Point, Bryce Canyon National Park, UT',
       copyAddress: 'Bryce Canyon National Park, UT 84764',
-      summary: '全世界石柱（Hoodoos）最密集的公园，12 月白雪配橘红岩柱和蓝天对比度很高，比夏天更特别。12/30 上午 10:00 从 Kanab 出发刚好避开早间严寒，正午最暖时段玩 2.5-3 小时，抓两大视角即可。',
-      teaser: '石林冻融成因、派尤特原住民传说与拓荒者趣闻',
+      summary: '全世界石柱（Hoodoos）最密集的地方。由于布莱斯下谷土路全部禁带狗，12/30 改成“红峡谷带狗走进石林脚下 + 布莱斯高处俯瞰四大观景台”的互补组合，前一天刚爬完锡安，今天 10:00 出发轻松恢复，15:30 准时下山。',
+      teaser: '石林冻融成因、派尤特传说、为什么 Natural Bridge 其实是拱门',
       factsStrip: [
-        ['宠物权限', '🐾 日落↔日出点柏油道'],
-        ['12 月气温', '早晚 -10°C · 正午约 2-6°C'],
-        ['冰爪与热食', '门外 Ruby\'s Inn 可租可吃']
+        ['宠物权限', '🐾 红峡谷可进石林 · 布莱斯限铺装面'],
+        ['12/30 预报', '多云偶小雪 · -2°C 到 1°C (风寒 -7°C)'],
+        ['热饭与冰爪', '门外 Canyon Diner 外带 · Ruby\'s Inn 可租']
       ],
       quickTips: [
-        ['🐾 两大视角最不重复（约 2.5-3h）', '上午 10:00 从 Kanab 出发、红峡谷短停 15 分钟后，11:45 进园抓两个最不同的视角：先停 Sunset Point 牵狗走 Sunset ↔ Sunrise 柏油 Rim Trail（往返 1 英里，45-60m 近看石柱细节），再开车去 Bryce Point（25-35m 俯瞰整个露天剧场大尺度）。Inspiration Point（15-20m，背阴易结冰）视结冰和兴致决定，不往南跑 Natural Bridge。'],
-        ['冰爪、结冰段与洗手间', '海拔 2,400-2,770 米，背阴处常有踩实的冰雪（尤其 Inspiration Point 洗手间冬季关闭且有一段背阴冰路，先在游客中心或 Sunset Point 上厕所）。穿防水防滑鞋 + 备冰爪；忘带的话，公园门外 Ruby\'s Inn Winter Adventure Center 可租冰爪，游客中心也卖简易防滑鞋套。'],
-        ['保暖、吃饭与不下谷', '早晚常到 -10°C、正午约 2-6°C，羽绒服、帽子、手套、暖宝宝带齐。园内 Bryce Canyon Lodge 与餐厅冬季关闭（General Store 营业不保证），最稳妥是自带干粮或出园去门外 Ruby\'s Inn 吃热饭。下谷步道 Navajo Loop（其中 Wall Street 段冬季常因落石积雪封路）既滑又 🚫 禁带狗，本次不走。'],
-        ['下山时间与大雾对调', '太阳落山后高原路面融雪很快结暗冰，建议最晚 15:45 下山直接回 Kanab（Belly of the Dragon 默认跳过）；如果 12/30 预报大雾或降雪看不见石林，提前与 12/29 锡安整天对调。']
+        ['🐾 先去红峡谷把“走进石林”补齐（11:15-11:50）', '布莱斯下谷全部禁狗，但进园前 20 分钟路过的红峡谷（Red Canyon）属 Dixie 国家森林，牵 6 ft 绳即可走免费的 Hoodoo Trail + Pink Ledges 小环线（约 0.8 km / 25-35m）近距离钻到红岩石柱脚下。注意冬季游客中心与洗手间关闭，若车场未清雪或步道泥泞结冰，改路边短停 15m 穿红岩隧道。'],
+        ['🐾 布莱斯四大核心观景台全收（12:15-14:35）', '依次开车停 Bryce Point（20-30m，完整圆形剧场全景，风大）→ Inspiration Point（15-25m，近中远三层石林层次最强；带狗仅限下方铺装台，不走上方结冰土路）→ Sunset Point 牵狗走柏油 Rim Trail 往返 Sunrise Point（1.6 km / 45-60m，看雷神之锤与寂静之城）→ 14:15 停 Visitor Center 上厕所并由同伴进门领 B.A.R.K. Ranger 彩蛋（狗在门外等）。跳过多开 48 km 且冬季雪后易封的南线 Rainbow Point。'],
+        ['官方宠物红线与冬季封闭（已核实）', '布莱斯全园仅允许牵 6 ft 绳宠物停留在铺装面（除 Piracy Point 外的铺装观景台、Sunset↔Sunrise 柏油 Rim、铺装共享道及停车场）；所有未铺装下谷步道（Queen\'s Garden / Navajo Loop / Peekaboo 等）严禁宠物，抱着也不行。冬季 Wall Street、Bryce Point 下谷连接段以及 Inspiration↔Bryce Point 之间的 Rim 步道均封闭。'],
+        ['防寒防滑、外带热饭与 15:30 下山', '12/30 白天仅 -2°C 到 1°C、风寒低至 -7°C，防风羽绒、帽子手套、简易冰爪与短毛/小型犬保暖衣都备齐；园内 Lodge、餐厅、Sunrise Point 商店及 Inspiration Point 洗手间冬季均关闭，14:45 出园去门外 Ruby\'s Inn 旁 Canyon Diner（11:30-19:00）由同伴外带热汉堡/披萨一起吃，多云寒冷不等日落，15:30 准时下山避暗冰。']
       ],
       sections: [
         {
@@ -1178,9 +1186,14 @@ window.TRIP_DATA = {
           body: '公园以 1875 年在此放牛的苏格兰拓荒者 Ebenezer Bryce 命名。他对这片石林最出名的评价是一句吐槽：“在这地方丢了一头牛，找起来真要命（It\'s a hell of a place to lose a cow）。”'
         },
         {
+          tag: '冷知识',
+          title: 'Sunset / Sunrise 并不是只能在日出日落看，Natural Bridge 其实也不是桥',
+          body: 'NPS 官方专门说明，Sunrise Point 和 Sunset Point 的名字只是当年随便起的，中午顺光看石林照样出片；而南线的 Natural Bridge 其实是雨水侵蚀形成的天然拱门（Arch）而非河流冲出的天然桥，前面已经逛过拱门国家公园的话，跳过南线一点都不亏。'
+        },
+        {
           tag: '宠物',
-          title: '游客中心可以问 Bark Ranger 狗狗护林员徽章',
-          body: '布莱斯官方有 B.A.R.K. Ranger 项目（人进游客中心问就行，狗在门外等），遵守 6 英尺牵引绳、清理粪便、不离柏油区就能合规带狗逛。'
+          title: '游客中心可以领官方 B.A.R.K. Ranger 彩蛋',
+          body: '布莱斯官方有 B.A.R.K. Ranger 狗狗护林员项目（同伴进游客中心前台询问即可，狗在门外等），宣读宠物守则能给狗狗领小零食，也能顺手买一枚官方徽章留纪念。'
         }
       ]
     },
