@@ -69,18 +69,18 @@ const UTAH_CORE_DAYS = [
     date: '12.29',
     weekday: '周二 · 第 5 天',
     title: '锡安国家公园 · Scout Lookout 俯瞰 + Riverside Walk 谷底（不带狗）',
-    body: '不带狗、不用 07:00 早起，也不专门耗时间坐下吃午饭：09:00-09:15 从容出发，游客中心兜一圈找空位，满位直接停 Springdale 坐免费接驳车进谷。先爬 Scout Lookout 俯瞰全峡谷（免抽签，山顶啃干粮），下午平走 Riverside Walk 放松，16:45 前坐上出谷车、傍晚开夜路回 Kanab。',
+    body: '锁定 09:00 准时出发（不拖过 09:15），留足 75 分钟给圣诞周停车和接驳车排队：上午先爬 Scout Lookout 俯瞰大峡谷（免抽签，山顶啃干粮），下午平走 Riverside Walk 放松，回程按离开 9 号站的时间动态决定是否加停 Big Bend 或 Weeping Rock，傍晚开夜路回 Kanab。',
     steps: [
-      ['09:00 - 10:25', '09:00-09:15 带齐三明治/能量棒与每人 2L 饮水从 Kanab 出发，走 US-89 → UT-9 东门进<b>锡安国家公园（Zion NP）</b>：<b>棋盘山（Checkerboard Mesa）</b>趁早间阳光停 10m，东线岩壁留意<b>沙漠大角羊</b>，穿过 1.1 英里<b>锡安-卡梅尔穿山隧道</b>下到谷底。'],
-      ['10:25 - 11:15', '<b>停车 + 接驳车进谷</b>：先绕<b>游客中心停车场</b>一圈找早起离场空位，满位绝不死等，直接开 5 分钟停 <b>Springdale 镇付费车位（Zone A $25 / Zone B $20）</b>，坐免费橙线转园内免费绿线（<b>1 号站 → 6 号站 The Grotto</b>，约 25m）。'],
-      ['11:15 - 14:30', '<b>【今日主菜 · 俯瞰大峡谷】</b>从 6 号站过桥沿 West Rim Trail 爬 <b>Scout Lookout（往返约 6-7 km / 爬升 305 m / 约 3-3.25h，免抽签）</b>：经清凉的 Refrigerator Canyon 与 21 道发卡弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看全景与加州神鹫，<b>到顶原路折返（不进抽签铁链段）</b>。', true],
-      ['14:50 - 16:15', '<b>【谷底仰望绝壁 · 平路放松】</b>坐绿线从 <b>6 号站 → 9 号站 Temple of Sinawava（15m）</b>，走全程平缓柏油的 <b>Riverside Walk（往返 3.5 km / 1h15m）</b>沿维京河直抵 The Narrows 入口折返（冬季不下水）。若 16:00 前走完，回程可顺停 <b>8 号站 Big Bend（10m，仅下山方向停靠）</b>。', true],
-      ['16:45 - 18:45', '<b>赶末班出谷 + 夜路回 Kanab</b>：务必 <b>16:45-17:00 前</b>从 9 号站坐上出谷绿线（9 号站末班 17:45，停 Springdale 还要赶 18:00 橙线末班回镇）。取车后可在 Springdale 吃热饭，或直接穿隧道开夜路约 1 小时返回 <b>Kanab 镇中心</b>。'],
+      ['09:00 - 10:15', '<b>09:00 准时出发</b>（带齐三明治/能量棒与每人 2L 水，不专门坐下吃午饭），走 US-89 → UT-9 东门进<b>锡安国家公园（Zion NP）</b>：<b>棋盘山（Checkerboard Mesa）</b>停 10m 拍照，东线岩壁留意沙漠大角羊，穿过 1.1 英里<b>穿山隧道</b>下到谷底。'],
+      ['10:15 - 11:30', '<b>停车 + 换乘接驳车（预留 75m）</b>：圣诞周上午为排队高峰，路边电子牌若已显示游客中心满位，直接跳过别绕圈，开 5 分钟停 <b>Springdale 付费车位（Zone A $25 / Zone B $20）</b>，坐免费橙线到南门转园内免费绿线（<b>1 号站 → 6 号站 The Grotto</b>）。'],
+      ['11:30 - 14:45', '<b>【今日主菜 · 俯瞰大峡谷】</b>从 6 号站过桥走 West Rim Trail 爬 <b>Scout Lookout（往返约 6-7 km / 爬升 305 m / 约 3-3.25h，免抽签）</b>：经 Refrigerator Canyon 与 21 连弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看全景与加州神鹫，<b>到顶原路折返（不进抽签铁链段）</b>。', true],
+      ['15:05 - 16:20', '<b>【谷底仰望绝壁 · 弹性平路】</b>坐绿线 <b>6 号站 → 9 号站 Temple of Sinawava（约 20m）</b>，平走柏油的 <b>Riverside Walk（往返 3.5 km / 75m）</b>直抵 The Narrows 入口折返（若上午排队耗时多，可按剩余时间适当缩短折返）。', true],
+      ['16:20 - 18:45', '<b>动态加停 Big Bend + 赶末班出谷回 Kanab</b>：按走完 Riverside Walk 回到 9 号站的时间灵活加点（<b>15:30 前</b>可停 8 号站 Big Bend + 7 号站 Weeping Rock；<b>15:30-16:20</b> 优先停 <b>Big Bend</b> 仰望刚爬过的 Angels Landing；<b>16:25 后</b>直出不加点，确保稳赶 17:45 绿线与 18:00 橙线末班）。取车后在 Springdale 吃热饭或直接穿隧道开夜路回 <b>Kanab 镇中心</b>。'],
     ],
     drive: '往返自驾约 85 英里（2.25-2.5h）+ 园内接驳车约 1.5h',
     stay: 'Kanab 镇中心住宿 · 第 2 晚',
     charge: '绿线末班出谷 17:45 · Springdale 橙线末班 18:00（镇上停车 Zone A $25 / B $20）',
-    risk: 'Walter\'s Wiggles 21 连弯背阴处冬季易有残冰，遇连续冰面无冰爪果断折返；若不想爬 305m 陡坡，上午进园改走隧道东口 Canyon Overlook（1.6 km / 1h）+ 下午 Riverside Walk + Weeping Rock'
+    risk: 'Walter\'s Wiggles 21 连弯背阴处冬季易有残冰，遇连续冰面无冰爪果断折返；若不想爬 305m 陡坡，上午进园改走隧道东口 Canyon Overlook（1.6 km / 1h）+ 下午 Riverside Walk + Big Bend'
   },
   {
     date: '12.30',
@@ -349,21 +349,21 @@ window.TRIP_DATA = {
       },
       {
         name: '锡安国家公园 · Zion NP',
-        kicker: '12.29 · 09:15-18:45 · 接驳车入谷 · 不带狗',
+        kicker: '12.29 · 09:00-18:45 · 接驳车入谷 · 不带狗',
         region: 'kanab',
         guideId: 'zion-np',
-        desc: '12/29 不带狗整天深入锡安主峡谷：09:15 从容出发、东线看棋盘山穿隧道，坐接驳车先爬 Scout Lookout（免抽签俯瞰大峡谷），下午走平缓的 Riverside Walk 放松，傍晚出谷夜路回 Kanab。',
+        desc: '12/29 不带狗整天深入锡安：锁定 09:00 出发并给停车换乘留足 75 分钟，先爬 Scout Lookout 俯瞰大峡谷，下午平走 Riverside Walk，返程按时间动态加停 Big Bend（仰望刚爬过的山）或 Weeping Rock。',
         rating: '★★★★★',
-        duration: '园内约 6h · 16:45 坐车出谷',
+        duration: '09:00 出发 · 园内约 6h',
         weather: '晴朗少云 · 谷底 7-14°C，早晚偏凉',
         photo: 'assets/zion-winter-canyon.jpg',
         caption: '锡安国家公园 · 维京河与冬季峡谷',
         mapQuery: 'Zion Canyon Visitor Center, Springdale, UT',
         copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
         brief: [
-          ['停车与接驳车红线', '游客中心满位别死耗，直接停 Springdale Zone A/B（$20-$25）坐免费橙线转绿线；绿线 9 号站末班出谷 17:45，橙线回镇末班 18:00，务必 16:45 前上出谷车。'],
-          ['上下午经典互补组合', '6 号站先爬 Scout Lookout（往返 6-7 km / +305m / 3-3.25h，山顶啃干粮不进抽签铁链段），9 号站再平走 Riverside Walk（3.5 km / 1h15m），有余量返程停 8 号站 Big Bend。'],
-          ['结冰或轻松替代方案', '若 Walter\'s Wiggles 连续结冰或不想爬陡坡，进园时先走隧道东口 Canyon Overlook（1.6 km / +50m / 1h），再进谷走 Riverside Walk + Weeping Rock。']
+          ['停车与 75 分钟换乘缓冲', '路边电子牌若显示游客中心满位，直接停 Springdale（Zone A $25 / Zone B $20）坐免费橙线转绿线；绿线末班出谷 17:45，橙线回镇末班 18:00。'],
+          ['两条主力 + 动态加点', '6 号站先爬 Scout Lookout（11:30-14:45，免抽签），9 号站再平走 Riverside Walk（弹性折返）。回程 15:30 前可停 Big Bend + Weeping Rock，15:30-16:20 优先停 8 号站 Big Bend 拍全景，16:25 后直出。'],
+          ['结冰或轻松替代方案', '若 Walter\'s Wiggles 连续结冰或不想爬陡坡，上午进园先停隧道东口走 Canyon Overlook（1.6 km / +50m / 1h），再进谷走 Riverside Walk + Big Bend。']
         ],
         footLeft: 'Day 5 · Kanab 往返',
         footRight: 'Scout Lookout + Riverside Walk'
@@ -792,31 +792,31 @@ window.TRIP_DATA = {
         ]
       },
       {
-        match: 'Springdale 镇付费车位',
+        match: 'Springdale 付费车位',
         nav: 'Zion Canyon Visitor Center, Springdale, UT',
         tips: [
-          ['镇上停车与换乘', 'Springdale 街边按区收费（Zone A $25 / Zone B $20 / Zone C $15），免费橙线每 10-15 分钟一班直达南门步行入口，进门无缝换乘免费绿线。']
+          ['省时换乘', '进南门前留意路边“Parking Full”电子牌，已满就别进游客中心绕圈，直接停 Springdale（Zone A $25 / B $20 / C $15）坐免费橙线（10-15m 一班）到南门转绿线。']
         ]
       },
       {
         match: 'Scout Lookout',
         nav: 'The Grotto Shuttle Stop, Zion National Park, UT',
         tips: [
-          ['发卡弯防滑与折返线', '11:15-14:30 正值最暖时段（8-14°C），但 Walter\'s Wiggles 背阴处仍可能有残冰，遇连续冰面无冰爪果断折返；若 13:00 还没到顶，按体力决定是否提前下撤。6 号站起点有洗手间和饮水补给。']
+          ['发卡弯防滑与折返线', '11:30-14:45 正值全天最暖时段（8-14°C），但 Walter\'s Wiggles 背阴处仍可能有残冰，遇连续冰面无冰爪果断折返；若 13:15 还没到顶，按体力决定是否提前下撤。6 号站起点有洗手间和补水点。']
         ]
       },
       {
         match: 'Riverside Walk',
         nav: 'Temple of Sinawava, Zion National Park, UT',
         tips: [
-          ['顺路加点控制', '若 16:00 前走完 Riverside Walk，返程可顺停 8 号站 Big Bend（10m，仅下山方向停靠）或 7 号站 Weeping Rock（0.4 mi 陡坡，无冰且时间充裕再走），别拖到末班车。']
+          ['弹性控制时间', '全程平坦柏油原路往返，如果上午换乘排队耗时偏长，可按剩余时间走 25-35 分钟即折返，保住返程的 Big Bend 观景与末班车余量。']
         ]
       },
       {
-        match: '返回 <b>Kanab 镇中心</b>',
+        match: '回 <b>Kanab 镇中心</b>',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
         tips: [
-          ['晚饭与夜路提示', '穿山隧道普通小车 24 小时开放；若逛完饿了，可先在 Springdale 吃热饭（Wild Thyme Bistro、Spotted Dog）再回 Kanab，或回 Kanab 主街吃 Rocking V Cafe / Sego。']
+          ['Big Bend 机位与晚饭', '8 号站 Big Bend 仅下山方向停靠，可从谷底同时拍到刚爬过的 Angels Landing、Great White Throne 与维京河；穿山隧道普通小车 24 小时开放，饿了可先在 Springdale 吃热饭（Wild Thyme Bistro、Spotted Dog）再回 Kanab。']
         ]
       },
       {
@@ -1096,10 +1096,10 @@ window.TRIP_DATA = {
         ['轻松备选', 'Canyon Overlook + 谷底短步道']
       ],
       quickTips: [
-        ['09:00-09:15 出发 + 停车换乘', '不用 07:00 硬起：09:00-09:15 从 Kanab 走 UT-9 东门进园，顺停棋盘山 10m 穿隧道到谷底。游客中心兜一圈找早起离场位，满位直接停 Springdale（Zone A $25 / B $20 / C $15）坐免费橙线（10-15m 一班）到南门转园内免费绿线。'],
-        ['主菜：6 号站 Scout Lookout（11:15-14:30）', '往返约 6-7 km、爬升约 305 m（免抽签，3-3.25h）：过桥经清凉的 Refrigerator Canyon 与 21 道发卡弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看峡谷全景，到顶原路折返不进需抽签的铁链段。背阴弯道冬季易有残冰，遇连续冰面无冰爪果断折返。'],
-        ['副菜：9 号站 Riverside Walk（14:50-16:15）', '坐绿线从 6 号站到 9 号站（15m），平走 3.5 km 柏油河畔道直抵 The Narrows 涉水入口折返（冬季不下水）。若 16:00 前走完，返程可顺停 8 号站 Big Bend（10m，仅下山停靠）或 7 号站 Weeping Rock（已于 2025 年 9 月重开，0.4 mi 陡坡，无冰再走）。'],
-        ['末班车红线与轻松替代方案', '务必 16:45-17:00 前从 9 号站坐上出谷绿线（9 号站末班 17:45，停 Springdale 还要赶 18:00 橙线末班回镇）。若不想爬 305m 陡坡，上午进园先停隧道东口走 Canyon Overlook（1.6 km / +50m / 1h，小车场满停东边 1/4 mi 厕所旁车位），下午进谷走 Riverside Walk。']
+        ['09:00 准时出发 + 预留 75m 换乘', '锁定 09:00 从 Kanab 出发（别拖过 09:15），顺停棋盘山 10m 穿隧道到谷底。圣诞周 08:00-12:00 为排队高峰，路边电子牌若已显示游客中心满位直接停 Springdale（Zone A $25 / B $20 / C $15）坐免费橙线转绿线，整套停车+排队+坐车到 6 号站预留 75 分钟（10:15-11:30）。'],
+        ['主菜：6 号站 Scout Lookout（11:30-14:45）', '往返约 6-7 km、爬升约 305 m（免抽签，3-3.25h）：经清凉的 Refrigerator Canyon 与 21 道发卡弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看峡谷全景，到顶原路折返不进需抽签的铁链段。背阴弯道冬季易有残冰，遇连续冰面无冰爪果断折返。'],
+        ['副菜：9 号站 Riverside Walk（15:05-16:20）', '坐绿线从 6 号站到 9 号站（约 20m），平走 3.5 km 柏油河畔道直抵 The Narrows 涉水入口折返（冬季不下水；若上午排队偏久，可灵活提前折返）。'],
+        ['9 号站动态加点表与末班车红线', '按回到 9 号站的时间决定返程：15:30 前可停 8 号站 Big Bend（从谷底仰望刚爬过的 Angels Landing 与 Great White Throne，仅下山停靠）+ 7 号站 Weeping Rock（2025 年 9 月重开，0.4 mi 陡坡，无冰再走）；15:30-16:20 优先停 Big Bend 拍 10-15 分钟；16:25 后直接出谷，确保稳赶 17:45 绿线与 18:00 Springdale 橙线末班。']
       ],
       sections: [
         {
