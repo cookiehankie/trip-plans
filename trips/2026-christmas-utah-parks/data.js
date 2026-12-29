@@ -68,17 +68,19 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.29',
     weekday: '周二 · 第 5 天',
-    title: '锡安国家公园（Kanab 往返 · 🐾 仅 Pa\'rus 可带狗）',
-    body: '按团队日程整天从 Kanab 往返锡安国家公园（单程约 40-50 分钟）。10:00 出发走 UT-9 东门进园，把棋盘山和 1.1 英里穿山隧道当主力体验，下午趁峡谷 16:30 天暗前原路回 Kanab。',
+    title: '锡安国家公园 · Scout Lookout 俯瞰 + Riverside Walk 谷底（不带狗）',
+    body: '不带狗、不用 07:00 早起，也不专门耗时间坐下吃午饭：09:00-09:15 从容出发，游客中心兜一圈找空位，满位直接停 Springdale 坐免费接驳车进谷。先爬 Scout Lookout 俯瞰全峡谷（免抽签，山顶啃干粮），下午平走 Riverside Walk 放松，16:45 前坐上出谷车、傍晚开夜路回 Kanab。',
     steps: [
-      ['10:00 - 11:20', '10:00 从 Kanab 出发（前一晚先查 NPS 路况通告），走 US-89 → UT-9 从东门进<b>锡安国家公园（Zion NP）</b>：<b>棋盘山（Checkerboard Mesa）</b>停 10-15m，东线岩壁留意<b>沙漠大角羊</b>，穿过 1.1 英里<b>锡安-卡梅尔穿山隧道</b>下到谷底。'],
-      ['11:20 - 15:30', '<b>【🐾 仅 Pa\'rus Trail 可带狗（牵绳 ≤ 6 ft / 1.8m）· 🚫 假日接驳车与主峡谷其余步道禁带狗】</b>圣诞周（12/26-1/2）游客中心车位 09:00 左右易满，抵达先绕一圈找早起游客离场空位，若满位可停相邻 Springdale 镇付费车位。带狗沿维京河走平坦柏油的 <b>Pa\'rus Trail（45-60m）</b>；不带狗的同伴也可坐免费接驳车进主峡谷走平缓柏油的 <b>Riverside Walk（2.2 mi 往返）</b>（跳过结冰危险的 Angels Landing / Scout Lookout / Narrows）。', true],
-      ['15:45 - 17:00', '冬季峡谷约 16:30 天暗，最晚 15:45 离开谷底穿隧道返回 <b>Kanab 镇中心</b>吃热晚饭。'],
+      ['09:00 - 10:25', '09:00-09:15 带齐三明治/能量棒与每人 2L 饮水从 Kanab 出发，走 US-89 → UT-9 东门进<b>锡安国家公园（Zion NP）</b>：<b>棋盘山（Checkerboard Mesa）</b>趁早间阳光停 10m，东线岩壁留意<b>沙漠大角羊</b>，穿过 1.1 英里<b>锡安-卡梅尔穿山隧道</b>下到谷底。'],
+      ['10:25 - 11:15', '<b>停车 + 接驳车进谷</b>：先绕<b>游客中心停车场</b>一圈找早起离场空位，满位绝不死等，直接开 5 分钟停 <b>Springdale 镇付费车位（Zone A $25 / Zone B $20）</b>，坐免费橙线转园内免费绿线（<b>1 号站 → 6 号站 The Grotto</b>，约 25m）。'],
+      ['11:15 - 14:30', '<b>【今日主菜 · 俯瞰大峡谷】</b>从 6 号站过桥沿 West Rim Trail 爬 <b>Scout Lookout（往返约 6-7 km / 爬升 305 m / 约 3-3.25h，免抽签）</b>：经清凉的 Refrigerator Canyon 与 21 道发卡弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看全景与加州神鹫，<b>到顶原路折返（不进抽签铁链段）</b>。', true],
+      ['14:50 - 16:15', '<b>【谷底仰望绝壁 · 平路放松】</b>坐绿线从 <b>6 号站 → 9 号站 Temple of Sinawava（15m）</b>，走全程平缓柏油的 <b>Riverside Walk（往返 3.5 km / 1h15m）</b>沿维京河直抵 The Narrows 入口折返（冬季不下水）。若 16:00 前走完，回程可顺停 <b>8 号站 Big Bend（10m，仅下山方向停靠）</b>。', true],
+      ['16:45 - 18:45', '<b>赶末班出谷 + 夜路回 Kanab</b>：务必 <b>16:45-17:00 前</b>从 9 号站坐上出谷绿线（9 号站末班 17:45，停 Springdale 还要赶 18:00 橙线末班回镇）。取车后可在 Springdale 吃热饭，或直接穿隧道开夜路约 1 小时返回 <b>Kanab 镇中心</b>。'],
     ],
-    drive: '往返约 85 英里 · 含进出与园内车程约 2.25-2.75 小时',
+    drive: '往返自驾约 85 英里（2.25-2.5h）+ 园内接驳车约 1.5h',
     stay: 'Kanab 镇中心住宿 · 第 2 晚',
-    charge: '圣诞假日游客中心车位 09:00 易满，满位停 Springdale 镇付费车位',
-    risk: '若 12/30 布莱斯预报大雾/降雪而 12/29 晴朗，可直接把 12/29（锡安）与 12/30（布莱斯）整天对调'
+    charge: '绿线末班出谷 17:45 · Springdale 橙线末班 18:00（镇上停车 Zone A $25 / B $20）',
+    risk: 'Walter\'s Wiggles 21 连弯背阴处冬季易有残冰，遇连续冰面无冰爪果断折返；若不想爬 305m 陡坡，上午进园改走隧道东口 Canyon Overlook（1.6 km / 1h）+ 下午 Riverside Walk + Weeping Rock'
   },
   {
     date: '12.30',
@@ -272,8 +274,8 @@ window.TRIP_DATA = {
       { icon: '❄', num: '03 / 冬季路况与对调', title: '防滑鞋 · 暗冰 · 天气互换', body: 'Moab 17:02 / Kanab 17:21 日落；遇雪或大雾可把 12/26↔27、12/29↔30 整天对调；12/28 走 I-70/Salina/US-89 清雪主干道，绝不走 9,600 ft 的 Boulder Mountain（UT-12）。', chip: '防水鞋 + 简易冰爪' }
     ],
     notice: {
-      label: '10:00 出发节奏与假日车位提醒',
-      html: '<b>12/26-1/2 为锡安圣诞假日接驳车期</b>：私家车禁入主峡谷，游客中心车位常在 09:00 左右就满；12/29 整天从 Kanab 往返锡安时间宽裕，11:20 抵达先绕一圈找离场空位，满了可停相邻 Springdale 镇付费车位。每天出发前查一眼 <b>UDOT 路况</b> 与各公园官网实况。'
+      label: '锡安圣诞接驳车与停车提醒',
+      html: '<b>12/26-1/2 为锡安圣诞假日接驳车期</b>：私家车禁入主峡谷，游客中心车位常在 09:00 就满。12/29 锡安不带狗，09:00-09:15 从 Kanab 出发先绕游客中心找空位，满位直接停 Springdale（Zone A $25 / Zone B $20）坐免费橙线转绿线；绿线末班出谷 <b>17:45</b>，橙线回镇末班 <b>18:00</b>。'
     }
   },
 
@@ -347,24 +349,24 @@ window.TRIP_DATA = {
       },
       {
         name: '锡安国家公园 · Zion NP',
-        kicker: '12.29 · 10:00-16:00 · 🐾 仅 Pa\'rus 可带狗',
+        kicker: '12.29 · 09:15-18:45 · 接驳车入谷 · 不带狗',
         region: 'kanab',
         guideId: 'zion-np',
-        desc: '12/29 整天从 Kanab 往返锡安：走 UT-9 东门看棋盘山、穿 1.1 英里穿山隧道下到谷底，带狗沿维京河走 Pa\'rus 柏油步道，整天时间充裕不赶路。',
+        desc: '12/29 不带狗整天深入锡安主峡谷：09:15 从容出发、东线看棋盘山穿隧道，坐接驳车先爬 Scout Lookout（免抽签俯瞰大峡谷），下午走平缓的 Riverside Walk 放松，傍晚出谷夜路回 Kanab。',
         rating: '★★★★★',
-        duration: '园内约 4h · 15:45 返程',
-        weather: '谷底相对温和 6-12°C',
+        duration: '园内约 6h · 16:45 坐车出谷',
+        weather: '晴朗少云 · 谷底 7-14°C，早晚偏凉',
         photo: 'assets/zion-winter-canyon.jpg',
         caption: '锡安国家公园 · 维京河与冬季峡谷',
         mapQuery: 'Zion Canyon Visitor Center, Springdale, UT',
         copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
         brief: [
-          ['宠物权限分明', '🐾 仅游客中心旁平坦柏油的 Pa\'rus Trail 可带狗（牵绳 ≤ 6 ft / 1.8m）；🚫 12/26-1/2 假日接驳车与主峡谷其余步道均禁带狗。'],
-          ['假日停车对策', '10:00 从 Kanab 出发约 11:20 到谷底，假日车位通常 09:00 就满；先绕游客中心找早起离场位，满位可停相邻 Springdale 镇付费车位。'],
-          ['轻松玩法不走险路', '带狗走 Pa\'rus（45-60m）；不带狗可坐接驳车走平缓的 Riverside Walk（2.2 mi 往返）；Angels Landing / Scout Lookout / Narrows 全跳过，15:45 前趁 16:30 天暗前撤离。']
+          ['停车与接驳车红线', '游客中心满位别死耗，直接停 Springdale Zone A/B（$20-$25）坐免费橙线转绿线；绿线 9 号站末班出谷 17:45，橙线回镇末班 18:00，务必 16:45 前上出谷车。'],
+          ['上下午经典互补组合', '6 号站先爬 Scout Lookout（往返 6-7 km / +305m / 3-3.25h，山顶啃干粮不进抽签铁链段），9 号站再平走 Riverside Walk（3.5 km / 1h15m），有余量返程停 8 号站 Big Bend。'],
+          ['结冰或轻松替代方案', '若 Walter\'s Wiggles 连续结冰或不想爬陡坡，进园时先走隧道东口 Canyon Overlook（1.6 km / +50m / 1h），再进谷走 Riverside Walk + Weeping Rock。']
         ],
         footLeft: 'Day 5 · Kanab 往返',
-        footRight: '🐾 仅 Pa\'rus 可带狗'
+        footRight: 'Scout Lookout + Riverside Walk'
       },
       {
         name: '布莱斯国家公园与红峡谷 · Bryce & Red Canyon',
@@ -458,7 +460,7 @@ window.TRIP_DATA = {
           '哥布林谷 Goblin Valley（12/28 改为纯转场直达 Kanab，省 73 英里与夜路压力）',
           '马蹄湾 Horseshoe Bend 与蘑菇石林（不绕 Page，仅留作布莱斯封路备选）',
           '峡谷地 Shafer Trail / White Rim 悬崖土路，以及 Aztec Butte / White Rim Overlook / 结冰 Whale Rock（冬季易滑、攀爬或重复，优先留给 Upheaval Dome）',
-          '锡安 Angels Landing / Scout Lookout / The Narrows（高危结冰涉水 + 🚫 禁带狗）',
+          '锡安 Angels Landing 铁链段（需抽签）、The Narrows 冬季冰河涉水（需干式防水服）与 Watchman Trail（近期封闭）',
           '拱门 Devils Garden 深段 Double O Arch（冬季陡坡与窄岩脊易滑，额外耗时耗力；Delicate Arch 路面干爽则下午走）',
           '布莱斯 Navajo Loop 下谷步道（Wall Street 段冬季常封 + 极滑 + 🚫 禁带狗）',
           'Belly of the Dragon 与布莱斯南段 Natural Bridge（土路/绕路性价比低）',
@@ -549,7 +551,7 @@ window.TRIP_DATA = {
       'Canyonlands NP': [38.4600, -109.8207],
       'Dead Horse Point': [38.4699, -109.7407],
       'Kanab': [37.0475, -112.5263],
-      'Zion NP (Pa\'rus)': [37.2001, -112.9872],
+      'Zion NP': [37.2001, -112.9872],
       'Bryce Canyon NP': [37.6283, -112.1677],
       'Coral Pink Dunes': [37.0378, -112.7199]
     },
@@ -562,7 +564,7 @@ window.TRIP_DATA = {
       'Canyonlands NP': '峡谷地 🚫',
       'Dead Horse Point': '死马点 🐾',
       'Kanab': 'Kanab 3 晚',
-      'Zion NP (Pa\'rus)': '锡安Pa\'rus 🐾',
+      'Zion NP': '锡安峡谷',
       'Bryce Canyon NP': '布莱斯Rim 🐾',
       'Coral Pink Dunes': '粉红沙丘 🐾'
     },
@@ -574,7 +576,7 @@ window.TRIP_DATA = {
       'Canyonlands NP': '12/27 · 🚫 步道与观景台禁带狗 · Island in the Sky + Upheaval Dome 短徒步',
       'Dead Horse Point': '12/27 同路日落 · 🐾 户外与步道可带狗 · 15:55-17:10 (17:04 日落)',
       'Kanab': '连住 3 晚基地 · 12/29 锡安往返、12/30 布莱斯往返',
-      'Zion NP (Pa\'rus)': '12/29 · 🐾 仅 Pa\'rus 柏油道可带狗（🚫 接驳车与主峡谷其余步道禁带狗）',
+      'Zion NP': '12/29 不带狗 · 09:15 出发 · 接驳车入谷走 Scout Lookout + Riverside Walk',
       'Bryce Canyon NP': '12/30 · 🐾 Sunset↔Sunrise 柏油 Rim 与 Bryce Point（🚫 下谷禁带狗）',
       'Coral Pink Dunes': '12/31 返程可选顺路 · 🐾 户外与沙丘可带狗（仅多绕 15-20m）'
     },
@@ -584,14 +586,14 @@ window.TRIP_DATA = {
         ['Moab', 'Arches NP', '含园内 1.5-2h · 58 mi', '12/26 全天 🚫 拱门核心区 + 14:00 徒步 Delicate Arch', 'Moab,+UT/Arches+National+Park+Visitor+Center,+UT/The+Windows+Trailhead,+UT/Delicate+Arch+Trailhead,+UT'],
         ['Moab', 'Canyonlands NP', '坐车 3-3.5h · 117 mi', '12/27 🚫 峡谷地（含 Upheaval Dome）+ 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Upheaval+Dome+Trailhead,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 11:00 前退房走 I-70/Salina/US-89 直达（不绕哥布林谷）', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
-        ['Kanab', 'Zion NP (Pa\'rus)', '往返 2.25-2.75h · 85 mi', '12/29 锡安往返：东线隧道 + 🐾 Pa\'rus 步道', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
+        ['Kanab', 'Zion NP', '往返 2.25-2.5h · 85 mi', '12/29 锡安不带狗：东线隧道 + Scout Lookout + Riverside Walk', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
         ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 布莱斯往返：红峡谷短停 + 🐾 Rim 柏油道', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
         ['Kanab', 'Las Vegas (LAS)', '约 3.5h · 200 mi', '12/31 走 AZ-389 回 Vegas 午休跨年（可选顺路 🐾 粉红沙丘）', 'Kanab,+UT/Colorado+City,+AZ/Las+Vegas,+NV']
       ],
       v2: [
         ['Las Vegas (LAS)', 'Moab', '约 7.5-8.5h · 472 mi', '12/25 去 Moab（Salina 必加满油）', 'Las+Vegas,+NV/Salina,+UT/Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 主干道直达 Kanab 住 3 晚', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
-        ['Kanab', 'Zion NP (Pa\'rus)', '往返 2.25-2.75h · 85 mi', '12/29 锡安国家公园往返', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT'],
+        ['Kanab', 'Zion NP', '往返 2.25-2.5h · 85 mi', '12/29 锡安国家公园往返', 'Kanab,+UT/Zion+Canyon+Visitor+Center,+UT'],
         ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 布莱斯国家公园往返', 'Kanab,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
         ['Kanab', 'Las Vegas (LAS)', '约 3.5h · 200 mi', '12/31 回 Vegas 跨年休整', 'Kanab,+UT/Colorado+City,+AZ/Las+Vegas,+NV']
       ],
@@ -602,13 +604,13 @@ window.TRIP_DATA = {
       ]
     },
     routePaths: {
-      v1: ['Las Vegas (LAS)', 'St. George', 'Moab', 'Arches NP', 'Canyonlands NP', 'Dead Horse Point', 'Kanab', 'Zion NP (Pa\'rus)', 'Bryce Canyon NP', 'Las Vegas (LAS)'],
-      v2: ['Las Vegas (LAS)', 'St. George', 'Moab', 'Kanab', 'Zion NP (Pa\'rus)', 'Bryce Canyon NP', 'Las Vegas (LAS)'],
+      v1: ['Las Vegas (LAS)', 'St. George', 'Moab', 'Arches NP', 'Canyonlands NP', 'Dead Horse Point', 'Kanab', 'Zion NP', 'Bryce Canyon NP', 'Las Vegas (LAS)'],
+      v2: ['Las Vegas (LAS)', 'St. George', 'Moab', 'Kanab', 'Zion NP', 'Bryce Canyon NP', 'Las Vegas (LAS)'],
       v3: ['Las Vegas (LAS)', 'St. George', 'Moab', 'Kanab', 'Las Vegas (LAS)']
     },
     routeStops: {
-      v1: ['Las Vegas (LAS)', 'Moab', 'Arches NP', 'Canyonlands NP', 'Dead Horse Point', 'Kanab', 'Zion NP (Pa\'rus)', 'Bryce Canyon NP'],
-      v2: ['Las Vegas (LAS)', 'Moab', 'Kanab', 'Zion NP (Pa\'rus)', 'Bryce Canyon NP'],
+      v1: ['Las Vegas (LAS)', 'Moab', 'Arches NP', 'Canyonlands NP', 'Dead Horse Point', 'Kanab', 'Zion NP', 'Bryce Canyon NP'],
+      v2: ['Las Vegas (LAS)', 'Moab', 'Kanab', 'Zion NP', 'Bryce Canyon NP'],
       v3: ['Las Vegas (LAS)', 'Moab', 'Kanab']
     }
   },
@@ -649,7 +651,7 @@ window.TRIP_DATA = {
       { label: '拱门国家公园游客中心', value: 'Arches National Park Visitor Center, Moab, UT', sub: '12/26 · 🚫 步道与观景台禁带狗 · 先查 Delicate Arch 结冰实拍', navQuery: 'Arches National Park Visitor Center, Moab, UT' },
       { label: '峡谷地 Island in the Sky 游客中心', value: 'Island in the Sky Visitor Center, Moab, UT', sub: '12/27 · 🚫 步道与观景台禁带狗 · 9:00-16:00 唯一补水点', navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT' },
       { label: 'Kanab 镇中心', value: 'Center St, Kanab, UT 84741', sub: '12/29 锡安与 12/30 布莱斯中转基地', navQuery: 'Downtown Kanab, Center St, Kanab, UT' },
-      { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '12/29 · 🐾 旁侧 Pa\'rus 可带狗 · 车位满可停 Springdale', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' },
+      { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '12/29 不带狗 · 满位停 Springdale 坐橙线转绿线 · 末班出谷 17:45', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' },
       { label: '布莱斯 Sunset Point', value: 'Sunset Point, Bryce Canyon National Park, UT', sub: '12/30 · 🐾 柏油 Rim 边道可带狗 · 门外 Ruby\'s Inn 有热食与冰爪', navQuery: 'Sunset Point, Bryce Canyon National Park, UT' }
     ],
     progressTitle: '行程进度',
@@ -659,7 +661,7 @@ window.TRIP_DATA = {
       { id: 'u3', name: '拱门核心区 + 精致拱门下午徒步（🚫）', target: '12/26 · Moab' },
       { id: 'u4', name: '峡谷地（🚫）+ 同路死马点日落（🐾）', target: '12/27 · Moab' },
       { id: 'u5', name: 'Moab → I-70/US-89 直达 Kanab', target: '12/28 · 319 mi' },
-      { id: 'u6', name: '锡安国家公园（🐾 Pa\'rus · Kanab 往返）', target: '12/29 · Kanab' },
+      { id: 'u6', name: '锡安主峡谷（Scout Lookout + Riverside Walk）', target: '12/29 · Kanab' },
       { id: 'u7', name: '红峡谷短停 + 布莱斯（🐾 Rim · Kanab 往返）', target: '12/30 · Kanab' },
       { id: 'u8', name: 'Kanab → Las Vegas（可选顺路粉红沙丘 🐾）', target: '12/31 · 200 mi' }
     ],
@@ -786,21 +788,35 @@ window.TRIP_DATA = {
         nav: 'Checkerboard Mesa, Zion National Park, UT',
         guideId: 'zion-np',
         tips: [
-          ['隧道与离线地图', '普通全尺寸 SUV 过 1.1 英里穿山隧道无需申请护送；进东门后大片区域无手机信号，提前下好离线地图。']
+          ['隧道与轻松备选', '普通全尺寸 SUV 过穿山隧道无需申请护送，进东门后大片无信号先下离线地图；若今天不想爬 305m 陡坡，可先停隧道东口走 Canyon Overlook（1.6 km / 1h，小车场满停东边 1/4 mi 厕所旁车位）。']
         ]
       },
       {
-        match: "Pa'rus Trail",
+        match: 'Springdale 镇付费车位',
         nav: 'Zion Canyon Visitor Center, Springdale, UT',
         tips: [
-          ['假日停车与取舍', '圣诞周游客中心车位 09:00 常满，先绕场找离场空位，满位直接停相邻 Springdale 镇付费车位；不走结冰危险的 Angels Landing / Scout Lookout / Narrows。']
+          ['镇上停车与换乘', 'Springdale 街边按区收费（Zone A $25 / Zone B $20 / Zone C $15），免费橙线每 10-15 分钟一班直达南门步行入口，进门无缝换乘免费绿线。']
+        ]
+      },
+      {
+        match: 'Scout Lookout',
+        nav: 'The Grotto Shuttle Stop, Zion National Park, UT',
+        tips: [
+          ['发卡弯防滑与折返线', '11:15-14:30 正值最暖时段（8-14°C），但 Walter\'s Wiggles 背阴处仍可能有残冰，遇连续冰面无冰爪果断折返；若 13:00 还没到顶，按体力决定是否提前下撤。6 号站起点有洗手间和饮水补给。']
+        ]
+      },
+      {
+        match: 'Riverside Walk',
+        nav: 'Temple of Sinawava, Zion National Park, UT',
+        tips: [
+          ['顺路加点控制', '若 16:00 前走完 Riverside Walk，返程可顺停 8 号站 Big Bend（10m，仅下山方向停靠）或 7 号站 Weeping Rock（0.4 mi 陡坡，无冰且时间充裕再走），别拖到末班车。']
         ]
       },
       {
         match: '返回 <b>Kanab 镇中心</b>',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
         tips: [
-          ['镇上晚饭参考', 'Kanab 主街餐馆推荐 Rocking V Cafe、Sego、Wild Thyme 等。']
+          ['晚饭与夜路提示', '穿山隧道普通小车 24 小时开放；若逛完饿了，可先在 Springdale 吃热饭（Wild Thyme Bistro、Spotted Dog）再回 Kanab，或回 Kanab 主街吃 Rocking V Cafe / Sego。']
         ]
       },
       {
@@ -1066,46 +1082,47 @@ window.TRIP_DATA = {
     'zion-np': {
       id: 'zion-np',
       title: '锡安国家公园',
-      subtitle: 'Zion National Park · 东线隧道与 Pa\'rus 步道',
-      kicker: '12/29 Kanab 往返主力 · 🐾 仅 Pa\'rus 柏油步道可带狗',
+      subtitle: 'Zion National Park · Scout Lookout 与主峡谷',
+      kicker: '12/29 Kanab 往返主力 · 接驳车入谷 · 不带狗',
       photo: 'assets/zion-winter-canyon.jpg',
       caption: '锡安国家公园 · 维京河与冬季峡谷',
       navQuery: 'Zion Canyon Visitor Center, Springdale, UT',
       copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
-      summary: '和布莱斯往下看相反，锡安是把车开进峡谷底抬头看两千英尺绝壁。12/29 整天从 Kanab 往返（单程约 40-50 分钟），10:00 出发走 UT-9 东线穿山隧道，不用赶回 Vegas，时间宽裕得多。',
-      teaser: '1930 年穿山隧道工程、棋盘山成因与高危步道说明',
+      summary: '和布莱斯往下看相反，锡安最精彩的是坐接驳车深入峡谷底，上午亲自爬上 Scout Lookout 俯瞰千尺绝壁，下午沿维京河平走 Riverside Walk 仰望两岸高墙，体验一高一低两种完全不同的尺度。',
+      teaser: '1930 年穿山隧道工程、Walter\'s Wiggles 与加州神鹫生态',
       factsStrip: [
-        ['宠物权限', '🐾 仅 Pa\'rus (绳 ≤ 6ft/1.8m)'],
-        ['圣诞接驳车', '12/26-1/2 运行 · 车上禁宠'],
-        ['时间锚点', '10:00 出发 · 15:45 趁天暗前返']
+        ['圣诞接驳车', '绿线 08:00-17:45 · 橙线至 18:00'],
+        ['主力组合', 'Scout Lookout + Riverside Walk'],
+        ['轻松备选', 'Canyon Overlook + 谷底短步道']
       ],
       quickTips: [
-        ['东线 UT-9 隧道与大角羊', '10:00 从 Kanab 走东门进园：先停棋盘山（Checkerboard Mesa，10-15m），东线岩壁坡上常偶遇沙漠大角羊；接着穿过 1930 年凿出的 1.1 英里穿山隧道下到谷底（普通全尺寸 SUV 宽高达标，不用申请隧道护送）。'],
-        ['圣诞周停车与带狗/不带狗玩法', '12/26-1/2 为圣诞假日接驳车期，游客中心车位 09:00 左右易满；11:20 抵达先绕一圈找早起游客离场空位，若满位可停相邻 Springdale 镇付费车位。带狗牵绳（≤ 6 ft / 1.8m）沿维京河走平坦柏油的 Pa\'rus Trail（45-60m）；不带狗的同伴也可坐免费接驳车进主峡谷走平缓柏油的 Riverside Walk（往返 2.2 mi）。'],
-        ['天黑前返程与路况', '园内大片无手机信号（提前下离线地图），出发前一晚查 NPS Alerts 确认无落石或冰雪封路；冬季峡谷约 16:30 天暗，最晚 15:45 离开谷底穿隧道回 Kanab。']
+        ['09:00-09:15 出发 + 停车换乘', '不用 07:00 硬起：09:00-09:15 从 Kanab 走 UT-9 东门进园，顺停棋盘山 10m 穿隧道到谷底。游客中心兜一圈找早起离场位，满位直接停 Springdale（Zone A $25 / B $20 / C $15）坐免费橙线（10-15m 一班）到南门转园内免费绿线。'],
+        ['主菜：6 号站 Scout Lookout（11:15-14:30）', '往返约 6-7 km、爬升约 305 m（免抽签，3-3.25h）：过桥经清凉的 Refrigerator Canyon 与 21 道发卡弯 Walter\'s Wiggles 登顶，山顶边休息啃干粮边看峡谷全景，到顶原路折返不进需抽签的铁链段。背阴弯道冬季易有残冰，遇连续冰面无冰爪果断折返。'],
+        ['副菜：9 号站 Riverside Walk（14:50-16:15）', '坐绿线从 6 号站到 9 号站（15m），平走 3.5 km 柏油河畔道直抵 The Narrows 涉水入口折返（冬季不下水）。若 16:00 前走完，返程可顺停 8 号站 Big Bend（10m，仅下山停靠）或 7 号站 Weeping Rock（已于 2025 年 9 月重开，0.4 mi 陡坡，无冰再走）。'],
+        ['末班车红线与轻松替代方案', '务必 16:45-17:00 前从 9 号站坐上出谷绿线（9 号站末班 17:45，停 Springdale 还要赶 18:00 橙线末班回镇）。若不想爬 305m 陡坡，上午进园先停隧道东口走 Canyon Overlook（1.6 km / +50m / 1h，小车场满停东边 1/4 mi 厕所旁车位），下午进谷走 Riverside Walk。']
       ],
       sections: [
         {
-          tag: '安全说明',
-          heading: '为什么不走 Angels Landing、Scout Lookout 和 The Narrows？',
-          body: 'Angels Landing 最后半英里是两侧千尺悬崖的窄山脊，全年要抽签且抓铁链攀爬，冬季结冰很危险；前段的 Scout Lookout 要爬 3.6 英里、+1,110 英尺连续 21 道之字陡坡（冬季结冰易滑）；The Narrows 是冬季冰河涉水。这三条全 🚫 禁带狗，全部跳过。'
+          tag: '徒步取舍',
+          heading: '为什么走 Scout Lookout，跳过 Angels Landing 铁链段与 The Narrows？',
+          body: 'Scout Lookout 是 Angels Landing 的必经观景台，既能完整体验最经典的 21 连弯爬升和俯瞰主峡谷的视角，又不需要抽签（Permit）也不用抓铁链走两侧千尺悬崖的窄山脊。The Narrows 冬季河水刺骨必须租干式防水服与涉水鞋，Watchman Trail 近期处于封闭状态，因此集中精力走 Scout Lookout + Riverside Walk 性价比最高。'
         },
         {
           tag: '工程',
           heading: '1930 年通车的 1.1 英里穿山隧道',
-          body: 'Zion-Mount Carmel Tunnel 耗时三年在实心纳瓦霍砂岩山体里打通，当年建成时是全美非城市区域最长的公路隧道。隧道每隔一段在崖壁上凿有采光窗（Gallery Windows），开车经过时能透过窗口看到外面峡谷。'
+          body: 'Zion-Mount Carmel Tunnel 耗时三年在实心纳瓦霍砂岩山体里打通，当年建成时是全美非城市区域最长的公路隧道。隧道每隔一段在崖壁上凿有采光窗（Gallery Windows），开车经过时能透过窗口看到外面峡谷，普通小车和全尺寸 SUV 24 小时可正常通行。'
         }
       ],
       funFacts: [
         {
+          tag: '生态',
+          title: '在 Scout Lookout 抬头留意极度濒危的加州神鹫',
+          body: '加州神鹫（California Condor）翼展接近 3 米，是北美最大的陆地飞鸟。它们常借 Scout Lookout 与 Angels Landing 悬崖边的上升气流滑翔，运气好能看到带编号翼标的个体从头顶掠过。'
+        },
+        {
           tag: '地理',
           title: '棋盘山（Checkerboard Mesa）的格子纹是自然形成的',
           body: '东门路边满是方格纹的奶油色岩峰叫棋盘山：横纹是 1.9 亿年前古沙丘沉积层理，竖纹是无数个冬天冻融循环拉出来的垂直裂纹，交错成了棋盘格。'
-        },
-        {
-          tag: '天气对调',
-          title: '可以和 12/30 布莱斯整天互换',
-          body: '锡安谷底海拔低（约 1,200 米）比布莱斯暖和约 10°C；如果 12/30 布莱斯预报大雾或降雪而 12/29 晴天，直接把这两天对调，晴天留给布莱斯。'
         }
       ]
     },
