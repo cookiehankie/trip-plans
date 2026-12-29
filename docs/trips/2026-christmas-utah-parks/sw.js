@@ -1,13 +1,13 @@
-const CACHE_NAME = "trip-2026-christmas-utah-parks-f72f703d";
+const CACHE_NAME = "trip-2026-christmas-utah-parks-25254794";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./data.js?v=f72f703d",
+  "./data.js?v=25254794",
   "./manifest.webmanifest",
-  "../../template/styles.css?v=f72f703d",
-  "../../template/engine.js?v=f72f703d",
-  "../../template/components/daily-route-map.css?v=f72f703d",
-  "../../template/components/daily-route-map.js?v=f72f703d",
+  "../../template/styles.css?v=25254794",
+  "../../template/engine.js?v=25254794",
+  "../../template/components/daily-route-map.css?v=25254794",
+  "../../template/components/daily-route-map.js?v=25254794",
   "../../template/vendor/plot/plot.js",
   "../../template/vendor/icon.svg",
   "../../template/vendor/icon-192.png",
@@ -20,6 +20,7 @@ const PRECACHE_URLS = [
   "./assets/goblin-valley.jpg",
   "./assets/horseshoe-bend.jpg",
   "./assets/ut128-colorado-river.jpg",
+  "./assets/zion-route-poster.jpg",
   "./assets/zion-winter-canyon.jpg"
 ];
 

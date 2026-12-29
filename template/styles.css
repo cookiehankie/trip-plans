@@ -1737,3 +1737,66 @@ body.mobile-mode .guide-bottom-bar {
 @media (max-width: 768px) {
   select, input, textarea { font-size: 16px; }
 }
+
+/* Route Poster / Visual Trail Infographic Card */
+.route-poster-card {
+  margin: 14px 0 16px;
+  background: #fffdf9;
+  border: 1px solid #e2d7c8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(24, 18, 12, 0.05);
+}
+.route-poster-card.is-mobile {
+  margin: 12px 0 14px;
+  border-radius: 11px;
+}
+.route-poster-card.is-guide {
+  margin: 0;
+}
+.route-poster-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #f7f1e8;
+  border-bottom: 1px solid #e9dfd1;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #47281e;
+}
+.route-poster-zoom {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #b44b2a;
+  background: #ffffff;
+  border: 1px solid #e2c7b8;
+  border-radius: 999px;
+  padding: 3px 9px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.route-poster-zoom:hover {
+  background: #fff3ec;
+}
+.route-poster-link {
+  display: block;
+  background: #ffffff;
+  line-height: 0;
+}
+.route-poster-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.route-poster-cap {
+  padding: 8px 12px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #6b5e54;
+  background: #fcf9f4;
+  border-top: 1px solid #efe7dc;
+}
+

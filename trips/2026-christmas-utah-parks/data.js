@@ -80,7 +80,12 @@ const UTAH_CORE_DAYS = [
     drive: '往返自驾约 85 英里（2.25-2.5h）+ 园内接驳车约 1.5h',
     stay: 'Kanab 镇中心住宿 · 第 2 晚',
     charge: '绿线末班出谷 17:45 · Springdale 橙线末班 18:00（镇上停车 Zone A $25 / B $20）',
-    risk: 'Walter\'s Wiggles 21 连弯背阴处冬季易有残冰，遇连续冰面无冰爪果断折返；若不想爬 305m 陡坡，上午进园改走隧道东口 Canyon Overlook（1.6 km / 1h）+ 下午 Riverside Walk + Big Bend'
+    risk: 'Walter\'s Wiggles 21 连弯背阴处冬季易有残冰，遇连续冰面无冰爪果断折返；若不想爬 305m 陡坡，上午进园改走隧道东口 Canyon Overlook（1.6 km / 1h）+ 下午 Riverside Walk + Big Bend',
+    routePoster: {
+      src: 'assets/zion-route-poster.jpg',
+      title: '12.29 锡安主峡谷徒步与接驳总览图',
+      caption: '含 Scout Lookout 21 连弯爬升、Riverside Walk 平路、Big Bend 返程仰望点与海拔节奏示意（点击打开高清大图可双指缩放）'
+    }
   },
   {
     date: '12.30',
@@ -1090,6 +1095,11 @@ window.TRIP_DATA = {
       copyAddress: '1 Zion Park Blvd, Springdale, UT 84767',
       summary: '和布莱斯往下看相反，锡安最精彩的是坐接驳车深入峡谷底，上午亲自爬上 Scout Lookout 俯瞰千尺绝壁，下午沿维京河平走 Riverside Walk 仰望两岸高墙，体验一高一低两种完全不同的尺度。',
       teaser: '1930 年穿山隧道工程、Walter\'s Wiggles 与加州神鹫生态',
+      routePoster: {
+        src: 'assets/zion-route-poster.jpg',
+        title: '12.29 锡安主峡谷徒步与接驳总览图',
+        caption: '点击图片打开高清大图，手机端支持双指放大查看各站点与海拔细节'
+      },
       factsStrip: [
         ['圣诞接驳车', '绿线 08:00-17:45 · 橙线至 18:00'],
         ['主力组合', 'Scout Lookout + Riverside Walk'],

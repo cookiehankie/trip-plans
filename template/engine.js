@@ -919,6 +919,25 @@
       </div>`;
   }
 
+  function renderRoutePoster(poster, variant) {
+    if (!poster || !poster.src) return '';
+    const title = poster.title || '路线总览图';
+    const alt = poster.alt || title;
+    const cls = variant === 'guide' ? 'route-poster-card is-guide' : (variant === 'mobile' ? 'route-poster-card is-mobile' : 'route-poster-card');
+    return `
+      <figure class="${cls}">
+        <div class="route-poster-head">
+          <span>✦ ${esc(title)}</span>
+          <a class="route-poster-zoom" href="${esc(poster.src)}" target="_blank" rel="noopener">高清大图 ↗</a>
+        </div>
+        <a class="route-poster-link" href="${esc(poster.src)}" target="_blank" rel="noopener" aria-label="打开 ${esc(title)} 高清大图">
+          <img class="route-poster-img" src="${esc(poster.src)}" alt="${esc(alt)}" loading="lazy">
+        </a>
+        ${poster.caption ? `<figcaption class="route-poster-cap">${esc(poster.caption)}</figcaption>` : ''}
+      </figure>
+    `;
+  }
+
   const renderDay = d => {
     const seenGuides = new Set();
     return `
@@ -928,6 +947,7 @@
         <div>
           <h3>${esc(d.title)}</h3>
           <p>${d.body || ''}</p>
+          ${renderRoutePoster(d.routePoster, 'day')}
           ${d.steps ? `<div class="day-steps">${d.steps.map(s => renderDesktopStep(s, seenGuides)).join('')}</div>` : ''}
         </div>
         <div class="day-aside">
@@ -1404,6 +1424,7 @@
           <div><span>住宿</span><b>${esc(d.stay || '')}</b></div>
         </div>
         ${d.charge ? `<div class="m-charge-bar">⚡ ${esc(d.charge)}</div>` : ''}
+        ${renderRoutePoster(d.routePoster, 'mobile')}
         <div class="m-steps">${stepsHtml}</div>
         ${d.risk ? `<div class="m-risk-box"><b>留意：</b>${esc(d.risk)}</div>` : ''}
         <div class="m-day-pager">${prevBtn}${nextBtn}</div>
@@ -1734,6 +1755,8 @@
           ${g.copyAddress ? `<button type="button" class="guide-action-copy" data-copy="${esc(g.copyAddress)}">复制地址</button>` : ''}
         </div>
       ` : ''}
+
+      ${g.routePoster ? `<section class="guide-section">${renderRoutePoster(g.routePoster, 'guide')}</section>` : ''}
 
       ${fieldTips.length ? `
         <section class="guide-section">
