@@ -102,7 +102,12 @@ const UTAH_CORE_DAYS = [
     drive: '往返约 165 英里 · 含山路车程约 3.25-3.75 小时',
     stay: 'Kanab 镇中心住宿 · 第 3 晚',
     charge: '白天约 -2°C 到 1°C（风寒 -7°C 到 -3°C）· 门外 Canyon Diner 11:30-19:00 可外带热饭',
-    risk: '12/30 预报多云并有约 30% 小雪，车场与铺装面也可能结冰，防滑鞋套必带、短毛/小型犬备保暖衣；若大雾看不见石林，优先缩减红峡谷与 Inspiration Point 保住 Bryce Point / Sunset Point'
+    risk: '12/30 预报多云并有约 30% 小雪，车场与铺装面也可能结冰，防滑鞋套必带、短毛/小型犬备保暖衣；若大雾看不见石林，优先缩减红峡谷与 Inspiration Point 保住 Bryce Point / Sunset Point',
+    routePoster: {
+      src: 'assets/bryce-route-poster.jpg',
+      title: '12.30 布莱斯 + 红峡谷一图流（带狗版）',
+      caption: '含红峡谷带狗进石林、布莱斯四大铺装观景台与 Sunset↔Sunrise 柏油道、下谷禁宠红线及海拔节奏（点击打开高清大图可双指缩放）'
+    }
   },
   {
     date: '12.31',
@@ -1156,6 +1161,11 @@ window.TRIP_DATA = {
       copyAddress: 'Bryce Canyon National Park, UT 84764',
       summary: '全世界石柱（Hoodoos）最密集的地方。由于布莱斯下谷土路全部禁带狗，12/30 改成“红峡谷带狗走进石林脚下 + 布莱斯高处俯瞰四大观景台”的互补组合，前一天刚爬完锡安，今天 10:00 出发轻松恢复，15:30 准时下山。',
       teaser: '石林冻融成因、派尤特传说、为什么 Natural Bridge 其实是拱门',
+      routePoster: {
+        src: 'assets/bryce-route-poster.jpg',
+        title: '12.30 布莱斯 + 红峡谷一图流（带狗版）',
+        caption: '点击图片打开高清大图，手机端支持双指放大查看四大观景台与红峡谷带狗路线细节'
+      },
       factsStrip: [
         ['宠物权限', '🐾 红峡谷可进石林 · 布莱斯限铺装面'],
         ['12/30 预报', '多云偶小雪 · -2°C 到 1°C (风寒 -7°C)'],
