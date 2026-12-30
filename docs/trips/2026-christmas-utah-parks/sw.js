@@ -1,13 +1,13 @@
-const CACHE_NAME = "trip-2026-christmas-utah-parks-582ab797";
+const CACHE_NAME = "trip-2026-christmas-utah-parks-8bd19679";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./data.js?v=582ab797",
+  "./data.js?v=8bd19679",
   "./manifest.webmanifest",
-  "../../template/styles.css?v=582ab797",
-  "../../template/engine.js?v=582ab797",
-  "../../template/components/daily-route-map.css?v=582ab797",
-  "../../template/components/daily-route-map.js?v=582ab797",
+  "../../template/styles.css?v=8bd19679",
+  "../../template/engine.js?v=8bd19679",
+  "../../template/components/daily-route-map.css?v=8bd19679",
+  "../../template/components/daily-route-map.js?v=8bd19679",
   "../../template/vendor/plot/plot.js",
   "../../template/vendor/icon.svg",
   "../../template/vendor/icon-192.png",

@@ -90,23 +90,24 @@ const UTAH_CORE_DAYS = [
   {
     date: '12.30',
     weekday: '周三 · 第 6 天',
-    title: '布莱斯四大观景台 + 红峡谷带狗进石林（🐾 全程带狗）',
-    body: '前一天锡安爬完山，今天 10:00 从容出发轻松恢复：先在红峡谷（国家森林可牵狗）走短步道钻进石林脚下仰看，再进布莱斯俯瞰四大核心观景台、走 Sunset↔Sunrise 柏油道并领 B.A.R.K. Ranger 彩蛋，门外 Canyon Diner 外带热饭后 15:30 下山回 Kanab。',
+    title: '布莱斯全景 + 南线精选 + 红峡谷（🐾 全程带狗 · 完整版）',
+    body: '既然接受晚饭后返程，今天把 Bryce 玩透又不累：09:30-10:00 从容出发先在红峡谷带狗进石林，进园先停游客中心确认南线路况并领 B.A.R.K. 彩蛋，中午看 Bryce/Inspiration 全景 + 下午南线精选（Rainbow / Yovimpa 大阶梯 / Natural Bridge），15:30 回到 Sunset↔Sunrise 柏油道慢逛与弹性拍傍晚光线，门外 Canyon Diner 外带热晚饭后回 Kanab。',
     steps: [
-      ['10:00 - 11:50', '<b>【🐾 红峡谷 · 可带狗钻进红岩石林】</b>10:00 从 Kanab 出发走 US-89 → UT-12，约 11:15 抵<b>红峡谷（Red Canyon）</b>，牵 6 ft 绳走免费短步道 <b>Hoodoo Trail + Pink Ledges 小环线（约 0.8 km / 25-35m）</b>近距离钻进石林脚下仰看，随后穿红岩隧道（若冬季车场未清雪或路面泥泞结冰，改路边短停 15m 拍照）。', true],
-      ['12:15 - 13:10', '<b>【🐾 布莱斯全景 + 三层石林】</b>进<b>布莱斯峡谷国家公园（Bryce Canyon NP）</b>（白天约 -2°C 到 1°C、风寒 -7°C 到 -3°C、偶有小雪），依次开车停 <b>Bryce Point（20-30m，俯瞰完整圆形剧场，风大）→ Inspiration Point（15-25m，近中远三层石林层次最强；带狗仅限下方铺装观景区，不走上方结冰土路）</b>。', true],
-      ['13:10 - 14:35', '<b>【🐾 主力柏油散步 + B.A.R.K. 彩蛋】</b>停 <b>Sunset Point</b> 看雷神之锤（Thor\'s Hammer）与寂静之城，牵 6 ft 绳沿柏油 <b>Rim Trail 往返 Sunrise Point（1.6 km / 45-60m）</b>；14:15 停 <b>Visitor Center（15-20m）</b>上厕所并由同伴进门询问官方 <b>B.A.R.K. Ranger 宠物护林员</b>小零食/徽章（狗在门外等，不走南线 Rainbow Point）。', true],
-      ['14:45 - 15:30', '<b>门外 Canyon Diner 外带热饭</b>：园内 Lodge、餐厅与 Sunrise Point 商店冬季关闭，普通宠物也不能进餐厅堂食；在公园门外 Ruby\'s Inn 旁的 <b>Canyon Diner（冬季 11:30-19:00）</b>由同伴进店买热汉堡/披萨外带一起吃（忘带防滑鞋套可在游客中心买或在 Ruby\'s Inn 租）。'],
-      ['15:30 - 17:00', '<b>15:30 准时下山回 Kanab</b>：趁日落（17:22）前下山避开傍晚高原暗冰（Belly of the Dragon 默认跳过），约 17:00 回到 <b>Kanab 镇中心</b>吃热晚饭休整。'],
+      ['10:00 - 11:50', '<b>【🐾 红峡谷 · 可带狗钻进红岩石林】</b>09:30-10:00 从 Kanab 从容出发（醒得早 09:30 出发更宽裕）走 US-89 → UT-12，约 11:15 抵<b>红峡谷（Red Canyon）</b>，牵 6 ft 绳走免费短步道 <b>Hoodoo Trail + Pink Ledges 小环线（约 0.8 km / 30-35m）</b>近距离钻进石林脚下仰看，再穿红岩隧道（若冬季车场未清雪或泥泞结冰，改路边短停 15m 拍照）。', true],
+      ['12:10 - 13:30', '<b>【🐾 游客中心先问路况 + Bryce & Inspiration 全景】</b>先停 <b>Bryce Canyon Visitor Center（12:10-12:30，冬季 08:00-16:30）</b>上厕所、向工作人员确认<b>南线是否全线开放及高处能见度</b>、顺手领 <b>B.A.R.K. Ranger</b> 宠物小零食/徽章（狗在门外等）并车上吃简餐；随后趁中午光线停 <b>Bryce Point（25-30m，广角拍完整圆形剧场）→ Inspiration Point（15-20m，中焦拍近中远三层石林；带狗仅限下方铺装台）</b>。', true],
+      ['13:30 - 15:25', '<b>【🐾 南线精选自驾 · 2,778m 高原与大阶梯】</b>若游客中心确认南线开放且能见度好，直接一路开到 18 英里南端再<b>由南向北回停</b>（所有观景台在右手边、免横穿车道）：<b>Rainbow Point + Yovimpa Point（30m，2,778m 公园最高点，俯瞰跨越 3 亿年地层的 Grand Staircase；带狗仅限铺装台不进 Bristlecone Loop）→ Agua Canyon（可选 5-10m）→ Natural Bridge（10-15m，橙红天然拱门配深绿松林俯拍）</b>，其余点跳过（含禁狗的 Piracy Point）。', true],
+      ['15:30 - 16:45', '<b>【🐾 下午主力散步 · Sunset ↔ Sunrise 柏油 Rim】</b>回到核心区停 <b>Sunset Point</b>，近看雷神之锤（Thor\'s Hammer）与寂静之城，牵 6 ft 绳沿柏油 <b>Rim Trail 慢走往返 Sunrise Point（1.6 km / 60-70m）</b>。若多人结伴、路面干爽且有防滑装备，也可轮流在 Rim 陪狗，让想下谷的同伴从 Sunrise Point 沿 Queen\'s Garden 下走 20 分钟体验石林再原路折返。', true],
+      ['16:45 - 17:20', '<b>弹性傍晚光线摄影（不强求硬等）</b>：当天日落约 17:19、云量约 76%-87%；若 16:40 后云层出现缺口透光、红岩泛暖色或轻飘小雪且视野清晰，就留下来拍到日落；若全天阴沉或起雾降温，直接提前收工吃热晚饭。'],
+      ['17:20 - 19:30', '<b>门外 Canyon Diner 外带热晚饭 + 夜路返 Kanab</b>：园内 Lodge 与餐厅冬季关闭，在公园门外 Ruby\'s Inn 旁的 <b>Canyon Diner（冬季 11:30-19:00，支持线上下单外带）</b>买热汉堡/披萨当晚饭，约 18:00 启程开 76 mi（约 1.5h）回 <b>Kanab 镇中心</b>。日落后气温跌回零下，UT-12 与 US-89 背阴弯道留意融雪暗冰，放慢稳开。'],
     ],
-    drive: '往返约 165 英里 · 含山路车程约 3.25-3.75 小时',
+    drive: '往返含南线约 200 英里 · 全天车程约 4.5-5 小时（不含南线约 165 英里）',
     stay: 'Kanab 镇中心住宿 · 第 3 晚',
-    charge: '白天约 -2°C 到 1°C（风寒 -7°C 到 -3°C）· 门外 Canyon Diner 11:30-19:00 可外带热饭',
-    risk: '12/30 预报多云并有约 30% 小雪，车场与铺装面也可能结冰，防滑鞋套必带、短毛/小型犬备保暖衣；若大雾看不见石林，优先缩减红峡谷与 Inspiration Point 保住 Bryce Point / Sunset Point',
+    charge: '白天约 -1°C 到 2°C（体感 -7°C 到 -3°C · 降雪概率 20%）· 门外 Canyon Diner 11:30-19:00 可外带热晚饭',
+    risk: '按 12:10 游客中心实时路况三档切换：A 完整版（含南线精选）；B 高处起雾/云太低跳过 Rainbow/Yovimpa，最多到 Natural Bridge 折返；C 明显降雪或 Mile 3 封路仅玩四大核心观景台。日落后返程留意 UT-12/US-89 融雪暗冰',
     routePoster: {
       src: 'assets/bryce-route-poster.jpg',
-      title: '12.30 布莱斯 + 红峡谷一图流（带狗版）',
-      caption: '含红峡谷带狗进石林、布莱斯四大铺装观景台与 Sunset↔Sunrise 柏油道、下谷禁宠红线及海拔节奏（点击打开高清大图可双指缩放）'
+      title: '12.30 布莱斯全景 + 南线精选 + 红峡谷一图流（带狗版）',
+      caption: '含红峡谷带狗进石林、游客中心路况决策、四大观景台 + 18 英里南线精选（Natural Bridge / Yovimpa 大阶梯）与海拔节奏（点击可放大）'
     }
   },
   {
@@ -381,24 +382,24 @@ window.TRIP_DATA = {
       },
       {
         name: '布莱斯国家公园与红峡谷 · Bryce & Red Canyon',
-        kicker: '12.30 · 10:00-15:30 · 🐾 全程带狗（红峡谷进石林 + 布莱斯铺装观景台）',
+        kicker: '12.30 · 10:00-18:00 · 🐾 全程带狗（核心剧场 + 南线精选）',
         region: 'kanab',
         guideId: 'bryce-canyon',
-        desc: '12/30 前一天锡安爬完山后的轻松恢复日：先在红峡谷国家森林带狗走短步道钻进石林脚下仰看，再进布莱斯看四大核心观景台与 Sunset↔Sunrise 柏油边道，顺领 B.A.R.K. Ranger 彩蛋、门外 Canyon Diner 外带热饭后 15:30 下山。',
+        desc: '12/30 玩透布莱斯又不累：上午红峡谷带狗进石林，进园先停游客中心确认南线路况并领 B.A.R.K. 彩蛋，中午看 Bryce/Inspiration 全景 + 下午南线精选（Rainbow/Yovimpa 大阶梯 + Natural Bridge），15:30 回 Sunset↔Sunrise 柏油道慢逛并弹性看傍晚光线，门外 Canyon Diner 外带热晚饭后回 Kanab。',
         rating: '★★★★★',
-        duration: '11:15-15:30 (两园含外带热饭约 4h)',
-        weather: '多云偶小雪 · -2°C 到 1°C（风寒 -7°C）',
+        duration: '11:15-17:20 (园内约 5h)',
+        weather: '多云偶小雪(20%) · -1°C 到 2°C（体感 -7°C）',
         photo: 'assets/bryce-snow-hoodoos.jpg',
         caption: '布莱斯峡谷国家公园 · 冬季雪中石林',
-        mapQuery: 'Sunset Point, Bryce Canyon National Park, UT',
+        mapQuery: 'Bryce Canyon Visitor Center, UT-63, Bryce Canyon, UT',
         copyAddress: 'Bryce Canyon National Park, UT 84764',
         brief: [
-          ['🐾 红峡谷进石林 + 布莱斯俯瞰互补', '布莱斯下谷土路全部禁狗，正好先在红峡谷走免费的 Hoodoo Trail + Pink Ledges（约 0.8 km / 25-35m，🐾 国家森林可牵狗）近看石林，再进布莱斯俯瞰 Bryce Point / Inspiration Point（仅下方铺装台）/ Sunset ↔ Sunrise 柏油道，跳过多开 48 km 的南线 Rainbow Point。'],
-          ['保暖、防滑与门外外带热饭', '白天仅 -2°C 到 1°C、风寒低至 -7°C，防风羽绒、帽子手套、简易冰爪与短毛犬保暖衣都备好；Inspiration Point 洗手间和园内 Lodge 冬季关闭，门外 Ruby\'s Inn 旁 Canyon Diner（11:30-19:00）支持外带热饭。'],
-          ['B.A.R.K. Ranger 与下山时间', '14:15 停游客中心上厕所并由同伴进门询问 B.A.R.K. Ranger 彩蛋（狗在门外等）；多云寒冷不等日落，15:30 准时下山避开高原暗冰。']
+          ['🐾 红峡谷进石林 + 核心剧场 + 南线精选', '上午先在红峡谷走免费的 Hoodoo + Pink Ledges（0.8 km，🐾 国家森林可牵狗）近看石林；进园 12:10 先停游客中心问南线路况，路通且能见度好就走“Bryce/Inspiration → 南端 Rainbow/Yovimpa（2,778m 看 Grand Staircase）→ 回停 Natural Bridge → 15:30 回 Sunset↔Sunrise 柏油道”。'],
+          ['A/B/C 三档动态决策与宠物红线', '南线除 Piracy Point 外铺装观景台均可牵 6 ft 绳带狗（勿进 Bristlecone Loop 与下谷土路）；若高处起雾或云太低，跳过 Rainbow/Yovimpa 最多到 Natural Bridge 折返，把时间留给核心剧场（甚至可轮流陪狗让同伴短走 20m Queen\'s Garden）。'],
+          ['傍晚光线、外带晚饭与夜路防冰', '日落约 17:19、多云不强求硬等；17:20 门外 Canyon Diner（11:30-19:00）外带热汉堡/披萨当晚饭，约 18:00 返 Kanab，日落后背阴弯道留意融雪暗冰。']
         ],
         footLeft: 'Day 6 · Kanab 往返',
-        footRight: '🐾 全程带狗 · 四大观景台'
+        footRight: '🐾 全程带狗 · 核心+南线'
       },
       {
         name: '珊瑚粉红沙丘 · Coral Pink Sand Dunes（12/31 可选顺路）',
@@ -473,14 +474,14 @@ window.TRIP_DATA = {
           '峡谷地 Shafer Trail / White Rim 悬崖土路，以及 Aztec Butte / White Rim Overlook / 结冰 Whale Rock（冬季易滑、攀爬或重复，优先留给 Upheaval Dome）',
           '锡安 Angels Landing 铁链段（需抽签）、The Narrows 冬季冰河涉水（需干式防水服）与 Watchman Trail（近期封闭）',
           '拱门 Devils Garden 深段 Double O Arch（冬季陡坡与窄岩脊易滑，额外耗时耗力；Delicate Arch 路面干爽则下午走）',
-          '布莱斯下谷步道 Navajo Loop / Queen\'s Garden（Wall Street 与 Bryce Point 连接段冬季封闭 + 泥泞结冰 + 🚫 禁带狗）',
-          '布莱斯南线 18 英里 Rainbow Point / Natural Bridge 与 Belly of the Dragon（多开 48 km 且冬季雪后易封，收益低于核心圆形剧场）',
+          '布莱斯下谷长环线 Navajo Loop / Peekaboo（Wall Street 与 Bryce Point 连接段冬季封闭 + 🚫 禁带狗；想体验石林可轮流陪狗短走 20m Queen\'s Garden）',
+          '布莱斯南线非核心停靠点（Swamp Canyon / Black Birch / Ponderosa / 禁狗的 Piracy Point）与 Belly of the Dragon',
           '下雪时的 Scenic Byway 12（Boulder Mountain 海拔 9,600 ft 易积雪封路）'
         ],
         droppedNote: '紧扣四大国家公园主线，每天 10:00 从容出发、不绕远路不赶夜路，顺路串联两个同方向可带狗州立公园。',
         considerations: [
           ['天气变化怎么对调', '12/26 拱门与 12/27 峡谷地可互换，高台地结冰改走低海拔 UT-128 河谷（🐾）；12/28 走 I-70/Salina/US-89 清雪主干道直达；12/29 锡安与 12/30 布莱斯可整天对调（优先把晴天留给高海拔布莱斯）；布莱斯封路则改低海拔 Page 线。'],
-          ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-128/UT-279 河谷、红峡谷（国家森林可走 Hoodoo/Pink Ledges 进石林）、布莱斯四大铺装观景台与 Sunset↔Sunrise 柏油道、珊瑚粉红沙丘（户外/沙丘）；🚫 不可带狗：拱门全部步道/观景台、峡谷地全部步道/观景台、锡安假日接驳车及主峡谷其余步道、布莱斯下谷土路与园内建筑。'],
+          ['宠物权限速查', '🐾 可带狗：死马点（户外/步道）、UT-128/UT-279 河谷、红峡谷（国家森林可走 Hoodoo/Pink Ledges 进石林）、布莱斯除 Piracy Point 外的全部铺装观景台（含南线 Rainbow/Yovimpa/Natural Bridge）与 Sunset↔Sunrise 柏油道、珊瑚粉红沙丘（户外/沙丘）；🚫 不可带狗：拱门与峡谷地全部步道/观景台、锡安假日接驳车及主峡谷其余步道、布莱斯所有未铺装土路与建筑内。'],
           ['加油与车内补给', '12/25 进 I-70 前在 Salina 必加满油（往东 104 mi 无沿线补给）；拱门步道口与峡谷地观景台均无饮水无餐饮（峡谷地仅游客中心 9:00-16:00 有水），随车常备干粮和每人 2 升水。']
         ]
       },
@@ -588,7 +589,7 @@ window.TRIP_DATA = {
       'Dead Horse Point': '12/27 同路日落 · 🐾 户外与步道可带狗 · 15:55-17:10 (17:04 日落)',
       'Kanab': '连住 3 晚基地 · 12/29 锡安往返、12/30 布莱斯往返',
       'Zion NP': '12/29 不带狗 · 09:00 出发 · 接驳车入谷走 Scout Lookout + Riverside Walk',
-      'Bryce Canyon NP': '12/30 · 🐾 全程带狗：红峡谷 Hoodoo/Pink Ledges 进石林 + 布莱斯四大铺装观景台、Sunset↔Sunrise 柏油道与 B.A.R.K. Ranger',
+      'Bryce Canyon NP': '12/30 · 🐾 全程带狗完整版：红峡谷进石林 + 游客中心先问路况 + 四大观景台 + 18 英里南线精选（Rainbow/Yovimpa/Natural Bridge）',
       'Coral Pink Dunes': '12/31 返程可选顺路 · 🐾 户外与沙丘可带狗（仅多绕 15-20m）'
     },
     routeLegs: {
@@ -598,7 +599,7 @@ window.TRIP_DATA = {
         ['Moab', 'Canyonlands NP', '坐车 3-3.5h · 117 mi', '12/27 🚫 峡谷地（含 Upheaval Dome）+ 同路 🐾 死马点日落', 'Moab,+UT/Island+in+the+Sky+Visitor+Center,+UT/Upheaval+Dome+Trailhead,+UT/Grand+View+Point+Overlook,+UT/Dead+Horse+Point+State+Park,+Moab,+UT'],
         ['Moab', 'Kanab', '约 5.75-6.5h · 319 mi', '12/28 11:00 前退房走 I-70/Salina/US-89 直达（不绕哥布林谷）', 'Moab,+UT/Salina,+UT/Kanab,+UT'],
         ['Kanab', 'Zion NP', '往返 2.25-2.5h · 85 mi', '12/29 锡安不带狗：东线隧道 + Scout Lookout + Riverside Walk', 'Kanab,+UT/Checkerboard+Mesa,+UT/Zion+Canyon+Visitor+Center,+UT'],
-        ['Kanab', 'Bryce Canyon NP', '往返 3.25-3.75h · 165 mi', '12/30 🐾 红峡谷带狗进石林 + 布莱斯四大观景台 + Canyon Diner 外带热饭', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Bryce+Point,+Bryce+Canyon+National+Park,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
+        ['Kanab', 'Bryce Canyon NP', '含南线约 4.5-5h · 200 mi', '12/30 🐾 红峡谷 + 布莱斯核心观景台 + 18 英里南线精选 + Canyon Diner 晚饭', 'Kanab,+UT/Red+Canyon+Visitor+Center,+UT/Bryce+Canyon+Visitor+Center,+UT/Rainbow+Point,+Bryce+Canyon+National+Park,+UT/Sunset+Point,+Bryce+Canyon+National+Park,+UT'],
         ['Kanab', 'Las Vegas (LAS)', '约 3.5h · 200 mi', '12/31 走 AZ-389 回 Vegas 午休跨年（可选顺路 🐾 粉红沙丘）', 'Kanab,+UT/Colorado+City,+AZ/Las+Vegas,+NV']
       ],
       v2: [
@@ -663,7 +664,7 @@ window.TRIP_DATA = {
       { label: '峡谷地 Island in the Sky 游客中心', value: 'Island in the Sky Visitor Center, Moab, UT', sub: '12/27 · 🚫 步道与观景台禁带狗 · 9:00-16:00 唯一补水点', navQuery: 'Island in the Sky Visitor Center, Canyonlands National Park, UT' },
       { label: 'Kanab 镇中心', value: 'Center St, Kanab, UT 84741', sub: '12/29 锡安与 12/30 布莱斯中转基地', navQuery: 'Downtown Kanab, Center St, Kanab, UT' },
       { label: '锡安国家公园游客中心', value: '1 Zion Park Blvd, Springdale, UT 84767', sub: '12/29 不带狗 · 满位停 Springdale 坐橙线转绿线 · 末班出谷 17:45', navQuery: 'Zion Canyon Visitor Center, Springdale, UT' },
-      { label: '布莱斯 Sunset Point', value: 'Sunset Point, Bryce Canyon National Park, UT', sub: '12/30 · 🐾 四大铺装观景台与柏油 Rim 可带狗 · 门外 Canyon Diner 外带热饭', navQuery: 'Sunset Point, Bryce Canyon National Park, UT' }
+      { label: '布莱斯游客中心 / 南线入口', value: 'Bryce Canyon Visitor Center, UT-63, UT 84764', sub: '12/30 · 冬季 08:00-16:30 · 先问南线路况与能见度，门外 Canyon Diner 外带晚饭', navQuery: 'Bryce Canyon Visitor Center, UT-63, Bryce Canyon, UT' }
     ],
     progressTitle: '行程进度',
     progressHint: '完成一项点一下打钩',
@@ -673,7 +674,7 @@ window.TRIP_DATA = {
       { id: 'u4', name: '峡谷地（🚫）+ 同路死马点日落（🐾）', target: '12/27 · Moab' },
       { id: 'u5', name: 'Moab → I-70/US-89 直达 Kanab', target: '12/28 · 319 mi' },
       { id: 'u6', name: '锡安主峡谷（Scout Lookout + Riverside Walk）', target: '12/29 · Kanab' },
-      { id: 'u7', name: '红峡谷进石林 + 布莱斯四大观景台（🐾 全程带狗）', target: '12/30 · Kanab' },
+      { id: 'u7', name: '红峡谷 + 布莱斯核心观景台与南线精选（🐾 全程带狗）', target: '12/30 · Kanab' },
       { id: 'u8', name: 'Kanab → Las Vegas（可选顺路粉红沙丘 🐾）', target: '12/31 · 200 mi' }
     ],
     checklistTitle: '出发检查',
@@ -817,11 +818,6 @@ window.TRIP_DATA = {
         ]
       },
       {
-        match: '15:30 准时下山回 Kanab',
-        nav: 'Downtown Kanab, Center St, Kanab, UT',
-        tips: []
-      },
-      {
         match: '动态加停 Big Bend',
         nav: 'Downtown Kanab, Center St, Kanab, UT',
         tips: [
@@ -843,25 +839,39 @@ window.TRIP_DATA = {
         ]
       },
       {
-        match: 'Bryce Canyon NP',
-        nav: 'Bryce Point, Bryce Canyon National Park, UT',
+        match: 'Bryce Canyon Visitor Center',
+        nav: 'Bryce Canyon Visitor Center, UT-63, Bryce Canyon, UT',
         guideId: 'bryce-canyon',
         tips: [
-          ['洗手间与带狗红线', 'Inspiration Point 洗手间冬季关闭（先在游客中心或 Sunset Point 上厕所）；带狗仅限铺装观景台，勿走 Inspiration 上方土路，且 Inspiration 到 Bryce Point 之间的 Rim 步道冬季封闭。']
+          ['进园两问定三档方案', '直接问工作人员“Is Southern Scenic Drive open to Rainbow Point and how\'s visibility?”定下午 A/B/C 方案；Inspiration 洗手间冬季关闭且带狗仅限下方铺装台，Inspiration 到 Bryce Point 间 Rim 步道冬季封闭。']
         ]
       },
       {
-        match: 'B.A.R.K. Ranger',
+        match: 'Rainbow Point',
+        nav: 'Rainbow Point, Bryce Canyon National Park, UT',
+        tips: [
+          ['由南向北停靠 & 防雾止损', '先直开到 18 英里南端再往北回停，所有观景台都在右手边免横穿车道；铺装观景台均可牵狗（跳过禁狗的 Piracy Point 与 Bristlecone Loop）；若 2,778m 高处起雾，最多开到 12.25 英里 Natural Bridge 折返。']
+        ]
+      },
+      {
+        match: 'Sunset Point',
         nav: 'Sunset Point, Bryce Canyon National Park, UT',
         tips: [
-          ['下谷禁狗与光线', '所有未铺装下谷步道（含冬季封闭的 Wall Street 与 Bryce 连接段）均禁带狗（抱着也不行）；Sunrise 与 Sunset Point 中午光线一样出片，多云寒冷不必留到日落。']
+          ['下午黄金散步 & 轮流短下谷', '15:30-16:40 往往比日落瞬间更出片；所有未铺装下谷步道禁狗（抱着也不行，Wall Street 冬季封闭），若同行有人想进谷，可留人在 Rim 陪狗，其他人从 Sunrise Point 沿 Queen\'s Garden 走 20 分钟折返。']
+        ]
+      },
+      {
+        match: '弹性傍晚光线摄影',
+        nav: 'Sunset Point, Bryce Canyon National Park, UT',
+        tips: [
+          ['东向剧场不必硬等日落', '布莱斯主石林朝东，日落前太阳落到身后高原容易让石林进入阴影；云层开缝透暖光再留，全阴降温直接提前去 Canyon Diner 吃热晚饭。']
         ]
       },
       {
         match: 'Canyon Diner',
         nav: 'Canyon Diner, 25 North Main Street, Bryce Canyon City, UT',
         tips: [
-          ['外带热饭与租冰爪', 'Canyon Diner 支持线上下单外带（同伴在车旁陪狗）；旁边 Ruby\'s Inn Winter Adventure Center 可租冰爪，游客中心书店也有简易防滑鞋套。']
+          ['外带热饭与夜路暗冰', 'Canyon Diner 支持线上下单外带（同伴在车旁陪狗）；旁边 Ruby\'s Inn 可租冰爪；18:00 后返 Kanab 气温跌回零下，UT-12 与 US-89 背阴弯道融雪易结暗冰，放慢稳开。']
         ]
       },
       {
@@ -1153,35 +1163,40 @@ window.TRIP_DATA = {
     'bryce-canyon': {
       id: 'bryce-canyon',
       title: '布莱斯国家公园与红峡谷',
-      subtitle: 'Bryce Canyon NP & Red Canyon · 🐾 全程带狗版',
-      kicker: '12/30 Kanab 往返 · 红峡谷进石林 + 布莱斯四大观景台',
+      subtitle: 'Bryce Canyon NP & Red Canyon · 🐾 核心剧场 + 南线精选',
+      kicker: '12/30 Kanab 往返 · 09:30-10:00 出发 · 园内约 5 小时',
       photo: 'assets/bryce-snow-hoodoos.jpg',
       caption: '布莱斯峡谷 · 冬季白雪和橘红色石林',
-      navQuery: 'Bryce Point, Bryce Canyon National Park, UT',
+      navQuery: 'Bryce Canyon Visitor Center, UT-63, Bryce Canyon, UT',
       copyAddress: 'Bryce Canyon National Park, UT 84764',
-      summary: '全世界石柱（Hoodoos）最密集的地方。由于布莱斯下谷土路全部禁带狗，12/30 改成“红峡谷带狗走进石林脚下 + 布莱斯高处俯瞰四大观景台”的互补组合，前一天刚爬完锡安，今天 10:00 出发轻松恢复，15:30 准时下山。',
-      teaser: '石林冻融成因、派尤特传说、为什么 Natural Bridge 其实是拱门',
+      summary: '全世界石柱（Hoodoos）最密集的公园。接受晚饭后返程后，12/30 可以完整覆盖红峡谷带狗进石林、四大核心观景台与 18 英里南线精选（2,778m 最高点看大阶梯 + Natural Bridge），下午回到 Sunset↔Sunrise 柏油道慢逛，节奏依旧轻松不累。',
+      teaser: '石林冻融成因、大阶梯（Grand Staircase）3 亿年地层与 Natural Bridge 拱门',
       routePoster: {
         src: 'assets/bryce-route-poster.jpg',
-        title: '12.30 布莱斯 + 红峡谷一图流（带狗版）',
-        caption: '点击图片打开高清大图，手机端支持双指放大查看四大观景台与红峡谷带狗路线细节'
+        title: '12.30 布莱斯全景 + 南线精选 + 红峡谷一图流（带狗版）',
+        caption: '点击图片打开高清大图，手机端支持双指放大查看四大观景台、南线精选与海拔节奏'
       },
       factsStrip: [
-        ['宠物权限', '🐾 红峡谷可进石林 · 布莱斯限铺装面'],
-        ['12/30 预报', '多云偶小雪 · -2°C 到 1°C (风寒 -7°C)'],
-        ['热饭与冰爪', '门外 Canyon Diner 外带 · Ruby\'s Inn 可租']
+        ['宠物权限', '🐾 红峡谷可进石林 · 布莱斯铺装面'],
+        ['12/30 预报', '多云 · 降雪 20% · -1°C~2°C (体感 -7°C)'],
+        ['A/B/C 决策', '12:10 先停游客中心问南线路况']
       ],
       quickTips: [
-        ['🐾 先去红峡谷把“走进石林”补齐（11:15-11:50）', '布莱斯下谷全部禁狗，但进园前 20 分钟路过的红峡谷（Red Canyon）属 Dixie 国家森林，牵 6 ft 绳即可走免费的 Hoodoo Trail + Pink Ledges 小环线（约 0.8 km / 25-35m）近距离钻到红岩石柱脚下。注意冬季游客中心与洗手间关闭，若车场未清雪或步道泥泞结冰，改路边短停 15m 穿红岩隧道。'],
-        ['🐾 布莱斯四大核心观景台全收（12:15-14:35）', '依次开车停 Bryce Point（20-30m，完整圆形剧场全景，风大）→ Inspiration Point（15-25m，近中远三层石林层次最强；带狗仅限下方铺装台，不走上方结冰土路）→ Sunset Point 牵狗走柏油 Rim Trail 往返 Sunrise Point（1.6 km / 45-60m，看雷神之锤与寂静之城）→ 14:15 停 Visitor Center 上厕所并由同伴进门领 B.A.R.K. Ranger 彩蛋（狗在门外等）。跳过多开 48 km 且冬季雪后易封的南线 Rainbow Point。'],
-        ['官方宠物红线与冬季封闭（已核实）', '布莱斯全园仅允许牵 6 ft 绳宠物停留在铺装面（除 Piracy Point 外的铺装观景台、Sunset↔Sunrise 柏油 Rim、铺装共享道及停车场）；所有未铺装下谷步道（Queen\'s Garden / Navajo Loop / Peekaboo 等）严禁宠物，抱着也不行。冬季 Wall Street、Bryce Point 下谷连接段以及 Inspiration↔Bryce Point 之间的 Rim 步道均封闭。'],
-        ['防寒防滑、外带热饭与 15:30 下山', '12/30 白天仅 -2°C 到 1°C、风寒低至 -7°C，防风羽绒、帽子手套、简易冰爪与短毛/小型犬保暖衣都备齐；园内 Lodge、餐厅、Sunrise Point 商店及 Inspiration Point 洗手间冬季均关闭，14:45 出园去门外 Ruby\'s Inn 旁 Canyon Diner（11:30-19:00）由同伴外带热汉堡/披萨一起吃，多云寒冷不等日落，15:30 准时下山避暗冰。']
+        ['12:10 先停游客中心定 A/B/C 三档方案', '上午先在红峡谷走免费的 Hoodoo + Pink Ledges（0.8 km，🐾 国家森林可牵狗）进石林。进布莱斯后先停 Visitor Center（冬季 08:00-16:30）上厕所、领 B.A.R.K. Ranger 彩蛋并问工作人员“南线是否全线开放及高处能见度”：A 方案（路通且清晰）跑完南线精选；B 方案（2,778m 起雾或云低）跳过 Rainbow/Yovimpa，最多到 Natural Bridge 折返；C 方案（明显降雪或 Mile 3 封路）仅玩四大核心观景台。'],
+        ['🐾 南线精选怎么开最顺（13:30-15:25）', '中午先看 Bryce Point（广角全景）与 Inspiration Point（中焦三层石林，仅下方铺装台），随后直接开到 18 英里南端再由南向北回停（所有观景台在右手边、免横穿车道）：Rainbow Point + Yovimpa Point（2,778m 看 Grand Staircase，狗仅限铺装台不进 Bristlecone Loop）→ 可选 Agua Canyon → Natural Bridge（12.25 英里，橙红天然拱门配深绿松林俯拍）。跳过 Swamp / Black Birch / Ponderosa 与禁狗的 Piracy Point。'],
+        ['🐾 下午主力 Sunset ↔ Sunrise + 轮流短下谷（15:30-17:20）', '回到核心区停 Sunset Point 牵 6 ft 绳慢走柏油 Rim 往返 Sunrise Point（1.6 km），15:30-16:40 光线通常比日落（17:19）本身更好；主石林朝东，日落前太阳落到身后高原易进阴影，多云时不必硬等。若多人结伴且路面干爽有防滑装备，可留人陪狗，让想下谷的同伴从 Sunrise Point 沿 Queen\'s Garden 下走 20 分钟体验石林再折返（所有下谷土路禁宠，Wall Street 与 Bryce 连接段冬季封闭）。'],
+        ['外带热晚饭与夜路防冰（17:20-19:30）', '园内 Lodge、餐厅、Sunrise 商店及 Inspiration 洗手间冬季均关闭；中午车上吃简餐，傍晚 17:20 出园在门外 Canyon Diner（冬季 11:30-19:00，可线上下单）外带热汉堡/披萨当晚饭（旁 Ruby\'s Inn 可租冰爪）。约 18:00 返 Kanab（76 mi / 1.5h），日落后气温跌回零下，UT-12 与 US-89 背阴弯道留意融雪暗冰。']
       ],
       sections: [
         {
           tag: '地质',
+          heading: '站在 Yovimpa Point 看懂“大阶梯（Grand Staircase）”',
+          body: '美国西南部的几大公园在地质上是上下叠在一起的阶梯：布莱斯在最顶层（最年轻的粉红悬崖），前一天刚逛完的锡安在中间层，更深处则是大峡谷的古老岩层。站在 2,778 米的 Yovimpa Point 向南眺望，晴朗时视野可超过 160 公里，一眼串起跨越约 3 亿年的地质层序。'
+        },
+        {
+          tag: '地质',
           heading: '布莱斯不是河冲出来的峡谷，是冻出来的石林',
-          body: '布莱斯没有大河，是高原边缘靠“冻融作用（Frost Wedging）”形成的。这里海拔 2,400-2,770 米，一年超过 170 天白天零上融雪、夜里零下结冰：雪水渗进石灰岩裂缝后结冰体积膨胀 9%，一点点把岩壁撑裂成竖直石柱（Hoodoos）。'
+          body: '布莱斯没有大河，是高原边缘靠“冻融作用（Frost Wedging）”形成的。这里海拔 2,400-2,778 米，一年超过 170 天白天零上融雪、夜里零下结冰：雪水渗进石灰岩裂缝后结冰体积膨胀 9%，一点点把岩壁撑裂成竖直石柱（Hoodoos）。'
         },
         {
           tag: '传说',
@@ -1197,8 +1212,8 @@ window.TRIP_DATA = {
         },
         {
           tag: '冷知识',
-          title: 'Sunset / Sunrise 并不是只能在日出日落看，Natural Bridge 其实也不是桥',
-          body: 'NPS 官方专门说明，Sunrise Point 和 Sunset Point 的名字只是当年随便起的，中午顺光看石林照样出片；而南线的 Natural Bridge 其实是雨水侵蚀形成的天然拱门（Arch）而非河流冲出的天然桥，前面已经逛过拱门国家公园的话，跳过南线一点都不亏。'
+          title: 'Natural Bridge 其实是天然拱门，而且能从高处俯拍',
+          body: '位于南线 12.25 英里的 Natural Bridge 在地质学上属于雨水侵蚀形成的天然拱门（Arch）而非河流冲出的天然桥；和拱门国家公园大多仰拍不同，这里能从高处俯拍橙红拱门与背后的深绿松林和白雪，反差很特别。'
         },
         {
           tag: '宠物',
